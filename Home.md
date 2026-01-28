@@ -1,3 +1,6 @@
-Welcome to the SPSCC_CS490_SeniorProject_HealthAssessment wiki!
+# Pioneer Technologies
 
-Hello world!
+> SPSCC Bachelor's in Computer Science Senior Project<br>
+> Developed by Nils Julnes, Kyle Geissinger
+
+### Relevant Links
