@@ -21,10 +21,10 @@
 [meetings]: https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/Meetings
 [timeline]: https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/Timeline
 
-[appflow]: 
-[dbdesign]: 
+[appflow]: https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/Application-Flow
+[dbdesign]: https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/Database-Design
 [uimockup]: https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/UI-Mock-Up
-[bugtrack]: 
-[testplan[: 
+[bugtrack]: https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/Bug-Tracking
+[testplan[: https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/Test-Plan
 
 [jan20]: https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/January-20th
