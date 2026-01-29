@@ -1,8 +1,8 @@
-## Pioneer Technologies Meeting Schedule
-Scheduled meetings as follows, further meetings by appointment.
-
 ### Tuesday January 20th
 Project Plan presentation
+
+### Friday January 30th
+Milestone 2 Touchpoint
 
 ### Tuesday February 3rd
 Design and Test plans
