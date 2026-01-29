@@ -1,8 +1,8 @@
-# My menu
+# Table of Contents
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Project Plan][projectplan]
+* [Timeline][timeline]
 
 [home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[projectplan]: https://github.com/myproject/wiki/Project-Plan
+[timeline]: https://github.com/myproject/wiki/Timeline
