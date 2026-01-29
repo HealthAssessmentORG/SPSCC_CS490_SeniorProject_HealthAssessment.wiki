@@ -1,3 +1,5 @@
+[Link to the Form][form]
+
 # Data Types & Form Fields
 
 ### SECTION I. DEMOGRAPHICS
@@ -25,3 +27,5 @@ Gender
 
 Service Branch
 > There are 8 checkbox options and and Other (List):
+
+[form]: https://drive.google.com/file/d/1w3rzJKfNq4tTDIySMZywXVVW8d5RJV3k/view?usp=sharing
