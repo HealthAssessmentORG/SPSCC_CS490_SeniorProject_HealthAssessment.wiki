@@ -25,6 +25,6 @@
 [dbdesign]: https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/Database-Design
 [uimockup]: https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/UI-Mock-Up
 [bugtrack]: https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/Bug-Tracking
-[testplan[: https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/Test-Plan
+[testplan]: https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/Test-Plan
 
 [jan20]: https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/January-20th
