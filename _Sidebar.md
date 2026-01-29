@@ -1,5 +1,5 @@
 # Table of Contents
-**[Home][home]**
+#### [Home][home]
 * [Project Plan][projectplan]
 * [Timeline][timeline]
 
