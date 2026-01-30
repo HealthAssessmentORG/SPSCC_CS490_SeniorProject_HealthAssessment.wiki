@@ -1,3 +1,11 @@
+The deliverable can be a Entity-Relation-Diagram (ERD), Database Schema documentation, a Data Dictionary, or something similar.
+What I need to extract from the deliverable are:
+> * Entity Relationships (entities/tables, primary keys, foreign keys)<br>
+> * Constraints<br>
+> * Basic information stored in tables (i.e., attributes)
+
+---
+
 [Link to the Form][form]
 
 # Data Types & Form Fields
