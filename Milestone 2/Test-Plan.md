@@ -1,7 +1,7 @@
 Confirmation Test
 Purpose: Verify that your code works
-UAT - User Acceptance Test (typically based on User-Stories; where as, for this project, can be based on Functional and Non-functional Requirements, then I will convey additional tests to you later)
-Purpose: Verification performed by a user, or someone impersonating a user
+> UAT - User Acceptance Test (typically based on User-Stories; where as, for this project, can be based on Functional and Non-functional Requirements, then I will convey additional tests to you later<br>
+> Purpose: Verification performed by a user, or someone impersonating a user<br>
 BVT - Build Verification Test
 Purpose: Verifies code assets are ready for testing.
 
