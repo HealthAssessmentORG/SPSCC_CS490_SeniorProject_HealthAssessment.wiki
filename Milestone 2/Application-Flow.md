@@ -4,3 +4,4 @@ A rough idea of how data and code will work together
 
 ---
 
+[[https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/Milestone 2/flowchart v2.png]]
