@@ -6,6 +6,10 @@ What I need to extract from the deliverable are:
 
 ---
 
+[[https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/Milestone 2/database design v2.png]]
+
+---
+
 [Link to the Form][form]
 
 # Data Types & Form Fields
