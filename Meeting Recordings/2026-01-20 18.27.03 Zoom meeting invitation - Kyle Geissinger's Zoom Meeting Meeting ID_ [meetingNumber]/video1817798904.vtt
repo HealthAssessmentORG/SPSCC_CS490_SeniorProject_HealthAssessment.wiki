@@ -1,0 +1,1746 @@
+WEBVTT
+
+
+00:23:52.281 --> 00:23:55.281
+FR4.
+
+00:23:55.281 --> 00:23:57.413
+FR4, validation.
+
+00:23:58.139 --> 00:24:01.139
+Yeah, that should be a dash instead of an equal sign.
+
+00:24:01.124 --> 00:24:03.124
+Oh,
+
+00:24:04.109 --> 00:24:06.109
+I was typing too fast.
+
+00:24:06.373 --> 00:24:09.373
+Yeah. And then the…
+
+00:24:11.553 --> 00:24:14.553
+format between the NR and FR changed.
+
+00:24:16.540 --> 00:24:18.540
+So, it'd be good to kind of keep your format.
+
+00:24:18.541 --> 00:24:20.476
+Uh, similar, okay.
+
+00:24:20.476 --> 00:24:20.735
+consistent. Yeah.
+
+00:24:21.419 --> 00:24:29.419
+Uh, those, uh, you know, for us developers, that seemed like a small deal, but those are the small details that are really most important.
+
+00:24:29.885 --> 00:24:32.885
+to keep mindful of as you implement solutions.
+
+00:24:33.334 --> 00:24:35.334
+is the small details that always get us.
+
+00:24:35.670 --> 00:24:39.670
+Um, uh, the small details…
+
+00:24:40.264 --> 00:24:44.264
+are the what makes a difference between your products meeting 80%,
+
+00:24:44.703 --> 00:24:50.703
+Versus 100%. Um, usually, most of our software project ends up spending about…
+
+00:24:50.738 --> 00:24:53.738
+95% on the budget for the 80%,
+
+00:24:54.238 --> 00:24:57.238
+And then just a little bit left to get to the 100%.
+
+00:24:57.840 --> 00:25:04.840
+So, if we're able to focus heavily on the big picture, as well as knowing where those small pictures are,
+
+00:25:04.840 --> 00:25:10.418
+You'll be able to have enough time and schedule and budget to be able to finish your project successfully.
+
+00:25:11.406 --> 00:25:13.406
+So…
+
+00:25:13.574 --> 00:25:15.574
+That'll be something to keep in mind.
+
+00:25:16.615 --> 00:25:23.615
+Um, timeline looks good. I think we… those milestones that, you know, we have… you guys worked out, it's… it kind of really helps.
+
+00:25:24.830 --> 00:25:27.830
+Um, do you guys have any questions with your…
+
+00:25:28.320 --> 00:25:32.320
+regards to, like, what the application's flow diagram could be,
+
+00:25:33.399 --> 00:25:35.399
+What a pre-alpha means, what an alpha means…
+
+00:25:35.888 --> 00:25:37.888
+Um…
+
+00:25:37.888 --> 00:25:38.575
+Um, or DevOps, or those details.
+
+00:25:41.107 --> 00:25:47.107
+What does a pre-alpha mean? Like, I know, like, there's alpha, beta, and then release, but, like…
+
+00:25:48.418 --> 00:25:54.418
+pre-alpha, pre-beta, like, these other, like, terms, what do they really, like, mean? Like,
+
+00:25:54.222 --> 00:25:56.222
+isn't it just alpha is, like…
+
+00:25:57.577 --> 00:26:02.577
+the minimum viable product, and then beta is, like, with some features, and then releases with all your features.
+
+00:26:03.308 --> 00:26:05.308
+Ooh, that's a really good question.
+
+00:26:05.499 --> 00:26:10.499
+So, MVP is actually the final product. So, a minimum viable product…
+
+00:26:10.499 --> 00:26:13.493
+is that that is what would constitute
+
+00:26:13.492 --> 00:26:16.565
+to the customer that what we agreed to,
+
+00:26:16.565 --> 00:26:22.028
+as the product that they are willing to accept as the final product. That's your minimum viable product.
+
+00:26:22.239 --> 00:26:24.239
+So, MVP is release.
+
+00:26:25.397 --> 00:26:27.397
+It is the goal, yes, final release product.
+
+00:26:27.663 --> 00:26:32.663
+That is the minimum requirement for the customer to accept as a viable product.
+
+00:26:33.289 --> 00:26:39.289
+Okay, and then alpha and beta are incomplete MVPs on… at various stages.
+
+00:26:39.882 --> 00:26:43.882
+Yes. So, for the metric that I use for myself,
+
+00:26:43.981 --> 00:26:45.981
+So, kind of work our way back.
+
+00:26:46.155 --> 00:26:50.155
+Uh, in terms of the beta, there's initial beta,
+
+00:26:50.813 --> 00:26:54.813
+And then it kind of goes through about multiple rounds, and there's Gold Master.
+
+00:26:55.333 --> 00:26:58.333
+Goldmaster is a final release product. That is,
+
+00:26:59.516 --> 00:27:01.516
+we're ready to push this final review.
+
+00:27:01.517 --> 00:27:03.316
+don't think there are any more issues.
+
+00:27:04.061 --> 00:27:08.061
+take a look, and the Gold Master is certified, then we go to production with that build.
+
+00:27:08.158 --> 00:27:10.158
+Okay.
+
+00:27:10.159 --> 00:27:14.180
+Um, initial data is we feel that that is feature complete.
+
+00:27:16.102 --> 00:27:23.102
+about, you know, it should be feature complete, or, like, 90%, 80-90% features are done, everything else is being developed,
+
+00:27:23.559 --> 00:27:26.559
+And it should be available within 1 or 2 cycles of the beta.
+
+00:27:26.559 --> 00:27:28.570
+In this particular case,
+
+00:27:28.569 --> 00:27:31.921
+Right? We're looking at fairly short beta cycle.
+
+00:27:31.957 --> 00:27:33.957
+Yeah.
+
+00:27:33.957 --> 00:27:37.942
+You might want to, you know, you're happy… I mean, you might want to do, like I said, a weekly goal instead of every two weeks.
+
+00:27:38.465 --> 00:27:40.465
+In second quarter, okay?
+
+00:27:41.418 --> 00:27:44.418
+Um, now and then we'll talk about pre-beta.
+
+00:27:44.290 --> 00:27:46.290
+Which means that…
+
+00:27:46.581 --> 00:27:52.581
+It's an internal development goal, is we want to have a bill that we feel that is ready for beta.
+
+00:27:53.523 --> 00:28:01.523
+Beta also involves customer interaction, so that's when you really have the customer dig into your product and start to really, really use it.
+
+00:28:02.256 --> 00:28:04.256
+So…
+
+00:28:04.257 --> 00:28:05.096
+at least in a traditional sense.
+
+00:28:04.776 --> 00:28:06.776
+So, beta is…
+
+00:28:07.904 --> 00:28:11.904
+not release, but usable with someone
+
+00:28:12.394 --> 00:28:16.394
+as a user, as a customer, someone can use the product.
+
+00:28:16.153 --> 00:28:18.153
+Yes.
+
+00:28:18.153 --> 00:28:20.782
+that that means alpha is some kind of build, but it's like…
+
+00:28:21.762 --> 00:28:24.762
+more developer-oriented. You only have the command terminal,
+
+00:28:24.769 --> 00:28:26.769
+or something like that.
+
+00:28:26.999 --> 00:28:32.999
+Usually, alpha is when your QA team starts to hit your product pretty hard. So, it's QA ready.
+
+00:28:32.999 --> 00:28:33.114
+Okay.
+
+00:28:33.788 --> 00:28:37.788
+QA ready, which means people with experience to use the product.
+
+00:28:38.042 --> 00:28:43.042
+internal customer… your internal assets are starting to use it and give you feedback.
+
+00:28:43.042 --> 00:28:43.553
+Is it?
+
+00:28:43.554 --> 00:28:47.686
+And since it hasn't been released, the only experienced people would be the QA team.
+
+00:28:49.069 --> 00:28:53.069
+Yes, I guess experience will be probably a term you want to be careful with.
+
+00:28:53.115 --> 00:28:55.115
+Okay.
+
+00:28:55.115 --> 00:28:58.914
+But your internal team. Yeah, experience usually in the corporate world means you're looking for junior, senior staff.
+
+00:28:58.790 --> 00:29:00.790
+Okay.
+
+00:29:00.790 --> 00:29:00.949
+Rather than entry-journey level, yeah.
+
+00:29:01.406 --> 00:29:04.406
+people familiar with your software, so people who are on…
+
+00:29:04.429 --> 00:29:06.429
+QA or development.
+
+00:29:06.384 --> 00:29:08.384
+Mm-hmm.
+
+00:29:09.130 --> 00:29:12.130
+Okay, I'm kind of, like, internalizing these…
+
+00:29:11.970 --> 00:29:13.970
+terms, like, thinking about them.
+
+00:29:15.919 --> 00:29:23.919
+Yeah. So then pre-beta will be like, hey, testing, we want to give… we feel that, as a development team, or as a company,
+
+00:29:24.504 --> 00:29:28.504
+We feel that this is a product that we will be happy to show
+
+00:29:28.762 --> 00:29:31.762
+our customer, have them start to really go to town with it.
+
+00:29:32.659 --> 00:29:37.659
+Rather than gingerly touch and get a feel for it. They're gonna actually, like, really use it, put some real data on it,
+
+00:29:38.745 --> 00:29:40.745
+Hit it hard, give you good feedback, because…
+
+00:29:40.745 --> 00:29:41.413
+see what breaks, yeah.
+
+00:29:40.998 --> 00:29:45.998
+Yeah, or see how much of the product… this is like UAT, right? U.S. or acceptance testing.
+
+00:29:46.289 --> 00:29:48.289
+Your users are going to look at it and say,
+
+00:29:48.724 --> 00:29:51.724
+Um, am I willing to put my job on the line
+
+00:29:51.725 --> 00:29:53.743
+to release your product.
+
+00:29:53.743 --> 00:29:53.837
+for this. Yeah.
+
+00:29:54.347 --> 00:29:56.347
+So the customer is paying you…
+
+00:29:57.299 --> 00:30:00.299
+And not this case, but, right, if this was a real job.
+
+00:30:00.174 --> 00:30:02.174
+somewhere, yeah.
+
+00:30:02.175 --> 00:30:03.036
+you're a software engineer, you're a consultant.
+
+00:30:03.417 --> 00:30:06.417
+Someone's paying you to do a job on their behalf.
+
+00:30:07.947 --> 00:30:15.947
+So now your customer is looking at it and saying, I just put my money on the line to hire you to do the job, and now is this product that I'm gonna get?
+
+00:30:16.252 --> 00:30:19.252
+Allow me to get a better job, or give me a better future.
+
+00:30:20.293 --> 00:30:23.293
+Or is it going to sink my career? So they have to be fully vested,
+
+00:30:23.617 --> 00:30:28.617
+Uh, in your product, and they can't scapegoat you at this point anymore.
+
+00:30:29.167 --> 00:30:31.167
+Okay.
+
+00:30:31.168 --> 00:30:32.749
+So, a good beta tester…
+
+00:30:33.664 --> 00:30:38.664
+Um, and you need to encourage that from your customer, too. It's like, hey, this really means a lot to me.
+
+00:30:39.314 --> 00:30:41.314
+a developer hired by you,
+
+00:30:41.314 --> 00:30:41.794
+And I want you to use it.
+
+00:30:42.352 --> 00:30:45.352
+Yeah, and really use it, like, really take it to town.
+
+00:30:45.425 --> 00:30:47.425
+Spend time with it.
+
+00:30:48.012 --> 00:30:50.012
+You know, that's… it's your time, your money.
+
+00:30:50.950 --> 00:30:52.950
+you know, you don't have to pay me
+
+00:30:52.950 --> 00:30:54.071
+and my time, and my reputation.
+
+00:30:54.072 --> 00:30:58.045
+Yeah, and their reputation, it's your relationship.
+
+00:30:58.273 --> 00:31:00.273
+Uh, something that my company has…
+
+00:31:00.620 --> 00:31:05.620
+And I have, you know, really being appreciative is my customers. I had the same customer
+
+00:31:05.620 --> 00:31:08.414
+One, for example, for 25 years.
+
+00:31:09.548 --> 00:31:12.548
+Do you keep them coming back, coming back, coming back, as we put…
+
+00:31:12.548 --> 00:31:18.467
+My career, my reputation on the line every year to make sure we deliver a
+
+00:31:18.307 --> 00:31:21.307
+top-notch product that's used DOD-wide.
+
+00:31:23.574 --> 00:31:27.574
+So, that's really important to do. So that's the idea behind beta.
+
+00:31:27.574 --> 00:31:30.131
+So, that means that you, as a company,
+
+00:31:30.997 --> 00:31:36.997
+or a group that's producing the product, saying, I want you to take a look at this, because we think this is a really great product.
+
+00:31:36.870 --> 00:31:39.870
+products that are really stable, solid, awesome,
+
+00:31:39.897 --> 00:31:41.897
+These are the features, we got, like,
+
+00:31:42.292 --> 00:31:46.292
+8 out of 10 features done. The last two is a small feature.
+
+00:31:46.837 --> 00:31:51.837
+go to town, we'll finish this, fix bugs, we still got development time, we want you to give us feedback.
+
+00:31:52.220 --> 00:31:54.220
+That's the initial beta 1.
+
+00:31:54.796 --> 00:31:57.796
+So that means that you need to have an internal milestone
+
+00:31:57.796 --> 00:32:01.907
+to hit to say, this is the product we want to send to the customer. And that's the pre-beta.
+
+00:32:02.896 --> 00:32:04.896
+What did they say? You know…
+
+00:32:05.624 --> 00:32:12.624
+Like, it's the vernacular of it allows us to have a psychological shift in our experience and development.
+
+00:32:16.379 --> 00:32:21.379
+So then, what is an alpha? Well, alpha, like we said, you know, Nils, like you say,
+
+00:32:21.211 --> 00:32:23.211
+It's for internal use.
+
+00:32:24.173 --> 00:32:30.173
+internal testing, you want… you're taking to test it really hard, you want it to knock it while you're still dealing with
+
+00:32:30.600 --> 00:32:34.600
+really green, or partially completed features and functionalities?
+
+00:32:34.598 --> 00:32:39.136
+So there's not very a lot of explaining you have to do, because you're dealing with technical staff,
+
+00:32:39.996 --> 00:32:41.996
+who are knowledgeable in the technical field,
+
+00:32:42.535 --> 00:32:46.535
+And Mae knows the product in the form of really a back-end perspective.
+
+00:32:48.128 --> 00:32:50.128
+So, that's alpha. So then…
+
+00:32:50.229 --> 00:32:52.229
+pre-alpha,
+
+00:32:52.694 --> 00:32:56.694
+is development product. So that's just a development team,
+
+00:32:56.693 --> 00:32:59.253
+testing it, they're working hard on it, they're…
+
+00:32:59.266 --> 00:33:01.266
+you guys are working on it.
+
+00:33:01.501 --> 00:33:08.501
+And so, pre-alpha is like, okay, do we… this is… we feel that this is a stable enough product for the test team to test it,
+
+00:33:08.431 --> 00:33:10.431
+With some constraints, some
+
+00:33:10.459 --> 00:33:12.459
+predefined guardrails.
+
+00:33:13.456 --> 00:33:15.456
+But it will not be breaking every time they touch it.
+
+00:33:16.389 --> 00:33:18.389
+Like…
+
+00:33:18.389 --> 00:33:21.981
+So, basically, just the programmers, pretty much, but it will run without breaking.
+
+00:33:22.448 --> 00:33:24.448
+And if it does any testing, it's…
+
+00:33:24.576 --> 00:33:26.576
+a walled garden test.
+
+00:33:26.577 --> 00:33:28.503
+Mm-hmm.
+
+00:33:28.503 --> 00:33:29.219
+in specific features.
+
+00:33:30.102 --> 00:33:32.102
+Yes. And then, so then…
+
+00:33:32.102 --> 00:33:32.876
+Okay.
+
+00:33:32.876 --> 00:33:34.699
+So, just the devs is…
+
+00:33:34.700 --> 00:33:38.609
+like, pre-alpha, then alpha is within the company,
+
+00:33:39.624 --> 00:33:43.624
+And then the beta testing is within a customer or predefined set of…
+
+00:33:43.638 --> 00:33:45.638
+Users by the customer,
+
+00:33:46.091 --> 00:33:48.091
+limited population exposure.
+
+00:33:55.969 --> 00:33:59.969
+In this particular case, I will be acting somewhat like your test team,
+
+00:34:00.944 --> 00:34:02.944
+Also, as a customer, um…
+
+00:34:03.419 --> 00:34:07.419
+I, um… I'll be nice. I'm a pretty mean tester.
+
+00:34:07.735 --> 00:34:12.735
+I break… my job as part of… as a principal is to ensure quality of a product.
+
+00:34:16.654 --> 00:34:18.654
+Okay.
+
+00:34:18.653 --> 00:34:19.936
+So you guys will kind of get to see what kind of testing that happens. Some test techno- techniques.
+
+00:34:20.920 --> 00:34:22.920
+As well, uh, braking tests.
+
+00:34:23.778 --> 00:34:26.778
+Uh, limit tests, you know, those kind of…
+
+00:34:28.087 --> 00:34:31.087
+techniques, because I think those are very useful techniques to have.
+
+00:34:32.750 --> 00:34:36.750
+So I would like to share some of that with you guys as if, you know, we get more opportunities.
+
+00:34:37.729 --> 00:34:39.729
+Yeah, um, should we…
+
+00:34:39.871 --> 00:34:43.871
+model our, like, process diagrams like a…
+
+00:34:43.973 --> 00:34:48.973
+directed acycled graph where it just branches down from one
+
+00:34:51.321 --> 00:34:53.321
+Uh… nah.
+
+00:34:53.320 --> 00:34:53.906
+in order to make it more piecemeal and understandable.
+
+00:34:54.868 --> 00:34:57.868
+piecemeal it, yeah, small blocks of sectors.
+
+00:34:58.271 --> 00:35:00.271
+it'll be easier? Yeah.
+
+00:35:00.272 --> 00:35:08.599
+Yeah, so… so, like, I have this, like, one process that I want to do, but I don't want to model all of it, so I'll have, like, an arrow come from above into a…
+
+00:35:08.599 --> 00:35:16.179
+into a node, and then I'll just have it going from left to right, a bunch of arrows to blocks to model the process, and then I have it for each
+
+00:35:16.172 --> 00:35:18.172
+Kind of thing.
+
+00:35:18.986 --> 00:35:20.986
+Okay.
+
+00:35:20.987 --> 00:35:21.508
+What do you guys… what are you using to…
+
+00:35:21.591 --> 00:35:23.591
+do this, um…
+
+00:35:23.928 --> 00:35:26.928
+flow. Are you using stuff like draw.io?
+
+00:35:26.929 --> 00:35:29.932
+Yeah, I have Draw.io, and that's how I make my, uh…
+
+00:35:30.707 --> 00:35:32.707
+diagrams. Um…
+
+00:35:32.707 --> 00:35:33.514
+Okay.
+
+00:35:33.514 --> 00:35:35.670
+These are the kind of graphs that I'm…
+
+00:35:35.810 --> 00:35:37.810
+kind of thinking of.
+
+00:35:37.985 --> 00:35:39.985
+You could also, um…
+
+00:35:40.036 --> 00:35:45.036
+with the Markdown files, there is another way to do it in, uh, GitHub.
+
+00:35:44.966 --> 00:35:46.966
+Mm-hmm.
+
+00:35:46.311 --> 00:35:48.311
+Um…
+
+00:35:49.530 --> 00:35:52.530
+I don't see…
+
+00:35:52.368 --> 00:35:54.368
+In your view,
+
+00:35:54.426 --> 00:35:57.426
+Um, let me pull up my GitHub.
+
+00:35:58.089 --> 00:36:01.089
+Is there a specific file type I could make a test file?
+
+00:36:02.288 --> 00:36:05.288
+Um, in GitHub, you could create pages.
+
+00:36:06.099 --> 00:36:08.099
+pages…
+
+00:36:09.050 --> 00:36:11.050
+or wiki? Do you have that?
+
+00:36:12.732 --> 00:36:14.732
+Um, I'm in pages, I can add a domain.
+
+00:36:16.591 --> 00:36:18.591
+Um…
+
+00:36:18.591 --> 00:36:23.156
+So… I'll go, um, you should have, uh, to the right of…
+
+00:36:23.461 --> 00:36:25.461
+projects. Do you have Wiki?
+
+00:36:30.064 --> 00:36:34.064
+Is this in the organization settings or the project settings?
+
+00:36:35.047 --> 00:36:37.047
+In your actual repo, so your project.
+
+00:36:36.970 --> 00:36:39.970
+Okay, I'll go to the project settings.
+
+00:36:41.215 --> 00:36:43.215
+Settings, uh…
+
+00:36:43.214 --> 00:36:43.827
+So, not even the settings.
+
+00:36:44.949 --> 00:36:47.949
+I have pages… oh, it should be on the left or right?
+
+00:36:49.417 --> 00:36:52.417
+Um, sure, let me just highlight it. I don't…
+
+00:36:52.535 --> 00:36:54.535
+I have.
+
+00:36:55.447 --> 00:36:57.447
+I don't see a wiki.
+
+00:36:57.601 --> 00:36:59.601
+Under projects…
+
+00:37:05.486 --> 00:37:07.486
+I have a wiki in my GitHub.
+
+00:37:09.558 --> 00:37:11.558
+Next to projects.
+
+00:37:20.352 --> 00:37:24.352
+Uh, let me see if I could pull up the…
+
+00:37:26.235 --> 00:37:29.235
+project in this URL, let's see, on this browser.
+
+00:37:32.267 --> 00:37:34.267
+I separate my browsers by project.
+
+00:37:34.939 --> 00:37:36.939
+So…
+
+00:37:38.838 --> 00:37:41.838
+Sorry about that, the dial-up dropped it.
+
+00:37:46.284 --> 00:37:48.284
+You don't… I don't have…
+
+00:37:48.309 --> 00:37:50.309
+Projects, templates…
+
+00:37:50.655 --> 00:37:54.655
+Um, I have pages, um…
+
+00:37:54.656 --> 00:37:56.877
+Okay?
+
+00:37:56.877 --> 00:37:57.237
+I have branch, deploy,
+
+00:37:58.518 --> 00:38:05.518
+tags, rules, actions, models, webhook, co-pilot, environment pages, custom properties, I don't see wiki.
+
+00:38:07.889 --> 00:38:09.889
+Okay…
+
+00:38:16.832 --> 00:38:23.832
+With how it displays Markdown natively, do you think using HTML, it would do the same thing, or…?
+
+00:38:23.831 --> 00:38:25.597
+Would it not?
+
+00:38:28.020 --> 00:38:33.020
+Because then you could just make, like, a folder called wiki, and then just have a bunch of HTML files in there.
+
+00:38:34.071 --> 00:38:38.071
+Yeah, that might work. Just the thing about the wiki, um…
+
+00:38:38.840 --> 00:38:40.840
+It could be that you guys don't have it.
+
+00:38:42.063 --> 00:38:46.063
+I know, like, some wikis, I think, cost money.
+
+00:38:47.306 --> 00:38:49.306
+Um…
+
+00:38:59.134 --> 00:39:02.134
+I guess… okay, so it says to…
+
+00:39:02.861 --> 00:39:04.861
+Um, ICF.
+
+00:39:05.806 --> 00:39:08.806
+You might be disabled. I've never seen a disabled.
+
+00:39:08.805 --> 00:39:10.587
+go to your settings,
+
+00:39:12.518 --> 00:39:14.518
+Uh, respiratory settings.
+
+00:39:15.073 --> 00:39:17.073
+So you've got your settings…
+
+00:39:17.668 --> 00:39:20.668
+And then it says go to…
+
+00:39:21.101 --> 00:39:23.101
+features section.
+
+00:39:23.074 --> 00:39:25.074
+features?
+
+00:39:24.754 --> 00:39:26.754
+features… where is the…
+
+00:39:27.466 --> 00:39:29.466
+Uh…
+
+00:39:32.067 --> 00:39:35.067
+All right, so on the general tabs in your settings,
+
+00:39:35.678 --> 00:39:39.678
+for your repository. So you see a repository name, default branch, releases,
+
+00:39:39.678 --> 00:39:39.828
+general.
+
+00:39:40.203 --> 00:39:42.203
+Yeah.
+
+00:39:41.820 --> 00:39:44.820
+access, collaborators, moderator options?
+
+00:39:45.280 --> 00:39:47.280
+Um…
+
+00:39:48.010 --> 00:39:50.010
+For example…
+
+00:39:51.102 --> 00:39:53.102
+Let's see, do you have…
+
+00:39:58.270 --> 00:40:05.270
+Because, like, I have, like, the top left-right, which is code, issues, poll, actions, projects, security, insights, Settings.
+
+00:40:06.959 --> 00:40:08.959
+Do you have the view that I have?
+
+00:40:15.206 --> 00:40:18.206
+So, if you just click on General on the left tab,
+
+00:40:18.798 --> 00:40:20.798
+In your settings.
+
+00:40:28.866 --> 00:40:31.866
+You're gonna have to link it rather than upload it.
+
+00:40:36.730 --> 00:40:38.730
+Pardon?
+
+00:40:38.729 --> 00:40:40.402
+you're gonna have to link it, rather than upload it.
+
+00:40:40.425 --> 00:40:42.425
+Because it kicks me, yeah.
+
+00:40:42.426 --> 00:40:42.487
+the image?
+
+00:40:43.028 --> 00:40:45.028
+Okay.
+
+00:40:45.028 --> 00:40:45.461
+I have dial-up, so…
+
+00:40:45.687 --> 00:40:49.687
+Okay. So, um, in your GitHub,
+
+00:40:50.623 --> 00:40:52.623
+settings, you're in the settings tab, correct?
+
+00:40:52.624 --> 00:40:54.623
+Yes, for the respiratory.
+
+00:40:54.623 --> 00:40:57.174
+Okay. Uh, for the… you mean repository?
+
+00:40:57.262 --> 00:40:59.262
+repository, the…
+
+00:40:59.261 --> 00:41:00.260
+Okay.
+
+00:41:00.261 --> 00:41:01.319
+the code branch thing.
+
+00:41:01.611 --> 00:41:03.611
+Okay. Um…
+
+00:41:05.869 --> 00:41:07.869
+So, in your project…
+
+00:41:09.748 --> 00:41:12.748
+So, in the settings, so you have the repository name at the very, very top?
+
+00:41:12.748 --> 00:41:15.720
+Yep, uh, Senior Project Health Assessment.
+
+00:41:15.720 --> 00:41:15.783
+Okay.
+
+00:41:16.703 --> 00:41:18.703
+Okay, and then next one is default branch.
+
+00:41:19.582 --> 00:41:21.582
+And you have releases.
+
+00:41:23.185 --> 00:41:26.185
+social preview features okay, and…
+
+00:41:26.664 --> 00:41:28.664
+Wiki hosts, okay.
+
+00:41:27.908 --> 00:41:29.908
+Turn that on.
+
+00:41:29.908 --> 00:41:30.926
+Restrict editing to user… okay.
+
+00:41:31.227 --> 00:41:33.227
+Yeah.
+
+00:41:33.226 --> 00:41:33.864
+set button, and then just save it.
+
+00:41:33.991 --> 00:41:35.991
+Or…
+
+00:41:35.992 --> 00:41:40.304
+It should auto, uh… it should auto-do it for you. If you… make sure that's checked,
+
+00:41:40.191 --> 00:41:42.191
+Yeah.
+
+00:41:42.192 --> 00:41:42.923
+then that turns on Wiki for you.
+
+00:41:43.238 --> 00:41:45.238
+Oh, nice.
+
+00:41:45.393 --> 00:41:47.393
+And then… oh, there's Wiki.
+
+00:41:47.561 --> 00:41:51.561
+Yeah, so now you can start adding pages and take the milestone one and put it in there.
+
+00:41:55.712 --> 00:41:57.712
+Yeah.
+
+00:41:57.713 --> 00:41:59.061
+So, and then you could add your, um…
+
+00:42:01.920 --> 00:42:07.920
+something to… and most likely you'll have to do this in your job, too, is add your functional and non-functional requirements.
+
+00:42:07.819 --> 00:42:09.819
+as issues.
+
+00:42:10.070 --> 00:42:12.070
+as issues.
+
+00:42:12.071 --> 00:42:13.216
+Yes.
+
+00:42:13.216 --> 00:42:14.066
+Okay…
+
+00:42:17.615 --> 00:42:19.615
+I know how to do that.
+
+00:42:19.615 --> 00:42:20.860
+Okay.
+
+00:42:20.860 --> 00:42:22.626
+I've done that quite a few times.
+
+00:42:23.833 --> 00:42:29.833
+So, then you could start create labels and other things to market as required, non…
+
+00:42:30.724 --> 00:42:33.724
+you know, functional, non-functional, you could also categorize it as
+
+00:42:33.825 --> 00:42:35.825
+you know, could, should,
+
+00:42:37.802 --> 00:42:39.802
+Yep. Yep.
+
+00:42:39.801 --> 00:42:41.820
+Must, could, and should, right? I saw those terminologies, so which is a great Agile terminologies.
+
+00:42:41.820 --> 00:42:44.920
+So, start to play with it a little bit.
+
+00:42:45.362 --> 00:42:49.362
+I'm not looking for, and this isn't a real full-scale, right?
+
+00:42:50.204 --> 00:42:52.204
+Um, do everything has to be right.
+
+00:42:52.816 --> 00:42:57.816
+I just want you guys to get experience on it, and you guys are trying, and that's guarantees an A.
+
+00:42:58.344 --> 00:43:00.344
+Right? Put in good effort… good faith effort,
+
+00:43:00.966 --> 00:43:05.966
+get a product, get something working. If you guys wanted the problem, we just need to adjust.
+
+00:43:06.048 --> 00:43:08.048
+are must-dos.
+
+00:43:08.540 --> 00:43:10.540
+Okay? So…
+
+00:43:11.927 --> 00:43:15.927
+Like, once you get going on that part, then you could start to also add
+
+00:43:17.106 --> 00:43:19.106
+Um, your other projects,
+
+00:43:19.365 --> 00:43:21.365
+Or, like, your, um…
+
+00:43:22.952 --> 00:43:27.952
+Second, your application flow diagram, actually, you could just drop it in your wiki.
+
+00:43:28.205 --> 00:43:30.205
+Yeah, that'd be good.
+
+00:43:30.740 --> 00:43:32.740
+Ooh.
+
+00:43:32.740 --> 00:43:35.831
+And it'll show up in the wiki, so then, much easier for you to look… go, and you could be like, hey, I got this, Satoshi, can I take a look at it?
+
+00:43:36.561 --> 00:43:40.561
+You could just ping me anytime, you know, during the week, and I'll look at it, I'll give you feedback.
+
+00:43:41.177 --> 00:43:43.177
+Um, so…
+
+00:43:45.667 --> 00:43:50.667
+That should make it easier. That's gonna be more fun than working in a text file, you know, just typing things up.
+
+00:43:50.741 --> 00:43:52.741
+Yeah.
+
+00:43:52.741 --> 00:43:59.101
+Yeah. So, okay. So that gets you guys going pretty well, and also with regards to, you know, beta and pre-beta,
+
+00:43:59.326 --> 00:44:01.326
+Um…
+
+00:44:02.085 --> 00:44:04.085
+How are we doing on time? I don't see the time.
+
+00:44:05.164 --> 00:44:07.164
+I think…
+
+00:44:07.163 --> 00:44:07.445
+It is 7-11 currently.
+
+00:44:07.889 --> 00:44:09.889
+Okay, so we still have about 20 minutes.
+
+00:44:10.524 --> 00:44:12.524
+45 minutes. So, um…
+
+00:44:13.500 --> 00:44:17.500
+But we're going a little bit over the 15-minute mark, but you guys have such good questions.
+
+00:44:17.499 --> 00:44:20.602
+Um, how about in terms of, like, um…
+
+00:44:21.375 --> 00:44:23.375
+CICD, or…?
+
+00:44:25.185 --> 00:44:28.185
+C, I, C, D, what's the full name of that?
+
+00:44:29.915 --> 00:44:33.915
+CICD is continuous integration, continuous deployment.
+
+00:44:38.066 --> 00:44:42.066
+So, that will kind of fall under GitHub Actions.
+
+00:44:42.388 --> 00:44:45.388
+Okay. That's the, like…
+
+00:44:45.388 --> 00:44:45.464
+Yeah.
+
+00:44:45.907 --> 00:44:47.907
+auto build and tests.
+
+00:44:48.146 --> 00:44:50.146
+uh… kind of stuff.
+
+00:44:50.147 --> 00:44:50.405
+Mm-hmm.
+
+00:44:50.724 --> 00:44:55.724
+Yes. So it'll be… that's where you need… like, we have test planning,
+
+00:44:55.725 --> 00:44:57.914
+Fairly early in our project goals.
+
+00:44:58.534 --> 00:45:00.534
+All right, milestones.
+
+00:45:01.162 --> 00:45:07.162
+Uh… yeah, Milestone 2, test planning, right? Confirmation test, UAT, BVT test.
+
+00:45:08.180 --> 00:45:12.180
+So, once you start planning those, and you start to have a product code,
+
+00:45:12.950 --> 00:45:14.950
+you want to have those unit tests.
+
+00:45:15.898 --> 00:45:21.898
+And write your bill verification test. That's what BVT stands for. Build Verification.
+
+00:45:21.897 --> 00:45:23.129
+verification test, okay.
+
+00:45:23.129 --> 00:45:25.917
+Yes. It hits major features.
+
+00:45:27.258 --> 00:45:31.258
+that allows the… that indicates that if it passes the BVT,
+
+00:45:31.656 --> 00:45:33.656
+It's ready for testing.
+
+00:45:33.655 --> 00:45:35.419
+Mm-hmm.
+
+00:45:35.419 --> 00:45:39.255
+It's not com… like, a lot of… I don't know if you guys wrote code, I'm assuming you have,
+
+00:45:38.984 --> 00:45:40.984
+Yeah.
+
+00:45:40.983 --> 00:45:43.240
+And you try to run the F5, and you log in, it's…
+
+00:45:43.832 --> 00:45:48.832
+just crashes right away after, like, you try to log in, it's like, database not found, and it's like, oh my gosh!
+
+00:45:48.720 --> 00:45:50.720
+Yeah, that would be bad.
+
+00:45:50.720 --> 00:45:51.108
+Well,
+
+00:45:51.463 --> 00:45:53.463
+If you have a BVT, for example,
+
+00:45:54.445 --> 00:45:58.445
+When you start the website, it automatically fires, and it runs everything.
+
+00:45:59.779 --> 00:46:03.779
+Even before your test team starts to test it, or your customer starts to test it,
+
+00:46:04.400 --> 00:46:09.400
+it passed the BVT. You have a confidence level to say, this can… this is a viable product,
+
+00:46:09.232 --> 00:46:11.232
+for my team to test.
+
+00:46:11.669 --> 00:46:13.669
+Because it passes this…
+
+00:46:14.376 --> 00:46:16.376
+threshold.
+
+00:46:16.376 --> 00:46:19.904
+Yeah, minimum threshold, like, with the BVT that I run for my projects,
+
+00:46:20.584 --> 00:46:25.584
+Uh, it's a web application project, so it's written in a technology called Playwright.
+
+00:46:25.841 --> 00:46:27.841
+Uh, we had used…
+
+00:46:28.693 --> 00:46:30.693
+TypeScript actually write the code for Playwright?
+
+00:46:30.693 --> 00:46:32.488
+I like TypeScript.
+
+00:46:32.488 --> 00:46:33.870
+So, cool. So, Playwright…
+
+00:46:34.502 --> 00:46:41.502
+Um, it's actually an open source project by Microsoft. It is becoming fairly widely used, so those are actually a good tech…
+
+00:46:41.502 --> 00:46:43.473
+technical skills to have.
+
+00:46:43.697 --> 00:46:47.697
+So, it's an automated playwright, and it logs in…
+
+00:46:47.714 --> 00:46:49.714
+fills in a bunch of surveys,
+
+00:46:50.302 --> 00:46:54.302
+It goes through all the application rules and makes sure that you actually get it from A to Z.
+
+00:46:54.907 --> 00:46:56.907
+So that's how the VVT works for us.
+
+00:46:57.597 --> 00:47:01.597
+So you might be something for you. I'm happy to work with you on BVT planning.
+
+00:47:01.597 --> 00:47:03.504
+Mm-hmm.
+
+00:47:03.503 --> 00:47:07.019
+Also, and then UAT is user acceptance test.
+
+00:47:08.563 --> 00:47:14.563
+So that would be, um, I think you guys took a project management class, like, user stories?
+
+00:47:15.755 --> 00:47:19.755
+So you're used to acceptance test will be a mirror of your user stories.
+
+00:47:20.305 --> 00:47:26.305
+And you could give that to your customer, and they start to check off, that works, that works, that works. So that means the user accepted
+
+00:47:27.100 --> 00:47:31.100
+your product, though that's the test that the user will do to accept your product.
+
+00:47:32.571 --> 00:47:35.571
+Confirmation test is to confirm that your product is working.
+
+00:47:35.831 --> 00:47:37.831
+kind of a minimum test.
+
+00:47:37.815 --> 00:47:39.815
+If I click on this button, does it work?
+
+00:47:40.392 --> 00:47:42.392
+Yeah.
+
+00:47:42.392 --> 00:47:42.435
+No.
+
+00:47:42.580 --> 00:47:44.580
+You'd be surprised. I mean…
+
+00:47:44.580 --> 00:47:47.947
+Case in point today, I'm testing on other teams' product.
+
+00:47:49.064 --> 00:47:51.064
+The whole page just didn't load data.
+
+00:47:53.687 --> 00:47:57.687
+Guess that explains why they have entire libraries just for making buttons.
+
+00:47:59.781 --> 00:48:04.781
+Yeah, or they just didn't tie in the back-end table, no one looked at it. They didn't run the BVT on the page. So…
+
+00:48:04.885 --> 00:48:06.885
+Yeah.
+
+00:48:06.885 --> 00:48:07.707
+You have a product being worked on,
+
+00:48:08.069 --> 00:48:10.069
+by a… led by a senior team.
+
+00:48:10.616 --> 00:48:13.616
+member who's been with the company over 15 years that I trained,
+
+00:48:13.615 --> 00:48:17.731
+And you have two people who has five-plus years of experience,
+
+00:48:18.272 --> 00:48:21.272
+So you're looking at cumulative 25-plus years of experience,
+
+00:48:22.066 --> 00:48:24.066
+And the page didn't load.
+
+00:48:24.065 --> 00:48:27.588
+delivering a product that's supposed to go live next week with breaking changes,
+
+00:48:28.606 --> 00:48:30.606
+Because they're not doing confirmation tests.
+
+00:48:31.716 --> 00:48:33.716
+So, you know, kind of…
+
+00:48:33.714 --> 00:48:35.714
+Yeah.
+
+00:48:33.716 --> 00:48:34.293
+needs to be done.
+
+00:48:36.171 --> 00:48:38.171
+You know, it sounds like simple,
+
+00:48:39.283 --> 00:48:45.283
+But simplest tests are always the best tests, because expose… if your product is failing at the simplest test level,
+
+00:48:45.281 --> 00:48:47.281
+the new product has a lot more problems.
+
+00:48:49.165 --> 00:48:51.165
+Yeah.
+
+00:48:51.166 --> 00:48:51.968
+Yeah. I feel a bit better about my mistakes.
+
+00:48:55.987 --> 00:48:57.987
+UI mockup.
+
+00:48:57.987 --> 00:48:58.443
+We have 10 minutes.
+
+00:48:58.913 --> 00:49:04.913
+Yep, okay. With UI mockup, you could also use draw.io, and it gave me just a few things, right? It don't…
+
+00:49:04.913 --> 00:49:05.805
+Okay.
+
+00:49:05.805 --> 00:49:07.200
+No details.
+
+00:49:07.225 --> 00:49:09.225
+Keep it light.
+
+00:49:10.042 --> 00:49:13.042
+Typical UI mockups, at least from the classes I've took,
+
+00:49:13.475 --> 00:49:15.475
+shapes will do.
+
+00:49:15.514 --> 00:49:20.514
+square with the… with, like, a name of what… of what it is. This is buttoned this…
+
+00:49:20.515 --> 00:49:22.352
+has image.
+
+00:49:21.949 --> 00:49:23.949
+Mm-hmm.
+
+00:49:24.552 --> 00:49:26.552
+Yeah, I…
+
+00:49:26.553 --> 00:49:27.654
+Okay. I hope it's more than just shapes, because I'm like, what does this square mean?
+
+00:49:28.851 --> 00:49:30.851
+Yeah, I mean, kind of gives me an idea
+
+00:49:30.965 --> 00:49:34.965
+Um, any mock-up that ends up writing a lot of stuff on there,
+
+00:49:35.630 --> 00:49:39.630
+it's gonna start to create a situation where your customer gets, um…
+
+00:49:40.145 --> 00:49:42.145
+married to it.
+
+00:49:42.146 --> 00:49:43.253
+overwhelmed. Oh, married, too. Oh!
+
+00:49:42.507 --> 00:49:44.507
+they hook onto it.
+
+00:49:44.506 --> 00:49:45.885
+first presentation bias.
+
+00:49:48.262 --> 00:49:51.262
+I learned that in psychology. The first thing that you show them, they kind of…
+
+00:49:51.960 --> 00:49:53.960
+Electron to it.
+
+00:49:53.960 --> 00:49:54.594
+It anchors them, hangs on, yeah.
+
+00:49:54.594 --> 00:49:58.509
+Yeah, so especially with the more detail it'll provide,
+
+00:49:58.510 --> 00:50:04.573
+they will… they will kill you on requirements. They'll pull that as your requirement. They will not remember.
+
+00:50:04.573 --> 00:50:08.287
+They'll have a hard time remembering the progressive changes that you made to the design.
+
+00:50:09.382 --> 00:50:13.382
+So that's why you keep the UI mock-up a true mock-up.
+
+00:50:13.383 --> 00:50:13.804
+Very simple.
+
+00:50:13.803 --> 00:50:18.412
+Yeah. It's like you cut a bunch of sticky notes and said, this orange one's…
+
+00:50:18.764 --> 00:50:26.764
+a screen, this red one or pink one, is a button, and it's gonna look like this on an 8.5x11. The customer's like, that sounds great!
+
+00:50:27.788 --> 00:50:29.788
+Looks good. Really, that's enough.
+
+00:50:30.454 --> 00:50:32.454
+Yeah.
+
+00:50:32.455 --> 00:50:33.822
+Any more than that, you are going to put yourself
+
+00:50:34.546 --> 00:50:37.546
+in a hole that you can't get it yourself, ever get yourself out.
+
+00:50:39.248 --> 00:50:44.248
+So, I've been there. I've had to work with the customer, say, that's what we talked about.
+
+00:50:44.602 --> 00:50:46.602
+As we discussed, and as we went…
+
+00:50:46.966 --> 00:50:52.966
+We had to change the UI, and that became, like, a… every time I met with him, that was the thing, they don't… they didn't remember.
+
+00:50:52.966 --> 00:50:54.519
+remember it.
+
+00:50:54.518 --> 00:50:58.068
+Yeah, so first presentation bias. It just is very, very true.
+
+00:50:58.612 --> 00:51:03.612
+Um, buck tracking plan, I think you should just use the buck issues.
+
+00:51:05.419 --> 00:51:09.419
+And the project plan, again, make it into a wiki, and that'll make it easier.
+
+00:51:10.226 --> 00:51:12.226
+feel free to add pages, don't add too many.
+
+00:51:12.741 --> 00:51:17.741
+But see how you could organize it. You know, maybe the milestone, project milestone as one,
+
+00:51:18.922 --> 00:51:20.922
+project business logic, or business, um…
+
+00:51:21.376 --> 00:51:23.376
+business case as another one.
+
+00:51:23.709 --> 00:51:25.709
+UI mockup is another.
+
+00:51:25.954 --> 00:51:30.954
+application flow was another, and, you know, keep it grouped. That's enough.
+
+00:51:31.248 --> 00:51:35.248
+don't have to fill it, don't… be free to leave a bunch of stuff out.
+
+00:51:36.261 --> 00:51:40.261
+I don't want you guys to spend too much time with over-documentation,
+
+00:51:40.961 --> 00:51:42.961
+Yeah.
+
+00:51:42.962 --> 00:51:44.658
+Right? One of the Agile presentation, right, requirement is, or…
+
+00:51:44.822 --> 00:51:46.822
+principle is a really big one, is
+
+00:51:47.217 --> 00:51:50.217
+documentation, uh, functionality over documentation.
+
+00:51:50.880 --> 00:51:52.880
+Okay, functionality over documentation.
+
+00:51:54.224 --> 00:51:56.224
+Right, so you want to have documentation,
+
+00:51:56.557 --> 00:51:58.557
+But documentation should never trump
+
+00:51:58.568 --> 00:52:00.568
+your working product.
+
+00:52:01.556 --> 00:52:03.556
+If you spent so much…
+
+00:52:03.555 --> 00:52:04.364
+don't drop it, but don't focus on it.
+
+00:52:04.587 --> 00:52:06.587
+Yeah. It's important.
+
+00:52:06.587 --> 00:52:07.108
+Don't drop it.
+
+00:52:06.749 --> 00:52:08.749
+be prescribed.
+
+00:52:10.797 --> 00:52:12.797
+be metered, used just enough.
+
+00:52:14.146 --> 00:52:17.146
+But don't spend half your budget and your time
+
+00:52:17.146 --> 00:52:18.083
+on documentation.
+
+00:52:18.032 --> 00:52:20.032
+you're not Microsoft.
+
+00:52:20.032 --> 00:52:20.154
+No.
+
+00:52:20.160 --> 00:52:22.160
+Yeah.
+
+00:52:23.271 --> 00:52:25.271
+That's good on my end, uh…
+
+00:52:28.216 --> 00:52:31.216
+Kyle might have some questions, I'm not sure.
+
+00:52:32.755 --> 00:52:36.755
+And Kyle and, you know, you guys, feel free after this,
+
+00:52:36.986 --> 00:52:38.986
+think about it, shoot me a bunch of emails.
+
+00:52:39.267 --> 00:52:41.267
+Okay.
+
+00:52:41.267 --> 00:52:43.225
+Yeah. That's fine.
+
+00:52:44.935 --> 00:52:50.935
+Over-communicate is fine. If I say, you know what, too many questions, I'll let you know, but most of the time, that never happens.
+
+00:52:51.028 --> 00:52:53.028
+Okay.
+
+00:52:53.028 --> 00:52:53.446
+So, yeah.
+
+00:52:53.563 --> 00:52:55.563
+If you do an update to the, um…
+
+00:52:56.651 --> 00:53:00.651
+If you get the wiki stuff up on the GitHub, just shoot me an email.
+
+00:53:02.231 --> 00:53:04.231
+I think grading is… on this stuff is next week.
+
+00:53:04.454 --> 00:53:06.454
+Okay.
+
+00:53:06.454 --> 00:53:07.552
+I'll be looking at it. I mean, you guys met the requirements.
+
+00:53:07.553 --> 00:53:09.565
+Already.
+
+00:53:09.565 --> 00:53:10.706
+Nice.
+
+00:53:10.705 --> 00:53:12.799
+Yeah, so, I mean, good effort.
+
+00:53:12.927 --> 00:53:14.927
+I want to see where you guys go.
+
+00:53:15.446 --> 00:53:17.446
+Mm-hmm.
+
+00:53:17.446 --> 00:53:22.493
+You guys met the lubric, uh, rubric I have for week, uh, Module 1.
+
+00:53:22.493 --> 00:53:24.643
+Okay.
+
+00:53:24.643 --> 00:53:26.267
+So, milestone 1. So, good job.
+
+00:53:31.247 --> 00:53:33.247
+I have no more questions.
+
+00:53:33.265 --> 00:53:35.265
+Thank you.
+
+00:53:35.264 --> 00:53:35.700
+Okay. All right.
+
+00:53:36.770 --> 00:53:38.770
+Okay.
+
+00:53:39.151 --> 00:53:43.151
+Um, you know what? One thing I don't… did you… I didn't see it.
+
+00:53:43.347 --> 00:53:46.347
+That's not bad for not checking close enough.
+
+00:53:47.006 --> 00:53:49.006
+Oh?
+
+00:53:47.060 --> 00:53:50.060
+um… is…
+
+00:53:50.887 --> 00:53:52.887
+What technology are you going to use?
+
+00:53:53.697 --> 00:53:55.697
+Um…
+
+00:53:58.261 --> 00:54:00.261
+I think we discussed it was…
+
+00:54:02.808 --> 00:54:05.808
+was it a desktop app, Kyle?
+
+00:54:12.263 --> 00:54:14.263
+Okay?
+
+00:54:14.263 --> 00:54:16.948
+I think we haven't nailed it down, but we went through all the stuff that it needed.
+
+00:54:17.421 --> 00:54:19.421
+Okay.
+
+00:54:19.420 --> 00:54:19.641
+But not the form for prototyping.
+
+00:54:20.487 --> 00:54:23.487
+Okay, so play with it. Um, are you guys using .NET?
+
+00:54:24.238 --> 00:54:26.238
+Python, TypeScript?
+
+00:54:26.856 --> 00:54:28.856
+I know…
+
+00:54:28.855 --> 00:54:29.325
+F-sharp? I don't know F-sharp, but…
+
+00:54:29.795 --> 00:54:37.795
+I know how to bundle C++ and Python together. There's a… there's a binding where you can do that, so you can get the easy…
+
+00:54:38.101 --> 00:54:40.101
+Python libraries for graphs.
+
+00:54:42.474 --> 00:54:46.474
+You might need to do, like, a couple different codes, too. You might end up with a one set
+
+00:54:47.911 --> 00:54:49.911
+or, like, once they're writing the translation,
+
+00:54:49.887 --> 00:54:51.887
+Yeah.
+
+00:54:51.887 --> 00:54:53.622
+And another product for doing your QA.
+
+00:54:54.227 --> 00:54:56.227
+Um, so…
+
+00:54:57.486 --> 00:55:04.486
+Uh, for example, like, if you use something like Plotly and NumPy, right, that's gonna make your life much easier for DataViz.
+
+00:55:04.607 --> 00:55:06.607
+Yeah.
+
+00:55:06.606 --> 00:55:07.550
+Because they both just have built-in
+
+00:55:08.344 --> 00:55:10.344
+DataVis capabilities.
+
+00:55:21.963 --> 00:55:27.963
+Or you're like, you know what, I could get the data out, or you just want to write it in AR, because you know how to do geocodes, okay, G-code?
+
+00:55:27.964 --> 00:55:28.053
+Go nuts! I'm not good with R, but I know how to read it.
+
+00:55:28.051 --> 00:55:28.100
+So…
+
+00:55:28.101 --> 00:55:30.997
+Um, my primary languages were C++, C Sharp, and, uh, TypeScript.
+
+00:55:33.593 --> 00:55:39.593
+So, I'm alright if you guys write a command line product, that could be a UI, but, you know, it would be nice to have something with the UI.
+
+00:55:40.114 --> 00:55:42.114
+So… yeah.
+
+00:55:42.114 --> 00:55:43.139
+Yeah. Definitely you, I.
+
+00:55:43.853 --> 00:55:45.853
+Yeah. Okay, so…
+
+00:55:45.852 --> 00:55:52.584
+talk about it. I didn't put it on the list of requirements, but we… Milestone 1, so not a big deal, I was just curious.
+
+00:55:52.910 --> 00:55:54.910
+But, uh, yeah.
+
+00:55:54.912 --> 00:55:59.958
+Okay. Definitely something we should do this week, and then start doing something with prototyping mock-ups.
+
+00:56:00.143 --> 00:56:02.143
+Yeah, let's dig in, have fun.
+
+00:56:02.323 --> 00:56:04.323
+Yeah.
+
+00:56:04.321 --> 00:56:06.318
+And then update the requirements as you go. Keep it alive. I'd rather be…
+
+00:56:06.646 --> 00:56:15.646
+part of your planning process as you guys go in, like, hey, we added this, we changed this, we added this, we changed it. Or just tell me, hey, we updated the website, here are a couple of…
+
+00:56:15.646 --> 00:56:17.605
+Yeah.
+
+00:56:17.604 --> 00:56:17.731
+The wiki, here's a couple things you want to look at.
+
+00:56:17.942 --> 00:56:19.942
+So…
+
+00:56:19.943 --> 00:56:19.997
+That's why, every couple days, that's why.
+
+00:56:21.145 --> 00:56:25.145
+every day… every other day, send a little update.
+
+00:56:25.145 --> 00:56:29.728
+Or, you know, every 3 days, just more updates you can provide, it's better for you.
+
+00:56:30.288 --> 00:56:32.288
+Mm-hmm.
+
+00:56:32.288 --> 00:56:32.382
+Rather than waiting for a week.
+
+00:56:32.614 --> 00:56:34.614
+Yeah. Don't want to do that.
+
+00:56:34.615 --> 00:56:35.907
+Yeah. Okay.
+
+00:56:36.789 --> 00:56:41.789
+And then, Kyle, I know you're going through some health issues. If we need to adjust the…
+
+00:56:42.244 --> 00:56:44.244
+Um, our overall milestone and goals?
+
+00:56:44.606 --> 00:56:50.606
+Well, let's get that discussion going so that you are going to be successful, right? The goal is to have a working product.
+
+00:56:50.883 --> 00:56:52.883
+What degree? Not that…
+
+00:56:53.176 --> 00:56:55.176
+that is something we need to negotiate.
+
+00:56:55.394 --> 00:56:59.394
+Because your guys' health, mental and physical health,
+
+00:56:59.404 --> 00:57:01.404
+is really important.
+
+00:57:02.453 --> 00:57:06.453
+Just because the project plan says this don't mean you have to.
+
+00:57:07.817 --> 00:57:09.817
+we could adjust, okay? Your health,
+
+00:57:10.052 --> 00:57:12.052
+And your success is the plan.
+
+00:57:12.313 --> 00:57:17.313
+So, we just got 30 seconds, and so let's finish with that, unless you guys have one more thing to say.
+
+00:57:17.312 --> 00:57:19.572
+Okay. I'm good, thank you for your time.
+
+00:57:19.573 --> 00:57:23.228
+My pleasure. Hey, thanks, guys. This looks good, I'm really excited.
+
+00:57:25.086 --> 00:57:27.086
+I am too. See ya.
+
+00:57:27.085 --> 00:57:28.002
+All right. See ya.
+

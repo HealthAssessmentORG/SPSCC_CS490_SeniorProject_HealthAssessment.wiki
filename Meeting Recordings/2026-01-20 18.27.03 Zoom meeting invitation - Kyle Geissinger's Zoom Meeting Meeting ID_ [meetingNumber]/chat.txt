@@ -1,0 +1,16 @@
+18:45:37	 From Kyle Geissinger  to  Nils(direct message) : I've made you co-host
+18:45:45	 From Nils  to  Kyle Geissinger(direct message) : ah thanks
+18:46:06	 From Nils  to  Kyle Geissinger(direct message) : its been a long day
+18:47:14	 From Kyle Geissinger  to  Nils(direct message) : same
+18:49:08	 From Kyle Geissinger : Sorry for not having video, I'm resting with a heating pad right now.
+18:49:28	 From Kyle Geissinger : Thanks, I've got an ultrasound scheduled next week
+18:55:44	 From Kyle Geissinger : You suggested in e-mail that we meet weekly, what if every non-meeting week we sent a formal update rather than a full meeting?
+19:02:37	 From Nils  to  Kyle Geissinger(direct message) : https://en.wikipedia.org/wiki/Directed_acyclic_graph
+19:20:15	 From Kyle Geissinger : Awesome, thank you
+19:20:43	 From Kyle Geissinger : Thanks for meeting with us!
+19:21:12	 From Kyle Geissinger : We haven't nailed anything down
+19:21:17	 From Kyle Geissinger : no prototyping yet either
+19:21:43	 From Kyle Geissinger : We got a bit rushed with week 1
+19:22:38	 From Kyle Geissinger : I think we're both confident enough that we can seek out features we're looking for and use languages/tech that can do what we want
+19:23:23	 From Kyle Geissinger : We'll likely talk about it on Thursday since we have class anyways.
+19:24:30	 From Kyle Geissinger : Thank you!
