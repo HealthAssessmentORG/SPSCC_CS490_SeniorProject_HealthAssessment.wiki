@@ -1,0 +1,1545 @@
+WEBVTT
+
+
+02:14:16.766 --> 02:14:22.766
+working in a team that could be, right, somewhat challenging. So, let's figure out how we could solve this, okay?
+
+02:14:24.577 --> 02:14:28.577
+Uh, one of the things, Nils, you could do… one of the things I try to get my team to do…
+
+02:14:29.305 --> 02:14:33.305
+is to commit after. So that means a very small commit, like a couple files.
+
+02:14:34.447 --> 02:14:36.447
+All right, um, it's okay if it doesn't compile.
+
+02:14:37.252 --> 02:14:39.252
+Okay? It's okay.
+
+02:14:40.141 --> 02:14:44.141
+Because the ultimate goal is, for example, if one of our workstations goes,
+
+02:14:44.579 --> 02:14:46.579
+And we put in a couple hours of work.
+
+02:14:49.034 --> 02:14:51.034
+I'd rather have that work than to lose it.
+
+02:14:52.120 --> 02:14:54.120
+Uh, one of my employees…
+
+02:14:54.145 --> 02:14:56.145
+who's not with us anymore.
+
+02:14:56.791 --> 02:14:59.791
+he had a tendency to hoard work.
+
+02:15:00.241 --> 02:15:02.241
+like, 2 weeks of work.
+
+02:15:02.775 --> 02:15:06.775
+on this workstation, which is technically considered a, um…
+
+02:15:07.185 --> 02:15:09.185
+anti-pattern.
+
+02:15:09.185 --> 02:15:11.185
+Okay? So…
+
+02:15:11.227 --> 02:15:13.227
+So I'm at fault, okay.
+
+02:15:13.240 --> 02:15:15.240
+We'll move on.
+
+02:15:15.240 --> 02:15:17.166
+I think if you… so, anti-pattern is a pattern that's not conducive to a teamwork environment.
+
+02:15:18.451 --> 02:15:23.451
+So, that was a problem that I had with my… one of my teammates, because that actually ended up putting everyone else's work back.
+
+02:15:23.324 --> 02:15:25.324
+couple weeks.
+
+02:15:25.691 --> 02:15:29.691
+At the same time, right? Communicating a lot. How do you communicate it to me?
+
+02:15:31.004 --> 02:15:33.004
+If that was happening, you know?
+
+02:15:33.003 --> 02:15:35.499
+I think that would have been a little bit easier to understand.
+
+02:15:35.500 --> 02:15:36.562
+I… I have sent emails of updates.
+
+02:15:37.303 --> 02:15:40.303
+Yeah? So we got… I hear ya, I hear ya.
+
+02:15:43.093 --> 02:15:45.093
+So Nils has technical issues.
+
+02:15:45.092 --> 02:15:47.226
+that we have to kind of figure out how.
+
+02:15:48.619 --> 02:15:55.619
+So, if, Nils, if you push, like, a couple files, rather than pushing, like, 5 or 10 files, would that kind of allow you to push it through?
+
+02:15:56.616 --> 02:15:58.616
+One at a time, probably, but it…
+
+02:15:59.198 --> 02:16:02.198
+Depends, because then all of a sudden, like,
+
+02:16:04.076 --> 02:16:13.076
+Like, I upload a file, and then for some reason, like, a couple seconds afterwards, it's just, like, no responses, I can't, like, refresh pages at all.
+
+02:16:13.076 --> 02:16:14.992
+It's like my internet just went out.
+
+02:16:17.014 --> 02:16:20.014
+in, like, a Git command line, or…?
+
+02:16:20.848 --> 02:16:22.848
+Any internet request.
+
+02:16:24.527 --> 02:16:26.527
+Hmm.
+
+02:16:26.527 --> 02:16:29.166
+So, like, you've tried pushing with, like, a Git command line?
+
+02:16:29.165 --> 02:16:31.625
+I've tried pushing, and it has failed.
+
+02:16:32.070 --> 02:16:34.070
+Okay. I just haven't heard that.
+
+02:16:34.070 --> 02:16:34.652
+I have tried in the browser,
+
+02:16:34.112 --> 02:16:36.112
+That's all.
+
+02:16:36.112 --> 02:16:40.854
+to commit, and it has failed. It's the internet. It's not a specific application.
+
+02:16:40.854 --> 02:16:45.248
+It is the dial-up internet and CenturyLink's lack of service.
+
+02:16:46.151 --> 02:16:51.151
+That's… yeah, that's perfectly fine. I just, um… when I hear…
+
+02:16:52.115 --> 02:16:54.115
+Um, the word, like, upload?
+
+02:16:54.554 --> 02:16:58.554
+I think, like, what I'm trying to do is push. I'm not trying to upload a file
+
+02:16:58.674 --> 02:17:01.674
+to the internet to have it be hosted somewhere. Does that make sense?
+
+02:17:02.342 --> 02:17:05.342
+I just wasn't clear that you had attempted to push with Git.
+
+02:17:05.631 --> 02:17:07.631
+I hadn't realized that.
+
+02:17:07.630 --> 02:17:08.081
+that… that is an upload, though.
+
+02:17:08.109 --> 02:17:10.109
+If you're…
+
+02:17:10.110 --> 02:17:10.250
+Yes.
+
+02:17:10.798 --> 02:17:12.798
+Yep.
+
+02:17:12.797 --> 02:17:12.852
+Bye, guys. Alright, alright, we're getting technical on our conversation, we're nitpicking each other's words.
+
+02:17:13.655 --> 02:17:15.655
+That is not okay.
+
+02:17:15.561 --> 02:17:20.561
+Yep, I understand the situation now. We're good. There's… there's no, uh…
+
+02:17:22.078 --> 02:17:24.078
+issue with the upload thing. We're all good.
+
+02:17:24.078 --> 02:17:29.284
+Nils, do you have a laptop you can work on, or are you working on a laptop? Are you working on a workstation?
+
+02:17:29.685 --> 02:17:33.685
+I'm working currently on my desktop, my laptop, I've…
+
+02:17:34.310 --> 02:17:36.310
+use tape to, um…
+
+02:17:37.139 --> 02:17:43.139
+get the little thing that, uh, turns on and off my screen to set down, because it's falling apart.
+
+02:17:43.138 --> 02:17:45.276
+It doesn't have any screws, and it's just glued together.
+
+02:17:45.348 --> 02:17:47.348
+Okay?
+
+02:17:47.348 --> 02:17:51.020
+And it's been… it's been now 3 years since I've had it, and apparently it just wants to fall apart.
+
+02:17:52.679 --> 02:17:54.679
+Yeah.
+
+02:17:54.678 --> 02:17:55.219
+Okay, well, that's a bummer. Uh, because I was thinking, if you had a laptop,
+
+02:17:55.174 --> 02:17:57.174
+I could go to the library, yeah.
+
+02:17:55.708 --> 02:17:58.708
+library, or coffee shop.
+
+02:17:58.559 --> 02:18:00.559
+Yeah.
+
+02:18:00.560 --> 02:18:01.765
+Um… let's…
+
+02:18:01.986 --> 02:18:04.986
+keep an eye on it. Um, worst comes to worst.
+
+02:18:04.986 --> 02:18:09.929
+currently what I've been doing is putting my work on a USB and going to the lab and uploading it there.
+
+02:18:12.069 --> 02:18:14.069
+And how often are you able to make it to the lab?
+
+02:18:14.071 --> 02:18:15.999
+every other week.
+
+02:18:15.998 --> 02:18:17.670
+every other week, okay?
+
+02:18:18.065 --> 02:18:21.065
+Um, how does email work?
+
+02:18:22.175 --> 02:18:27.175
+That works fairly well if you can get it all in one email. That's how I've been communicating
+
+02:18:27.534 --> 02:18:29.534
+Okay? So…
+
+02:18:29.939 --> 02:18:34.939
+Rather than doing… how about, Nils, if you could get, like, certain code assets done?
+
+02:18:34.939 --> 02:18:40.527
+put in an email, send it to Kyle, and he could push, or, um, sorry, Kyle, they could push it up for you.
+
+02:18:42.478 --> 02:18:44.478
+Okay?
+
+02:18:44.478 --> 02:18:45.503
+That could work. I would just like a comment on it, saying that it's…
+
+02:18:45.519 --> 02:18:48.519
+my upload, since it tracks changes.
+
+02:18:48.519 --> 02:18:48.729
+Oh, for sure.
+
+02:18:48.729 --> 02:18:49.221
+Yep. Yeah.
+
+02:18:49.221 --> 02:18:50.733
+Yeah, um…
+
+02:18:50.752 --> 02:18:52.752
+There's also, um…
+
+02:18:52.754 --> 02:18:54.754
+How, uh…
+
+02:18:56.542 --> 02:19:00.542
+far are you exactly from, like, campus and the lab?
+
+02:19:01.093 --> 02:19:03.093
+I am an hour drive.
+
+02:19:03.093 --> 02:19:04.615
+an hour drive.
+
+02:19:03.843 --> 02:19:05.843
+No.
+
+02:19:05.794 --> 02:19:07.794
+Um…
+
+02:19:07.794 --> 02:19:08.295
+I typically have to wake up at, like,
+
+02:19:09.685 --> 02:19:11.685
+6 in order to get there.
+
+02:19:12.299 --> 02:19:18.299
+Or 7? Well, it's typically 6, because then I have to, like, make breakfast and lunch, and then I leave at 7, and then I get there at 8.
+
+02:19:18.348 --> 02:19:20.348
+Uh, Shelton, right?
+
+02:19:20.107 --> 02:19:22.107
+you know.
+
+02:19:23.765 --> 02:19:25.765
+I mean, here.
+
+02:19:26.258 --> 02:19:30.258
+And I say Shelton, it's not in, I'm out in the boonies.
+
+02:19:30.257 --> 02:19:31.608
+Right.
+
+02:19:31.664 --> 02:19:33.664
+That's just what's on my mailing address.
+
+02:19:34.519 --> 02:19:36.519
+Um…
+
+02:19:40.259 --> 02:19:44.259
+Okay, let me think about this technical issue I might have. I might be able to find a laptop.
+
+02:19:44.669 --> 02:19:46.669
+Um…
+
+02:19:47.635 --> 02:19:49.635
+somewhere.
+
+02:19:51.172 --> 02:19:53.172
+I have an older… if it's just, um…
+
+02:19:55.103 --> 02:19:57.103
+I have an older Surface,
+
+02:19:57.792 --> 02:20:00.792
+I'll send you the spec on it, Nils. If that's gonna work,
+
+02:20:00.969 --> 02:20:06.969
+It's an older machine, but at least it's gonna let you, like, plug it in, get it to a coffee shop or library, and upload it.
+
+02:20:06.969 --> 02:20:09.185
+And that could work, yeah.
+
+02:20:09.184 --> 02:20:09.250
+call it good, okay?
+
+02:20:09.667 --> 02:20:11.667
+Uh, so I'll get that.
+
+02:20:12.609 --> 02:20:18.609
+Um, it's like Surface Duo or something. It's cheaper, it's older, but it still works. I use it at…
+
+02:20:18.755 --> 02:20:20.755
+kind of use both of those real?
+
+02:20:20.958 --> 02:20:22.958
+Okay. Okay.
+
+02:20:22.957 --> 02:20:23.767
+I don't care about the age, it's just if it works, and uploads, uh…
+
+02:20:24.342 --> 02:20:26.342
+whatever Git uses,
+
+02:20:26.537 --> 02:20:28.537
+I'm not sure on its…
+
+02:20:28.536 --> 02:20:31.343
+It's Windows, so you should be able to run Windows on it.
+
+02:20:31.157 --> 02:20:33.157
+Yeah.
+
+02:20:33.157 --> 02:20:34.642
+I'll wipe it, and you could use it, and once…
+
+02:20:34.794 --> 02:20:36.794
+And I'll…
+
+02:20:37.517 --> 02:20:39.517
+we'll figure out how to get it to you.
+
+02:20:39.768 --> 02:20:44.768
+Okay. Um, I even just drop it off, or you could give me a heads up when you're heading over here.
+
+02:20:44.836 --> 02:20:46.836
+And I'll meet you.
+
+02:20:46.837 --> 02:20:50.074
+Um, also, I think Lars wants to eventually talk to you?
+
+02:20:51.056 --> 02:20:53.056
+Yeah.
+
+02:20:53.057 --> 02:20:53.139
+Yep. Yeah, he and I are touching base today.
+
+02:20:55.467 --> 02:20:57.467
+So, I'll talk to him, too.
+
+02:20:57.993 --> 02:20:59.993
+See, yeah, they're available.
+
+02:20:59.994 --> 02:21:04.338
+So, in the meantime, until that is resolved, Nils, if you could send
+
+02:21:05.164 --> 02:21:09.164
+the code assets to Kyle, and they will upload it to the cloud for us.
+
+02:21:09.165 --> 02:21:12.219
+And I put a comment in there, well, I'm not grading on
+
+02:21:12.696 --> 02:21:14.696
+Who commits what? I think…
+
+02:21:15.256 --> 02:21:17.256
+as you guys, you know, talk,
+
+02:21:17.337 --> 02:21:19.337
+As we discuss,
+
+02:21:19.563 --> 02:21:22.563
+you know, we'll call it, you know,
+
+02:21:22.794 --> 02:21:25.794
+I'm more interested in how you guys collaborate with each other.
+
+02:21:27.792 --> 02:21:35.792
+So, this is one of the great examples where you are, Nils, relying on, you know, your teammate to push something up on your behalf. This reduces both your stress,
+
+02:21:35.861 --> 02:21:37.861
+Also?
+
+02:21:38.576 --> 02:21:40.576
+So, that's a win for us.
+
+02:21:40.860 --> 02:21:42.860
+Good job.
+
+02:21:43.556 --> 02:21:45.556
+Okay.
+
+02:21:45.557 --> 02:21:45.658
+Okay.
+
+02:21:45.658 --> 02:21:45.839
+Yeah, I'm excited to be…
+
+02:21:47.714 --> 02:21:52.714
+working on the same thing, a lot of the group projects in the past have been kind of, like,
+
+02:21:52.887 --> 02:21:57.887
+Yeah, you do this part, and then I do this part, and then, like, it kind of fits together.
+
+02:21:59.173 --> 02:22:03.173
+But to, like, be actively working on all parts of a thing together, I think will be fun.
+
+02:22:05.152 --> 02:22:10.152
+So, um, I see that you guys put some of the goals, milestone goals,
+
+02:22:10.897 --> 02:22:12.897
+update in a couple places.
+
+02:22:13.683 --> 02:22:15.683
+Uh, which is awesome.
+
+02:22:16.012 --> 02:22:18.012
+Um, I saw, I think,
+
+02:22:19.481 --> 02:22:23.481
+Kyle, you created a task, create issues and tasks with pre-alpha milestone 1.
+
+02:22:23.502 --> 02:22:25.502
+Issue number 21.
+
+02:22:26.250 --> 02:22:34.250
+Um… you could use issue number 21 on GitHub, or 28, which is the milestone goals.
+
+02:22:34.616 --> 02:22:38.616
+already closed 21 as a duplicate of 28, um…
+
+02:22:38.617 --> 02:22:39.897
+Good.
+
+02:22:39.897 --> 02:22:40.765
+So we have… that one is what's set up.
+
+02:22:41.049 --> 02:22:44.049
+Okay, so let's use that one.
+
+02:22:44.049 --> 02:22:47.961
+Um, if you guys could, um…
+
+02:22:48.211 --> 02:22:50.211
+Park offline or without me.
+
+02:22:50.883 --> 02:22:56.883
+Um, in terms of the… what do you guys want to hit by Tuesday? Maybe, like, before end of the day today?
+
+02:22:56.883 --> 02:23:02.495
+One of the ways you could do that is you guys could both put your comments in, and then negotiate from there.
+
+02:23:03.342 --> 02:23:05.342
+All right, rather than trying to negotiate a…
+
+02:23:06.115 --> 02:23:08.115
+thing, when we work in asynchronously,
+
+02:23:08.115 --> 02:23:12.480
+So, Kyle, if you could put in your thoughts of what you want to accomplish,
+
+02:23:12.613 --> 02:23:14.613
+After maybe you see Nil's code?
+
+02:23:15.250 --> 02:23:20.250
+And those, you could also put it up there, or you could email it to Kyle, and then Kyle, you could put in as
+
+02:23:20.249 --> 02:23:21.037
+I'm trying to send it right now.
+
+02:23:21.038 --> 02:23:22.812
+Okay, awesome.
+
+02:23:22.811 --> 02:23:23.629
+Awesome.
+
+02:23:23.629 --> 02:23:26.267
+I just… it just depends on whether or not it wants to work or not.
+
+02:23:27.776 --> 02:23:29.776
+Yeah.
+
+02:23:28.663 --> 02:23:31.663
+Well, do what you can, um, and then…
+
+02:23:32.788 --> 02:23:36.788
+We have stuff on Saturday. Um…
+
+02:23:37.296 --> 02:23:41.296
+And, um, the main thing is, um…
+
+02:23:41.587 --> 02:23:45.587
+Aside from features and prototyping…
+
+02:23:46.283 --> 02:23:49.283
+In terms of Milestone 3, the other thing was updating…
+
+02:23:50.498 --> 02:23:57.498
+test plan and DevOps plan. Could you elaborate a little bit more on that bit, now that we have
+
+02:23:58.107 --> 02:24:00.107
+finally gotten to do some prototyping, and…
+
+02:24:01.569 --> 02:24:03.569
+go back to planning.
+
+02:24:03.568 --> 02:24:04.857
+Yeah, started getting the… yeah, I started to kind of get into Google.
+
+02:24:04.858 --> 02:24:05.640
+I haven't yet gotten to unit tests.
+
+02:24:05.555 --> 02:24:07.555
+Yeah. Okay.
+
+02:24:08.315 --> 02:24:12.315
+So, uh, let's talk about the easiest part, which is draft one of the DevOps
+
+02:24:12.439 --> 02:24:14.439
+Um, plan.
+
+02:24:15.346 --> 02:24:17.346
+So, CICD DevOps.
+
+02:24:17.235 --> 02:24:20.235
+kind of the synonymous thing. One of the things you…
+
+02:24:20.341 --> 02:24:24.341
+If this is going to be a desktop application, then your guys' DevOps plan?
+
+02:24:24.758 --> 02:24:29.758
+could be, like, there will be no DevOps, because a desktop application, there will be no automatic compilation and deployment.
+
+02:24:30.495 --> 02:24:32.495
+Okay.
+
+02:24:32.494 --> 02:24:32.806
+Okay.
+
+02:24:32.807 --> 02:24:33.836
+If you have a web application component,
+
+02:24:34.578 --> 02:24:37.578
+And you guys do want to use web-based deployment,
+
+02:24:38.416 --> 02:24:41.416
+Right? Cloud, for example, like Google Cloud,
+
+02:24:41.879 --> 02:24:45.879
+Um, because I think you guys get some free accounts with some of those platforms, right?
+
+02:24:46.754 --> 02:24:49.754
+Yeah, but I hate using them.
+
+02:24:51.063 --> 02:24:56.063
+I'm all for, if we want to just decide now, I'm all for just deciding desktop application.
+
+02:24:56.130 --> 02:24:58.130
+Yes.
+
+02:24:58.130 --> 02:25:02.409
+Alright, then your… there will be no CI… no continuous deployment.
+
+02:25:03.106 --> 02:25:07.106
+Though, um, no continuous deployment, but I think having a
+
+02:25:07.643 --> 02:25:12.643
+set of unit tests that gets run as your GitHub action when you commit.
+
+02:25:12.642 --> 02:25:13.458
+Yeah.
+
+02:25:13.457 --> 02:25:15.654
+That'll be a continuous integration practice.
+
+02:25:15.894 --> 02:25:17.894
+So you had to write some YAML files to do it?
+
+02:25:18.202 --> 02:25:23.202
+I think that putting that as a plan, it's like, hey, we are… your guys' plan is the right…
+
+02:25:23.974 --> 02:25:25.974
+you know, maybe 10 unit tests.
+
+02:25:27.203 --> 02:25:29.203
+And it gets run every time.
+
+02:25:29.885 --> 02:25:35.885
+But for our pre-alpha, like, you know, I don't have time to do that, it's pre-alpha for the alpha product, definitely want to have
+
+02:25:36.982 --> 02:25:41.982
+you know, each feature should have at least one or two unit tests, and I'll be part of the commit
+
+02:25:42.116 --> 02:25:44.116
+process.
+
+02:25:44.833 --> 02:25:46.833
+That would be good enough.
+
+02:25:46.987 --> 02:25:48.987
+Okay.
+
+02:25:48.985 --> 02:25:49.635
+And then start to kind of play with the idea of,
+
+02:25:50.280 --> 02:25:54.280
+how to get that integration going? What's the YAML file, how do I set it up?
+
+02:25:55.315 --> 02:25:57.315
+You know, in GitHub, okay?
+
+02:25:57.366 --> 02:25:59.366
+There are quite a few, um…
+
+02:25:59.533 --> 02:26:03.533
+YouTube videos out there, I mean, there's a lot. Doesn't have to be complicated.
+
+02:26:03.555 --> 02:26:05.555
+Does it run? Does it pass?
+
+02:26:06.131 --> 02:26:08.131
+That's good enough.
+
+02:26:08.132 --> 02:26:12.773
+So, are you thinking trying to get these, uh, YAML files set up
+
+02:26:13.180 --> 02:26:16.180
+being milestone 3, so by Tuesday.
+
+02:26:16.636 --> 02:26:18.636
+No, that's, like, milestone 4 or 5.
+
+02:26:18.637 --> 02:26:18.779
+Okay.
+
+02:26:19.192 --> 02:26:21.192
+Okay.
+
+02:26:21.192 --> 02:26:22.114
+Yeah.
+
+02:26:22.115 --> 02:26:23.445
+Okay, so, like, start looking into it would be Milestone 3.
+
+02:26:24.438 --> 02:26:28.438
+I start looking into it, put in, like, here's kind of what we're looking into, and what we want to do.
+
+02:26:30.257 --> 02:26:36.257
+So, goal setting for… so that's a great draft, right? So, we agree, we're… today, we're not doing continuous deployment.
+
+02:26:36.521 --> 02:26:38.521
+We want to do conditioning integration.
+
+02:26:38.669 --> 02:26:42.669
+Right, that's communicating to me, hey, this is a desktop application,
+
+02:26:44.738 --> 02:26:48.738
+So there'll be no automatic deployment of the web application. No web platform is going to be used.
+
+02:26:49.842 --> 02:26:52.842
+So that'll be one of the lines that needs to be communicated to your customer.
+
+02:26:54.264 --> 02:26:59.264
+Second one is, now we, as we say, continuous… as you guys say, continuous integration,
+
+02:26:59.533 --> 02:27:01.533
+you guys are planning to,
+
+02:27:02.139 --> 02:27:04.139
+have automatic testing,
+
+02:27:04.176 --> 02:27:06.176
+done on commit,
+
+02:27:06.895 --> 02:27:08.895
+in GitHub.
+
+02:27:10.040 --> 02:27:12.040
+So that means that you're going to have a, um…
+
+02:27:12.194 --> 02:27:14.194
+pull request.
+
+02:27:14.336 --> 02:27:17.336
+And then have that do the validation as you commit.
+
+02:27:19.687 --> 02:27:21.687
+then that's enough.
+
+02:27:21.687 --> 02:27:24.590
+Okay. Um, I have a… I have a GitHub issue that's a task for
+
+02:27:25.673 --> 02:27:29.673
+Um, doing more with the test plan, and that was a milestone 3 thing.
+
+02:27:30.574 --> 02:27:33.574
+Um, so I'm gonna edit it to just be…
+
+02:27:34.008 --> 02:27:36.008
+testing plan and add in…
+
+02:27:36.008 --> 02:27:39.109
+YAML testing on commit in GitHub.
+
+02:27:40.086 --> 02:27:49.086
+research for Milestone 3, implement later. And so then, um, if we do look more into YAMLs and have more info… why… whatever.
+
+02:27:49.603 --> 02:27:51.603
+Yup.
+
+02:27:51.603 --> 02:27:55.151
+Um, we can throw it into that GitHub issue, and that'll be what we're working on for Milestone 3.
+
+02:27:56.145 --> 02:27:58.145
+Okay.
+
+02:27:58.145 --> 02:28:00.175
+Yes. Yeah, and you could continue to edit your current issue.
+
+02:28:00.304 --> 02:28:02.304
+to continue to update it, too.
+
+02:28:02.959 --> 02:28:04.959
+Yeah. Um…
+
+02:28:04.958 --> 02:28:06.369
+Yeah. And it should say, like, in the history, like,
+
+02:28:06.429 --> 02:28:09.429
+issue name change to blah blah blah, or whatever.
+
+02:28:11.599 --> 02:28:18.599
+And then if you find good resources, URLs, links, you know, put it at the bottom, like, references or citations, just put it down there.
+
+02:28:19.001 --> 02:28:22.001
+Because that way you could… sometimes when your browser updates and you lose your…
+
+02:28:22.000 --> 02:28:25.719
+you know, tabs, this will at least let you maintain some of that information.
+
+02:28:27.015 --> 02:28:30.015
+So, okay, so now update test plan.
+
+02:28:30.015 --> 02:28:37.523
+Right? So, last time, Milestone 2, we were a little bit light on what the tests are for, so this time,
+
+02:28:38.230 --> 02:28:40.230
+All right? If you're going to have a desktop application,
+
+02:28:41.215 --> 02:28:43.215
+I think you had, like, a quick BVT on it.
+
+02:28:43.454 --> 02:28:45.454
+So, we want to say…
+
+02:28:46.733 --> 02:28:48.733
+So you've got a BVT, you're going to have test, uh, unit tests.
+
+02:28:49.337 --> 02:28:54.337
+So, how many tests do you guys want to have? What kind of unit tests do you want to have?
+
+02:28:55.368 --> 02:29:01.368
+Um, confirmation test. So then, in terms of confirmation tests, for example, right now, with your…
+
+02:29:01.447 --> 02:29:05.447
+Um, pre-alpha, you probably want some confirmation tests.
+
+02:29:05.882 --> 02:29:07.882
+Yeah.
+
+02:29:07.880 --> 02:29:08.718
+So, for example, you said you can generate 100 records.
+
+02:29:10.795 --> 02:29:12.795
+Yeah, um…
+
+02:29:12.795 --> 02:29:12.895
+Okay? Are there 100 records?
+
+02:29:13.149 --> 02:29:15.149
+I think at this point,
+
+02:29:15.887 --> 02:29:19.887
+the test plan or unit test should be, like, functionality tests.
+
+02:29:21.517 --> 02:29:25.517
+Rather than, like, little minutiae, does this data structure work correctly?
+
+02:29:25.658 --> 02:29:27.658
+Mm-hmm.
+
+02:29:27.657 --> 02:29:28.969
+that can come…
+
+02:29:28.970 --> 02:29:31.104
+Later, does it do the thing?
+
+02:29:32.801 --> 02:29:35.801
+Yeah. Does it look like it's doing the thing? It's fine.
+
+02:29:37.475 --> 02:29:39.475
+Um, yeah, there…
+
+02:29:39.474 --> 02:29:40.432
+So, if I click on a button, does it do something?
+
+02:29:42.812 --> 02:29:52.812
+Um, there is 100 records on the database, they're inserted into SQL database. Uh, I switched to PostgreSQL on my own computer, so that we have the same
+
+02:29:53.086 --> 02:29:57.086
+language, um, so we're not doing MySQL in another one.
+
+02:29:57.086 --> 02:29:57.829
+different… oh, okay.
+
+02:29:58.134 --> 02:30:08.134
+Um, so, yeah, I can generate 100 things, they go in there, I verify they're in there in PGAdmin, and I can see them there, I can select them.
+
+02:30:10.407 --> 02:30:12.407
+Yeah.
+
+02:30:12.407 --> 02:30:14.969
+So each of those are, like, confirmation test goals, right? So you could put those in there, boom, boom, boom, boom, boom, boom.
+
+02:30:14.968 --> 02:30:17.656
+Um, the next one, probably Kyle,
+
+02:30:17.698 --> 02:30:19.698
+for… to do is…
+
+02:30:20.195 --> 02:30:22.195
+Are they different, or are they the same?
+
+02:30:22.847 --> 02:30:26.847
+Yes, Faker has a thing to make them unique, so they are all unique.
+
+02:30:28.503 --> 02:30:30.503
+But are they unique in a database?
+
+02:30:31.080 --> 02:30:35.080
+So, like, confirm that, too. Put it in… I know it sounds ridiculous, but you're like…
+
+02:30:35.081 --> 02:30:35.247
+Yeah, okay. Makes sense, yeah.
+
+02:30:36.052 --> 02:30:38.052
+Is it the same, or is it different?
+
+02:30:38.874 --> 02:30:40.874
+So, good. All right.
+
+02:30:42.274 --> 02:30:45.274
+So, like, those are the tests for confirmation tests.
+
+02:30:47.366 --> 02:30:53.366
+And start to put those in, like what you guys just said? Great. And nils, right? You got, like,
+
+02:30:53.964 --> 02:30:55.964
+Does it connect to the database? Can I pull out data?
+
+02:30:56.936 --> 02:30:58.936
+Yeah, um…
+
+02:30:58.937 --> 02:31:00.654
+Boom database. Boom. Functional testing, like you said.
+
+02:31:01.395 --> 02:31:03.395
+Let's put those in there as much as you can. Right now is…
+
+02:31:03.657 --> 02:31:09.657
+You don't have… getting into the mindset of test planning before your product is available,
+
+02:31:10.631 --> 02:31:12.631
+takes a lot of experience and time.
+
+02:31:13.835 --> 02:31:17.835
+So, right now, the best thing to do is, as you implement the product,
+
+02:31:19.540 --> 02:31:22.540
+look into what can you do, what should you do? And then…
+
+02:31:23.493 --> 02:31:26.493
+you know, as you guys go towards
+
+02:31:27.479 --> 02:31:31.479
+Next quarter, milestone 6, 7, 8, 9, and 10
+
+02:31:31.911 --> 02:31:35.911
+really start to plan to make… see, how can you make this a good product?
+
+02:31:35.911 --> 02:31:38.391
+as you guys start to have more solid
+
+02:31:38.513 --> 02:31:40.513
+structure in your mind?
+
+02:31:41.007 --> 02:31:43.007
+As to what kind of product you're dealing with.
+
+02:31:44.548 --> 02:31:49.548
+Uh, Nils, what do you want to call the, uh, branch with all your code in it?
+
+02:31:50.560 --> 02:31:52.560
+I guess…
+
+02:31:53.419 --> 02:31:55.419
+TypeScript main?
+
+02:31:56.118 --> 02:32:01.118
+I'm not sure which technology you were using last time you told me you were using Python.
+
+02:32:02.580 --> 02:32:09.580
+Oh, my… yeah, my thing is just a Python script that just puts stuff into the database so we can work with the database.
+
+02:32:09.435 --> 02:32:11.435
+That's all it is.
+
+02:32:11.435 --> 02:32:12.619
+Okay.
+
+02:32:12.619 --> 02:32:14.064
+It's not, like, a main program or anything.
+
+02:32:14.857 --> 02:32:16.857
+All right.
+
+02:32:16.858 --> 02:32:20.577
+How about, Nils, you're working on, like, the data pool portion right now, right? And the translator?
+
+02:32:20.953 --> 02:32:26.953
+Uh, the mapping, polling, and then I have, like, a little generation thing in there.
+
+02:32:27.671 --> 02:32:29.671
+Okay.
+
+02:32:29.671 --> 02:32:30.648
+Because I didn't have access to the Python part.
+
+02:32:30.913 --> 02:32:32.913
+Right. So, um…
+
+02:32:34.816 --> 02:32:37.816
+How about we call it pre-alpha proto… or, like, a pre-alpha?
+
+02:32:38.534 --> 02:32:40.534
+Branch.
+
+02:32:40.897 --> 02:32:42.897
+Okay, we could do that.
+
+02:32:42.897 --> 02:32:45.332
+Okay. And then, Kyle, would you send…
+
+02:32:45.333 --> 02:32:46.167
+As long as you're okay with it, Nils.
+
+02:32:46.401 --> 02:32:48.401
+Yeah, I…
+
+02:32:48.574 --> 02:32:50.574
+I'm…
+
+02:32:50.574 --> 02:32:51.398
+I'm not too broken up on what it's called.
+
+02:32:51.376 --> 02:32:53.376
+Yeah.
+
+02:32:53.375 --> 02:32:55.223
+I would be, but that's me, personally.
+
+02:32:56.714 --> 02:32:59.714
+So… and they come up with the name… a better name than this.
+
+02:33:00.617 --> 02:33:02.617
+Make it fun.
+
+02:33:04.356 --> 02:33:08.356
+You… when I had a bigger team, until we turned in a lot more leaner,
+
+02:33:09.294 --> 02:33:12.294
+Um, we used to give, um, animal names.
+
+02:33:12.524 --> 02:33:14.524
+to our projects.
+
+02:33:15.513 --> 02:33:17.513
+like, one of the projects was called Man of War.
+
+02:33:18.289 --> 02:33:20.289
+like the jellyfish.
+
+02:33:20.690 --> 02:33:22.690
+Because, right, Man O' War is actually…
+
+02:33:22.691 --> 02:33:22.867
+I like that one.
+
+02:33:22.867 --> 02:33:27.980
+amalgamation, like, 5, 7 different organisms. It's a colony, right?
+
+02:33:28.204 --> 02:33:30.204
+Mm-hmm.
+
+02:33:30.206 --> 02:33:32.991
+And this product actually was comprised of many, many different sub-components.
+
+02:33:33.354 --> 02:33:37.354
+they're all different projects that worked kind of together somehow.
+
+02:33:38.015 --> 02:33:42.015
+So, we can, um… that was one of the names. Another one was, like, Tarzir.
+
+02:33:42.703 --> 02:33:47.703
+you know, I kind of tried to pique some obscure animals, and that made it fun for us, you know, like mantis shrimp.
+
+02:33:47.877 --> 02:33:49.877
+They're like, what the heck's a mantis shrimp?
+
+02:33:51.113 --> 02:33:53.113
+You know, I picked it before we got internet memed.
+
+02:33:54.107 --> 02:34:00.107
+So, um, if you want to have a fun name, because, you know, one of the ways to draw an audience is to have a fun name.
+
+02:34:00.195 --> 02:34:02.195
+And also, it makes it fun for you guys.
+
+02:34:04.480 --> 02:34:06.480
+So, ultimately, they come with a name, don't have to be now.
+
+02:34:07.638 --> 02:34:14.638
+Um, and then Kyle, same for, um, for you. As you have your commits, if you could also send that as a DIP file,
+
+02:34:15.347 --> 02:34:17.347
+or an email body to Nils?
+
+02:34:17.856 --> 02:34:20.856
+That way, Nils could have access to your assets as well.
+
+02:34:20.855 --> 02:34:23.636
+Yeah, let me do that real quick.
+
+02:34:25.876 --> 02:34:30.876
+And then, you know, you guys have text messages, so if you have some, you might want to message each other, say, got some for ya.
+
+02:34:30.876 --> 02:34:32.872
+And I just emailed you.
+
+02:34:32.872 --> 02:34:35.645
+then I'll be a good way. Or if you guys have…
+
+02:34:36.608 --> 02:34:38.608
+Discord, or Teams, or…
+
+02:34:39.042 --> 02:34:41.042
+No, that does work, too.
+
+02:34:44.182 --> 02:34:52.182
+Um, I'll also send you… I've been keeping the, um, transcripts from our Zoom meetings in a specific place, but it's hosted on…
+
+02:34:52.880 --> 02:34:55.880
+GitHub, um, so I'll send those…
+
+02:34:56.380 --> 02:34:58.380
+In a separate way.
+
+02:34:59.759 --> 02:35:01.759
+not work.
+
+02:35:03.094 --> 02:35:06.094
+I'm thinking on what else, um…
+
+02:35:08.874 --> 02:35:10.874
+I don't know, a coffin.
+
+02:35:13.186 --> 02:35:18.186
+Oh, what was it? It was Playwright. I didn't get to that part either, um…
+
+02:35:19.857 --> 02:35:22.857
+It's a pre-alpha, man. Don't worry about it, but put it on your…
+
+02:35:22.857 --> 02:35:25.195
+like, miles… yeah.
+
+02:35:25.195 --> 02:35:25.550
+lists…
+
+02:35:27.689 --> 02:35:31.689
+maybe make a, um, issue, like, things to research?
+
+02:35:32.808 --> 02:35:34.808
+Yeah, that would…
+
+02:35:36.007 --> 02:35:38.007
+Where is it there's issues?
+
+02:35:40.666 --> 02:35:42.666
+Oh god, it's being slow again.
+
+02:35:46.456 --> 02:35:48.456
+So, good luck to you in those, this internet.
+
+02:35:48.448 --> 02:35:50.448
+accessibility really sucks.
+
+02:35:51.455 --> 02:35:56.455
+Yeah. Again, I thought it would be at least reliable.
+
+02:35:57.275 --> 02:36:00.275
+not necessarily fast, because they have a monopoly here.
+
+02:36:03.913 --> 02:36:05.913
+who you're going through? Comcast?
+
+02:36:05.573 --> 02:36:07.573
+CenturyLink.
+
+02:36:07.170 --> 02:36:09.170
+CenturyLink.
+
+02:36:09.170 --> 02:36:10.113
+Lumen Technologies.
+
+02:36:10.284 --> 02:36:12.284
+Oh, yeah.
+
+02:36:12.927 --> 02:36:20.927
+they have an Ars Technica article on them that, um, they're trying to pull out of rural service.
+
+02:36:20.927 --> 02:36:26.401
+So what they're doing is they're letting it rot so that eventually the city will
+
+02:36:26.674 --> 02:36:28.674
+let go of the contract.
+
+02:36:28.870 --> 02:36:30.870
+rather than them violating it.
+
+02:36:31.291 --> 02:36:33.291
+Or some kind of thing.
+
+02:36:36.561 --> 02:36:40.561
+Bummer. I guess your only other option you have is then is…
+
+02:36:41.109 --> 02:36:43.109
+satellite internet.
+
+02:36:43.110 --> 02:36:43.452
+Starlink? Yeah.
+
+02:36:43.412 --> 02:36:46.412
+And that's, like, $2,000 and a waitlist.
+
+02:36:46.527 --> 02:36:48.527
+Okay.
+
+02:36:48.888 --> 02:36:50.888
+just to get started, huh?
+
+02:36:50.889 --> 02:36:53.528
+Yes, that's just to get started. That's not for service.
+
+02:36:53.730 --> 02:36:58.730
+Right. Do you have… are you able to use, like, T-Mobile? Um…
+
+02:37:00.238 --> 02:37:05.238
+I do have T-Mobile, but the internet, um, not internet, but the cell service goes in and out.
+
+02:37:05.125 --> 02:37:07.125
+Okay.
+
+02:37:07.125 --> 02:37:08.841
+I typically use my phone for when I need to be away from here.
+
+02:37:09.608 --> 02:37:11.608
+Like, when I'm in the city.
+
+02:37:11.776 --> 02:37:15.776
+Mm-hmm. One of my employees, he lives, um, at Pioneer.
+
+02:37:16.040 --> 02:37:19.040
+He lives out in the rural Montana, and until he got…
+
+02:37:19.571 --> 02:37:22.571
+They pull, uh, fiber to…
+
+02:37:23.199 --> 02:37:27.199
+like most of the state ended up, like, his particular area, everyone got fiber.
+
+02:37:27.561 --> 02:37:29.561
+Mm-hmm.
+
+02:37:29.609 --> 02:37:31.609
+He was using…
+
+02:37:31.840 --> 02:37:33.840
+T-Mobile…
+
+02:37:34.374 --> 02:37:36.374
+Um…
+
+02:37:37.035 --> 02:37:39.035
+direct line of sight, um…
+
+02:37:39.034 --> 02:37:40.947
+Yeah. I know that.
+
+02:37:40.947 --> 02:37:41.263
+internet.
+
+02:37:42.187 --> 02:37:44.187
+Yeah, but that means that he couldn't have any trees.
+
+02:37:44.769 --> 02:37:46.769
+Yeah.
+
+02:37:46.767 --> 02:37:50.863
+Yeah, and where you probably are, is there a buttload of trees, which I'm kind of jelly, but…
+
+02:37:51.230 --> 02:37:53.230
+You know, about…
+
+02:37:53.231 --> 02:38:01.281
+There's a giant island, Squawkson Island, with a bunch of trees on it, and that's an Indian reservation, so those aren't going anywhere. And the cell tower is literally on the other side of that island.
+
+02:38:01.489 --> 02:38:03.489
+Mm-hmm.
+
+02:38:03.489 --> 02:38:04.650
+And that's why there's no sales service out here.
+
+02:38:06.349 --> 02:38:10.349
+And then, for you, the internet through satellite, like, direct, is
+
+02:38:10.362 --> 02:38:12.362
+horrible.
+
+02:38:12.363 --> 02:38:13.713
+Mm-hmm.
+
+02:38:13.711 --> 02:38:14.771
+My good friend, um…
+
+02:38:15.649 --> 02:38:17.649
+Actually, my business partner with the dojo.
+
+02:38:18.705 --> 02:38:20.705
+She lives in Olympia.
+
+02:38:21.413 --> 02:38:25.413
+just about 2 miles, maybe less than 5 miles from my house.
+
+02:38:27.951 --> 02:38:30.951
+you don't get Comcast internet, so he has DirecTV.
+
+02:38:33.120 --> 02:38:35.120
+Less than, um, yeah, he…
+
+02:38:36.139 --> 02:38:40.139
+There's terrible bandwidth, I can't do anything, he brings it to the dojo.
+
+02:38:41.230 --> 02:38:45.230
+Which is, like, 2 miles from his house to get internet, and he has high-speed internet.
+
+02:38:45.230 --> 02:38:46.294
+Yeah.
+
+02:38:46.294 --> 02:38:47.848
+So, even over here, it's a problem.
+
+02:38:47.847 --> 02:38:50.626
+The… the only positive is that
+
+02:38:50.844 --> 02:38:55.844
+in construction, the PUD is making fiber available, but it's
+
+02:38:55.704 --> 02:38:57.704
+it's been slow.
+
+02:38:57.705 --> 02:38:58.989
+Mm-hmm.
+
+02:38:59.686 --> 02:39:03.686
+Um, the cables are up, but they're still going through the engineering phase.
+
+02:39:05.948 --> 02:39:07.948
+Lisa going, Gig?
+
+02:39:07.948 --> 02:39:08.244
+So, eventually I'll have fiber.
+
+02:39:08.237 --> 02:39:10.237
+But not right now.
+
+02:39:10.239 --> 02:39:12.133
+Yeah. You might have fiber before we do here.
+
+02:39:13.984 --> 02:39:15.984
+zip phi.
+
+02:39:15.984 --> 02:39:19.512
+been trying to pull Fiverr, but I've been waiting for, like, 2 years, and…
+
+02:39:20.494 --> 02:39:25.494
+They got construction signs up, and they got wires, and they pulled detect… they ran where…
+
+02:39:25.889 --> 02:39:27.889
+decide where they're gonna put all the wires, and…
+
+02:39:29.941 --> 02:39:31.941
+depended the street, but it's starting to fade.
+
+02:39:32.409 --> 02:39:34.409
+Yeah.
+
+02:39:34.410 --> 02:39:35.366
+Yeah, so, well, good luck.
+
+02:39:35.230 --> 02:39:37.230
+Um…
+
+02:39:37.330 --> 02:39:40.330
+got, you know, email back and forth, that'd be good.
+
+02:39:41.002 --> 02:39:43.002
+Yes, email.
+
+02:39:43.002 --> 02:39:44.878
+Uh, let me know if…
+
+02:39:44.880 --> 02:39:48.898
+Uh, the zip I sent with the… with my Python script.
+
+02:39:48.845 --> 02:39:50.845
+works…
+
+02:39:51.689 --> 02:39:53.689
+Um, if you're able to download that.
+
+02:39:53.690 --> 02:39:53.772
+Yeah.
+
+02:39:54.752 --> 02:39:59.752
+If not, um, I can just, like, send you the text of the Python script.
+
+02:40:02.984 --> 02:40:05.984
+Yeah, I'm just waiting for it to respond back.
+
+02:40:06.614 --> 02:40:08.614
+Um…
+
+02:40:09.564 --> 02:40:14.564
+I've just found that email works really well on my dial-up system.
+
+02:40:14.870 --> 02:40:19.870
+I think it's due to how pop works, the service protocol for email.
+
+02:40:20.312 --> 02:40:22.312
+And just old infrastructure…
+
+02:40:23.466 --> 02:40:25.466
+Yeah.
+
+02:40:25.466 --> 02:40:26.207
+better able to handle that type of thing.
+
+02:40:28.467 --> 02:40:33.467
+I have found that modern applications just do not have the tolerances for dial-up.
+
+02:40:33.640 --> 02:40:35.640
+Yeah.
+
+02:40:36.348 --> 02:40:38.348
+You're gonna dial up, as in…
+
+02:40:38.509 --> 02:40:40.509
+It comes through the phone game.
+
+02:40:39.568 --> 02:40:42.568
+Alright, it's slower than ISDN?
+
+02:40:44.511 --> 02:40:49.511
+I'm not sure, it just comes… it comes through the phone cable, it's a bare copper wire buried underground.
+
+02:40:49.648 --> 02:40:51.648
+Mm-hmm. Yeah.
+
+02:40:52.779 --> 02:40:57.779
+I'm… I'm not sure of the exact technology. It might be DSL?
+
+02:40:58.305 --> 02:41:01.305
+Oh, DSL, yeah, that's good, that's a lot more stable.
+
+02:41:03.283 --> 02:41:05.283
+it… it doesn't, um…
+
+02:41:05.284 --> 02:41:08.182
+Um, we used to do, like, dual DSL, so around 2 phone lines, and then…
+
+02:41:08.695 --> 02:41:10.695
+Yeah,
+
+02:41:10.693 --> 02:41:11.428
+get better bandwidth, but that's expensive.
+
+02:41:12.464 --> 02:41:22.464
+That used to be the case out here, but again, CenturyLink is getting rid of all of its services. We only can use one of our phone cables. We used to have better bandwidth when we had 12 of the cables coming down.
+
+02:41:24.225 --> 02:41:26.225
+We had, like, 12 different modems all synced up, but then this…
+
+02:41:27.214 --> 02:41:31.214
+But then CenturyLink just turned it off on their end, and they're like, yep, sorry, we're not doing this anymore.
+
+02:41:31.214 --> 02:41:33.129
+Because then you have almost a T1 speed.
+
+02:41:34.367 --> 02:41:38.367
+Yeah, it was so good. I had better internet service 10 years ago.
+
+02:41:39.883 --> 02:41:44.883
+Yeah, that's, uh, my first… when I started working here, our building,
+
+02:41:44.884 --> 02:41:47.367
+We ran, yeah, I think 12 DSLs.
+
+02:41:49.400 --> 02:41:51.400
+Because that's the only way we could get T1.
+
+02:41:51.725 --> 02:41:53.725
+Yeah.
+
+02:41:53.725 --> 02:41:54.567
+Yeah.
+
+02:41:54.313 --> 02:41:56.313
+it's just… ugh.
+
+02:41:56.313 --> 02:41:58.080
+Yeah.
+
+02:41:58.749 --> 02:42:01.749
+I'm still downloading it, so… it's… it's whatever.
+
+02:42:01.752 --> 02:42:03.752
+Okay.
+
+02:42:06.153 --> 02:42:08.153
+Yeah.
+
+02:42:08.153 --> 02:42:08.553
+Package size matters too, but okay, looks like Kyle and Nils, good job.
+
+02:42:08.555 --> 02:42:13.555
+I think surmounted the biggest hurdle of this project, which was getting assets across.
+
+02:42:14.006 --> 02:42:16.006
+to each of you, um…
+
+02:42:16.006 --> 02:42:17.343
+Yeah.
+
+02:42:17.344 --> 02:42:18.138
+And then as we go forward, so…
+
+02:42:18.138 --> 02:42:20.869
+Please update the, uh, Issue 28.
+
+02:42:20.868 --> 02:42:26.287
+with you guys' ideas, and once you guys reach a consensus, or good enough consensus with
+
+02:42:26.729 --> 02:42:31.729
+Right? Today, then put your name next to the task that you guys are going to work on.
+
+02:42:32.536 --> 02:42:34.536
+Okay.
+
+02:42:34.538 --> 02:42:34.797
+That way…
+
+02:42:34.796 --> 02:42:35.663
+like a check-in thing.
+
+02:42:35.804 --> 02:42:43.804
+Yeah, check in, or like, hey, I want to take… I'm gonna take this task, you take that task, or, you know, I'll take this one, you're taking that one, great, that way it prevents double work.
+
+02:42:45.343 --> 02:42:48.343
+And then you guys also then know how to interface with each other.
+
+02:42:49.049 --> 02:42:51.049
+Mm-hmm.
+
+02:42:51.048 --> 02:42:52.752
+Yeah, I'll get, um…
+
+02:42:53.793 --> 02:42:56.793
+I'll get what you have, or the code that you sent me,
+
+02:42:57.044 --> 02:43:00.044
+uh, running on my machine, and…
+
+02:43:00.044 --> 02:43:03.674
+look at it and then we'll be on the same page.
+

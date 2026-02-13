@@ -1,0 +1,517 @@
+12:06:50 working in a team that could be, right, somewhat challenging. So, let's figure out how we could solve this, okay?
+12:06:58 Uh, one of the things, Nils, you could do… one of the things I try to get my team to do…
+12:07:03 is to commit after. So that means a very small commit, like a couple files.
+12:07:08 All right, um, it's okay if it doesn't compile.
+12:07:11 Okay? It's okay.
+12:07:14 Because the ultimate goal is, for example, if one of our workstations goes,
+12:07:19 And we put in a couple hours of work.
+12:07:23 I'd rather have that work than to lose it.
+12:07:27 Uh, one of my employees…
+12:07:29 who's not with us anymore.
+12:07:31 he had a tendency to hoard work.
+12:07:35 like, 2 weeks of work.
+12:07:37 on this workstation, which is technically considered a, um…
+12:07:42 anti-pattern.
+12:07:44 Okay? So…
+12:07:46 So I'm at fault, okay.
+12:07:48 We'll move on.
+12:07:46 I think if you… so, anti-pattern is a pattern that's not conducive to a teamwork environment.
+12:07:52 So, that was a problem that I had with my… one of my teammates, because that actually ended up putting everyone else's work back.
+12:07:58 couple weeks.
+12:08:00 At the same time, right? Communicating a lot. How do you communicate it to me?
+12:08:05 If that was happening, you know?
+12:08:07 I think that would have been a little bit easier to understand.
+12:08:08 I… I have sent emails of updates.
+12:08:12 Yeah? So we got… I hear ya, I hear ya.
+12:08:17 So Nils has technical issues.
+12:08:19 that we have to kind of figure out how.
+12:08:22 So, if, Nils, if you push, like, a couple files, rather than pushing, like, 5 or 10 files, would that kind of allow you to push it through?
+12:08:30 One at a time, probably, but it…
+12:08:33 Depends, because then all of a sudden, like,
+12:08:37 Like, I upload a file, and then for some reason, like, a couple seconds afterwards, it's just, like, no responses, I can't, like, refresh pages at all.
+12:08:47 It's like my internet just went out.
+12:08:51 in, like, a Git command line, or…?
+12:08:55 Any internet request.
+12:08:59 Hmm.
+12:08:59 So, like, you've tried pushing with, like, a Git command line?
+12:09:02 I've tried pushing, and it has failed.
+12:09:06 Okay. I just haven't heard that.
+12:09:06 I have tried in the browser,
+12:09:09 That's all.
+12:09:09 to commit, and it has failed. It's the internet. It's not a specific application.
+12:09:15 It is the dial-up internet and CenturyLink's lack of service.
+12:09:20 That's… yeah, that's perfectly fine. I just, um… when I hear…
+12:09:26 Um, the word, like, upload?
+12:09:29 I think, like, what I'm trying to do is push. I'm not trying to upload a file
+12:09:33 to the internet to have it be hosted somewhere. Does that make sense?
+12:09:36 I just wasn't clear that you had attempted to push with Git.
+12:09:40 I hadn't realized that.
+12:09:41 that… that is an upload, though.
+12:09:43 If you're…
+12:09:43 Yes.
+12:09:45 Yep.
+12:09:42 Bye, guys. Alright, alright, we're getting technical on our conversation, we're nitpicking each other's words.
+12:09:48 That is not okay.
+12:09:50 Yep, I understand the situation now. We're good. There's… there's no, uh…
+12:09:56 issue with the upload thing. We're all good.
+12:09:58 Nils, do you have a laptop you can work on, or are you working on a laptop? Are you working on a workstation?
+12:10:04 I'm working currently on my desktop, my laptop, I've…
+12:10:09 use tape to, um…
+12:10:11 get the little thing that, uh, turns on and off my screen to set down, because it's falling apart.
+12:10:17 It doesn't have any screws, and it's just glued together.
+12:10:20 Okay?
+12:10:21 And it's been… it's been now 3 years since I've had it, and apparently it just wants to fall apart.
+12:10:27 Yeah.
+12:10:25 Okay, well, that's a bummer. Uh, because I was thinking, if you had a laptop,
+12:10:30 I could go to the library, yeah.
+12:10:32 library, or coffee shop.
+12:10:33 Yeah.
+12:10:34 Um… let's…
+12:10:36 keep an eye on it. Um, worst comes to worst.
+12:10:38 currently what I've been doing is putting my work on a USB and going to the lab and uploading it there.
+12:10:46 And how often are you able to make it to the lab?
+12:10:48 every other week.
+12:10:50 every other week, okay?
+12:10:53 Um, how does email work?
+12:10:56 That works fairly well if you can get it all in one email. That's how I've been communicating
+12:11:02 Okay? So…
+12:11:04 Rather than doing… how about, Nils, if you could get, like, certain code assets done?
+12:11:09 put in an email, send it to Kyle, and he could push, or, um, sorry, Kyle, they could push it up for you.
+12:11:17 Okay?
+12:11:16 That could work. I would just like a comment on it, saying that it's…
+12:11:21 my upload, since it tracks changes.
+12:11:21 Oh, for sure.
+12:11:21 Yep. Yeah.
+12:11:23 Yeah, um…
+12:11:25 There's also, um…
+12:11:28 How, uh…
+12:11:32 far are you exactly from, like, campus and the lab?
+12:11:35 I am an hour drive.
+12:11:37 an hour drive.
+12:11:39 No.
+12:11:41 Um…
+12:11:40 I typically have to wake up at, like,
+12:11:44 6 in order to get there.
+12:11:46 Or 7? Well, it's typically 6, because then I have to, like, make breakfast and lunch, and then I leave at 7, and then I get there at 8.
+12:11:53 Uh, Shelton, right?
+12:11:55 you know.
+12:11:59 I mean, here.
+12:12:00 And I say Shelton, it's not in, I'm out in the boonies.
+12:12:04 Right.
+12:12:06 That's just what's on my mailing address.
+12:12:10 Um…
+12:12:14 Okay, let me think about this technical issue I might have. I might be able to find a laptop.
+12:12:20 Um…
+12:12:22 somewhere.
+12:12:25 I have an older… if it's just, um…
+12:12:29 I have an older Surface,
+12:12:32 I'll send you the spec on it, Nils. If that's gonna work,
+12:12:35 It's an older machine, but at least it's gonna let you, like, plug it in, get it to a coffee shop or library, and upload it.
+12:12:41 And that could work, yeah.
+12:12:41 call it good, okay?
+12:12:45 Uh, so I'll get that.
+12:12:47 Um, it's like Surface Duo or something. It's cheaper, it's older, but it still works. I use it at…
+12:12:53 kind of use both of those real?
+12:12:55 Okay. Okay.
+12:12:53 I don't care about the age, it's just if it works, and uploads, uh…
+12:12:59 whatever Git uses,
+12:13:01 I'm not sure on its…
+12:13:01 It's Windows, so you should be able to run Windows on it.
+12:13:06 Yeah.
+12:13:07 I'll wipe it, and you could use it, and once…
+12:13:09 And I'll…
+12:13:12 we'll figure out how to get it to you.
+12:13:14 Okay. Um, I even just drop it off, or you could give me a heads up when you're heading over here.
+12:13:20 And I'll meet you.
+12:13:20 Um, also, I think Lars wants to eventually talk to you?
+12:13:25 Yeah.
+12:13:25 Yep. Yeah, he and I are touching base today.
+12:13:30 So, I'll talk to him, too.
+12:13:33 See, yeah, they're available.
+12:13:34 So, in the meantime, until that is resolved, Nils, if you could send
+12:13:39 the code assets to Kyle, and they will upload it to the cloud for us.
+12:13:43 And I put a comment in there, well, I'm not grading on
+12:13:47 Who commits what? I think…
+12:13:50 as you guys, you know, talk,
+12:13:52 As we discuss,
+12:13:54 you know, we'll call it, you know,
+12:13:57 I'm more interested in how you guys collaborate with each other.
+12:14:01 So, this is one of the great examples where you are, Nils, relying on, you know, your teammate to push something up on your behalf. This reduces both your stress,
+12:14:10 Also?
+12:14:13 So, that's a win for us.
+12:14:15 Good job.
+12:14:18 Okay.
+12:14:18 Okay.
+12:14:18 Yeah, I'm excited to be…
+12:14:22 working on the same thing, a lot of the group projects in the past have been kind of, like,
+12:14:27 Yeah, you do this part, and then I do this part, and then, like, it kind of fits together.
+12:14:33 But to, like, be actively working on all parts of a thing together, I think will be fun.
+12:14:39 So, um, I see that you guys put some of the goals, milestone goals,
+12:14:45 update in a couple places.
+12:14:49 Uh, which is awesome.
+12:14:50 Um, I saw, I think,
+12:14:54 Kyle, you created a task, create issues and tasks with pre-alpha milestone 1.
+12:14:58 Issue number 21.
+12:15:00 Um… you could use issue number 21 on GitHub, or 28, which is the milestone goals.
+12:15:09 already closed 21 as a duplicate of 28, um…
+12:15:12 Good.
+12:15:13 So we have… that one is what's set up.
+12:15:15 Okay, so let's use that one.
+12:15:18 Um, if you guys could, um…
+12:15:23 Park offline or without me.
+12:15:25 Um, in terms of the… what do you guys want to hit by Tuesday? Maybe, like, before end of the day today?
+12:15:31 One of the ways you could do that is you guys could both put your comments in, and then negotiate from there.
+12:15:37 All right, rather than trying to negotiate a…
+12:15:40 thing, when we work in asynchronously,
+12:15:42 So, Kyle, if you could put in your thoughts of what you want to accomplish,
+12:15:47 After maybe you see Nil's code?
+12:15:50 And those, you could also put it up there, or you could email it to Kyle, and then Kyle, you could put in as
+12:15:53 I'm trying to send it right now.
+12:15:55 Okay, awesome.
+12:15:56 Awesome.
+12:15:57 I just… it just depends on whether or not it wants to work or not.
+12:16:02 Yeah.
+12:16:04 Well, do what you can, um, and then…
+12:16:07 We have stuff on Saturday. Um…
+12:16:11 And, um, the main thing is, um…
+12:16:16 Aside from features and prototyping…
+12:16:20 In terms of Milestone 3, the other thing was updating…
+12:16:25 test plan and DevOps plan. Could you elaborate a little bit more on that bit, now that we have
+12:16:32 finally gotten to do some prototyping, and…
+12:16:36 go back to planning.
+12:16:36 Yeah, started getting the… yeah, I started to kind of get into Google.
+12:16:37 I haven't yet gotten to unit tests.
+12:16:41 Yeah. Okay.
+12:16:42 So, uh, let's talk about the easiest part, which is draft one of the DevOps
+12:16:48 Um, plan.
+12:16:49 So, CICD DevOps.
+12:16:52 kind of the synonymous thing. One of the things you…
+12:16:55 If this is going to be a desktop application, then your guys' DevOps plan?
+12:16:59 could be, like, there will be no DevOps, because a desktop application, there will be no automatic compilation and deployment.
+12:17:06 Okay.
+12:17:05 Okay.
+12:17:05 If you have a web application component,
+12:17:08 And you guys do want to use web-based deployment,
+12:17:12 Right? Cloud, for example, like Google Cloud,
+12:17:17 Um, because I think you guys get some free accounts with some of those platforms, right?
+12:17:22 Yeah, but I hate using them.
+12:17:25 I'm all for, if we want to just decide now, I'm all for just deciding desktop application.
+12:17:31 Yes.
+12:17:32 Alright, then your… there will be no CI… no continuous deployment.
+12:17:38 Though, um, no continuous deployment, but I think having a
+12:17:42 set of unit tests that gets run as your GitHub action when you commit.
+12:17:46 Yeah.
+12:17:47 That'll be a continuous integration practice.
+12:17:50 So you had to write some YAML files to do it?
+12:17:53 I think that putting that as a plan, it's like, hey, we are… your guys' plan is the right…
+12:17:58 you know, maybe 10 unit tests.
+12:18:02 And it gets run every time.
+12:18:04 But for our pre-alpha, like, you know, I don't have time to do that, it's pre-alpha for the alpha product, definitely want to have
+12:18:11 you know, each feature should have at least one or two unit tests, and I'll be part of the commit
+12:18:17 process.
+12:18:19 That would be good enough.
+12:18:21 Okay.
+12:18:21 And then start to kind of play with the idea of,
+12:18:24 how to get that integration going? What's the YAML file, how do I set it up?
+12:18:29 You know, in GitHub, okay?
+12:18:32 There are quite a few, um…
+12:18:34 YouTube videos out there, I mean, there's a lot. Doesn't have to be complicated.
+12:18:38 Does it run? Does it pass?
+12:18:41 That's good enough.
+12:18:42 So, are you thinking trying to get these, uh, YAML files set up
+12:18:47 being milestone 3, so by Tuesday.
+12:18:51 No, that's, like, milestone 4 or 5.
+12:18:51 Okay.
+12:18:54 Okay.
+12:18:55 Yeah.
+12:18:53 Okay, so, like, start looking into it would be Milestone 3.
+12:18:58 I start looking into it, put in, like, here's kind of what we're looking into, and what we want to do.
+12:19:04 So, goal setting for… so that's a great draft, right? So, we agree, we're… today, we're not doing continuous deployment.
+12:19:11 We want to do conditioning integration.
+12:19:13 Right, that's communicating to me, hey, this is a desktop application,
+12:19:18 So there'll be no automatic deployment of the web application. No web platform is going to be used.
+12:19:23 So that'll be one of the lines that needs to be communicated to your customer.
+12:19:28 Second one is, now we, as we say, continuous… as you guys say, continuous integration,
+12:19:34 you guys are planning to,
+12:19:36 have automatic testing,
+12:19:39 done on commit,
+12:19:42 in GitHub.
+12:19:45 So that means that you're going to have a, um…
+12:19:47 pull request.
+12:19:49 And then have that do the validation as you commit.
+12:19:55 then that's enough.
+12:19:53 Okay. Um, I have a… I have a GitHub issue that's a task for
+12:19:59 Um, doing more with the test plan, and that was a milestone 3 thing.
+12:20:05 Um, so I'm gonna edit it to just be…
+12:20:09 testing plan and add in…
+12:20:10 YAML testing on commit in GitHub.
+12:20:15 research for Milestone 3, implement later. And so then, um, if we do look more into YAMLs and have more info… why… whatever.
+12:20:24 Yup.
+12:20:24 Um, we can throw it into that GitHub issue, and that'll be what we're working on for Milestone 3.
+12:20:31 Okay.
+12:20:30 Yes. Yeah, and you could continue to edit your current issue.
+12:20:35 to continue to update it, too.
+12:20:37 Yeah. Um…
+12:20:36 Yeah. And it should say, like, in the history, like,
+12:20:41 issue name change to blah blah blah, or whatever.
+12:20:46 And then if you find good resources, URLs, links, you know, put it at the bottom, like, references or citations, just put it down there.
+12:20:53 Because that way you could… sometimes when your browser updates and you lose your…
+12:20:56 you know, tabs, this will at least let you maintain some of that information.
+12:21:01 So, okay, so now update test plan.
+12:21:04 Right? So, last time, Milestone 2, we were a little bit light on what the tests are for, so this time,
+12:21:12 All right? If you're going to have a desktop application,
+12:21:15 I think you had, like, a quick BVT on it.
+12:21:18 So, we want to say…
+12:21:20 So you've got a BVT, you're going to have test, uh, unit tests.
+12:21:23 So, how many tests do you guys want to have? What kind of unit tests do you want to have?
+12:21:30 Um, confirmation test. So then, in terms of confirmation tests, for example, right now, with your…
+12:21:36 Um, pre-alpha, you probably want some confirmation tests.
+12:21:40 Yeah.
+12:21:40 So, for example, you said you can generate 100 records.
+12:21:46 Yeah, um…
+12:21:44 Okay? Are there 100 records?
+12:21:48 I think at this point,
+12:21:50 the test plan or unit test should be, like, functionality tests.
+12:21:55 Rather than, like, little minutiae, does this data structure work correctly?
+12:22:00 Mm-hmm.
+12:22:01 that can come…
+12:22:03 Later, does it do the thing?
+12:22:07 Yeah. Does it look like it's doing the thing? It's fine.
+12:22:12 Um, yeah, there…
+12:22:12 So, if I click on a button, does it do something?
+12:22:16 Um, there is 100 records on the database, they're inserted into SQL database. Uh, I switched to PostgreSQL on my own computer, so that we have the same
+12:22:28 language, um, so we're not doing MySQL in another one.
+12:22:30 different… oh, okay.
+12:22:32 Um, so, yeah, I can generate 100 things, they go in there, I verify they're in there in PGAdmin, and I can see them there, I can select them.
+12:22:45 Yeah.
+12:22:43 So each of those are, like, confirmation test goals, right? So you could put those in there, boom, boom, boom, boom, boom, boom.
+12:22:49 Um, the next one, probably Kyle,
+12:22:52 for… to do is…
+12:22:54 Are they different, or are they the same?
+12:22:57 Yes, Faker has a thing to make them unique, so they are all unique.
+12:23:03 But are they unique in a database?
+12:23:05 So, like, confirm that, too. Put it in… I know it sounds ridiculous, but you're like…
+12:23:07 Yeah, okay. Makes sense, yeah.
+12:23:10 Is it the same, or is it different?
+12:23:13 So, good. All right.
+12:23:17 So, like, those are the tests for confirmation tests.
+12:23:21 And start to put those in, like what you guys just said? Great. And nils, right? You got, like,
+12:23:28 Does it connect to the database? Can I pull out data?
+12:23:31 Yeah, um…
+12:23:33 Boom database. Boom. Functional testing, like you said.
+12:23:35 Let's put those in there as much as you can. Right now is…
+12:23:38 You don't have… getting into the mindset of test planning before your product is available,
+12:23:44 takes a lot of experience and time.
+12:23:47 So, right now, the best thing to do is, as you implement the product,
+12:23:54 look into what can you do, what should you do? And then…
+12:23:58 you know, as you guys go towards
+12:24:01 Next quarter, milestone 6, 7, 8, 9, and 10
+12:24:07 really start to plan to make… see, how can you make this a good product?
+12:24:10 as you guys start to have more solid
+12:24:14 structure in your mind?
+12:24:15 As to what kind of product you're dealing with.
+12:24:19 Uh, Nils, what do you want to call the, uh, branch with all your code in it?
+12:24:26 I guess…
+12:24:28 TypeScript main?
+12:24:30 I'm not sure which technology you were using last time you told me you were using Python.
+12:24:36 Oh, my… yeah, my thing is just a Python script that just puts stuff into the database so we can work with the database.
+12:24:44 That's all it is.
+12:24:45 Okay.
+12:24:46 It's not, like, a main program or anything.
+12:24:50 All right.
+12:24:49 How about, Nils, you're working on, like, the data pool portion right now, right? And the translator?
+12:24:56 Uh, the mapping, polling, and then I have, like, a little generation thing in there.
+12:25:02 Okay.
+12:25:02 Because I didn't have access to the Python part.
+12:25:05 Right. So, um…
+12:25:09 How about we call it pre-alpha proto… or, like, a pre-alpha?
+12:25:13 Branch.
+12:25:15 Okay, we could do that.
+12:25:17 Okay. And then, Kyle, would you send…
+12:25:19 As long as you're okay with it, Nils.
+12:25:21 Yeah, I…
+12:25:23 I'm…
+12:25:23 I'm not too broken up on what it's called.
+12:25:26 Yeah.
+12:25:26 I would be, but that's me, personally.
+12:25:31 So… and they come up with the name… a better name than this.
+12:25:35 Make it fun.
+12:25:39 You… when I had a bigger team, until we turned in a lot more leaner,
+12:25:44 Um, we used to give, um, animal names.
+12:25:47 to our projects.
+12:25:49 like, one of the projects was called Man of War.
+12:25:53 like the jellyfish.
+12:25:55 Because, right, Man O' War is actually…
+12:25:55 I like that one.
+12:25:57 amalgamation, like, 5, 7 different organisms. It's a colony, right?
+12:26:03 Mm-hmm.
+12:26:04 And this product actually was comprised of many, many different sub-components.
+12:26:08 they're all different projects that worked kind of together somehow.
+12:26:12 So, we can, um… that was one of the names. Another one was, like, Tarzir.
+12:26:17 you know, I kind of tried to pique some obscure animals, and that made it fun for us, you know, like mantis shrimp.
+12:26:22 They're like, what the heck's a mantis shrimp?
+12:26:25 You know, I picked it before we got internet memed.
+12:26:28 So, um, if you want to have a fun name, because, you know, one of the ways to draw an audience is to have a fun name.
+12:26:35 And also, it makes it fun for you guys.
+12:26:38 So, ultimately, they come with a name, don't have to be now.
+12:26:42 Um, and then Kyle, same for, um, for you. As you have your commits, if you could also send that as a DIP file,
+12:26:49 or an email body to Nils?
+12:26:52 That way, Nils could have access to your assets as well.
+12:26:55 Yeah, let me do that real quick.
+12:27:00 And then, you know, you guys have text messages, so if you have some, you might want to message each other, say, got some for ya.
+12:27:05 And I just emailed you.
+12:27:07 then I'll be a good way. Or if you guys have…
+12:27:11 Discord, or Teams, or…
+12:27:14 No, that does work, too.
+12:27:18 Um, I'll also send you… I've been keeping the, um, transcripts from our Zoom meetings in a specific place, but it's hosted on…
+12:27:27 GitHub, um, so I'll send those…
+12:27:31 In a separate way.
+12:27:35 not work.
+12:27:37 I'm thinking on what else, um…
+12:27:43 I don't know, a coffin.
+12:27:48 Oh, what was it? It was Playwright. I didn't get to that part either, um…
+12:27:53 It's a pre-alpha, man. Don't worry about it, but put it on your…
+12:27:57 like, miles… yeah.
+12:27:59 lists…
+12:28:02 maybe make a, um, issue, like, things to research?
+12:28:07 Yeah, that would…
+12:28:10 Where is it there's issues?
+12:28:16 Oh god, it's being slow again.
+12:28:20 So, good luck to you in those, this internet.
+12:28:23 accessibility really sucks.
+12:28:26 Yeah. Again, I thought it would be at least reliable.
+12:28:31 not necessarily fast, because they have a monopoly here.
+12:28:39 who you're going through? Comcast?
+12:28:41 CenturyLink.
+12:28:42 CenturyLink.
+12:28:43 Lumen Technologies.
+12:28:45 Oh, yeah.
+12:28:47 they have an Ars Technica article on them that, um, they're trying to pull out of rural service.
+12:28:55 So what they're doing is they're letting it rot so that eventually the city will
+12:29:01 let go of the contract.
+12:29:03 rather than them violating it.
+12:29:06 Or some kind of thing.
+12:29:11 Bummer. I guess your only other option you have is then is…
+12:29:16 satellite internet.
+12:29:15 Starlink? Yeah.
+12:29:18 And that's, like, $2,000 and a waitlist.
+12:29:21 Okay.
+12:29:23 just to get started, huh?
+12:29:25 Yes, that's just to get started. That's not for service.
+12:29:28 Right. Do you have… are you able to use, like, T-Mobile? Um…
+12:29:34 I do have T-Mobile, but the internet, um, not internet, but the cell service goes in and out.
+12:29:40 Okay.
+12:29:40 I typically use my phone for when I need to be away from here.
+12:29:44 Like, when I'm in the city.
+12:29:46 Mm-hmm. One of my employees, he lives, um, at Pioneer.
+12:29:50 He lives out in the rural Montana, and until he got…
+12:29:55 They pull, uh, fiber to…
+12:29:57 like most of the state ended up, like, his particular area, everyone got fiber.
+12:30:02 Mm-hmm.
+12:30:04 He was using…
+12:30:06 T-Mobile…
+12:30:09 Um…
+12:30:11 direct line of sight, um…
+12:30:13 Yeah. I know that.
+12:30:14 internet.
+12:30:16 Yeah, but that means that he couldn't have any trees.
+12:30:19 Yeah.
+12:30:20 Yeah, and where you probably are, is there a buttload of trees, which I'm kind of jelly, but…
+12:30:26 You know, about…
+12:30:26 There's a giant island, Squawkson Island, with a bunch of trees on it, and that's an Indian reservation, so those aren't going anywhere. And the cell tower is literally on the other side of that island.
+12:30:36 Mm-hmm.
+12:30:37 And that's why there's no sales service out here.
+12:30:40 And then, for you, the internet through satellite, like, direct, is
+12:30:45 horrible.
+12:30:46 Mm-hmm.
+12:30:47 My good friend, um…
+12:30:50 Actually, my business partner with the dojo.
+12:30:54 She lives in Olympia.
+12:30:56 just about 2 miles, maybe less than 5 miles from my house.
+12:31:03 you don't get Comcast internet, so he has DirecTV.
+12:31:08 Less than, um, yeah, he…
+12:31:11 There's terrible bandwidth, I can't do anything, he brings it to the dojo.
+12:31:15 Which is, like, 2 miles from his house to get internet, and he has high-speed internet.
+12:31:19 Yeah.
+12:31:20 So, even over here, it's a problem.
+12:31:22 The… the only positive is that
+12:31:26 in construction, the PUD is making fiber available, but it's
+12:31:30 it's been slow.
+12:31:31 Mm-hmm.
+12:31:34 Um, the cables are up, but they're still going through the engineering phase.
+12:31:40 Lisa going, Gig?
+12:31:40 So, eventually I'll have fiber.
+12:31:43 But not right now.
+12:31:43 Yeah. You might have fiber before we do here.
+12:31:50 zip phi.
+12:31:50 been trying to pull Fiverr, but I've been waiting for, like, 2 years, and…
+12:31:55 They got construction signs up, and they got wires, and they pulled detect… they ran where…
+12:32:00 decide where they're gonna put all the wires, and…
+12:32:04 depended the street, but it's starting to fade.
+12:32:07 Yeah.
+12:32:08 Yeah, so, well, good luck.
+12:32:10 Um…
+12:32:12 got, you know, email back and forth, that'd be good.
+12:32:15 Yes, email.
+12:32:17 Uh, let me know if…
+12:32:19 Uh, the zip I sent with the… with my Python script.
+12:32:24 works…
+12:32:26 Um, if you're able to download that.
+12:32:26 Yeah.
+12:32:28 If not, um, I can just, like, send you the text of the Python script.
+12:32:37 Yeah, I'm just waiting for it to respond back.
+12:32:42 Um…
+12:32:44 I've just found that email works really well on my dial-up system.
+12:32:49 I think it's due to how pop works, the service protocol for email.
+12:32:55 And just old infrastructure…
+12:32:58 Yeah.
+12:32:58 better able to handle that type of thing.
+12:33:02 I have found that modern applications just do not have the tolerances for dial-up.
+12:33:08 Yeah.
+12:33:10 You're gonna dial up, as in…
+12:33:13 It comes through the phone game.
+12:33:15 Alright, it's slower than ISDN?
+12:33:19 I'm not sure, it just comes… it comes through the phone cable, it's a bare copper wire buried underground.
+12:33:24 Mm-hmm. Yeah.
+12:33:26 I'm… I'm not sure of the exact technology. It might be DSL?
+12:33:33 Oh, DSL, yeah, that's good, that's a lot more stable.
+12:33:38 it… it doesn't, um…
+12:33:37 Um, we used to do, like, dual DSL, so around 2 phone lines, and then…
+12:33:43 Yeah,
+12:33:44 get better bandwidth, but that's expensive.
+12:33:47 That used to be the case out here, but again, CenturyLink is getting rid of all of its services. We only can use one of our phone cables. We used to have better bandwidth when we had 12 of the cables coming down.
+12:33:58 We had, like, 12 different modems all synced up, but then this…
+12:34:01 But then CenturyLink just turned it off on their end, and they're like, yep, sorry, we're not doing this anymore.
+12:34:05 Because then you have almost a T1 speed.
+12:34:08 Yeah, it was so good. I had better internet service 10 years ago.
+12:34:15 Yeah, that's, uh, my first… when I started working here, our building,
+12:34:19 We ran, yeah, I think 12 DSLs.
+12:34:23 Because that's the only way we could get T1.
+12:34:26 Yeah.
+12:34:27 Yeah.
+12:34:29 it's just… ugh.
+12:34:30 Yeah.
+12:34:33 I'm still downloading it, so… it's… it's whatever.
+12:34:36 Okay.
+12:34:41 Yeah.
+12:34:39 Package size matters too, but okay, looks like Kyle and Nils, good job.
+12:34:44 I think surmounted the biggest hurdle of this project, which was getting assets across.
+12:34:48 to each of you, um…
+12:34:50 Yeah.
+12:34:50 And then as we go forward, so…
+12:34:52 Please update the, uh, Issue 28.
+12:34:55 with you guys' ideas, and once you guys reach a consensus, or good enough consensus with
+12:35:01 Right? Today, then put your name next to the task that you guys are going to work on.
+12:35:07 Okay.
+12:35:08 That way…
+12:35:08 like a check-in thing.
+12:35:10 Yeah, check in, or like, hey, I want to take… I'm gonna take this task, you take that task, or, you know, I'll take this one, you're taking that one, great, that way it prevents double work.
+12:35:19 And then you guys also then know how to interface with each other.
+12:35:23 Mm-hmm.
+12:35:25 Yeah, I'll get, um…
+12:35:27 I'll get what you have, or the code that you sent me,
+12:35:31 uh, running on my machine, and…
+12:35:34 look at it and then we'll be on the same page.
+12:13:14 Mm-hmm.
+12:13:32 Mm-hmm.
+12:30:29 Mm-hmm.
