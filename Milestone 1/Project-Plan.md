@@ -1,4 +1,6 @@
-### Business case
+**(living document)**
+
+## Business case
 * Problem statement: Manual creation, mapping, exporting, and validation of form-based data is time-consuming, error-prone, and does not scale with large volumes needed for testing and certification processes.
 * Market need: Provides an automated toolchain that converts a PDFs into a populated database, produces high-volume varied test data, and this is valid against specificed criteria. Orginizations that want to reduce hours spent on data entry and visualization.
 * Stakeholders: QA teams, data engineers, compliance teams, & academics (schema design exercise)
@@ -7,6 +9,21 @@
 * Cost estimate: Class hours of SPSCC students, school resources, and students off hours.
 * Timeline for benefits:
 
+## Scope and non-scope (to keep in mind)
+
+### In-scope (through Beta)
+
+- Synthetic data generation from a form model (schema & response rows)
+- Mapping system from DB fields to export spec fields (versioned mapping sets)
+- Validation engine & persistent validation error reporting
+- Fixed‑width file writer
+- Reporting: run metadata & validation summaries with coverage metrics
+
+### Out of scope (unless explicitly added)
+
+- Real PHI/PII ingestion or use of real patient data
+- Automatic PDF-to-schema extraction beyond basic metadata import (the initial version assumes a provided spec and manually curated schema)
+- Production-grade auth/encryption (optional “Could” requirement)
 
 ### Functional and nonfunctional requirements
 
