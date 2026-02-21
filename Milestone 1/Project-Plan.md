@@ -18,8 +18,8 @@
 | FR‑002 | Data Order / Schema | Relational schema derived from the form: field names, types, lengths, constraints, and mapping metadata | Must | Partial | Schema supports core entities (run, assessment, response, review) + export catalog; constraints enforced where appropriate |
 | FR‑003 | Mapping | Map DB fields → export fields with transforms, concat, padding, defaults; mapping definitions editable + versioned | Must | Partial | Mapping set/version selects correct rules; rule changes are tracked; export reflects mapping changes |
 | FR‑004 | Validation | Verify mapped values conform to export constraints; produce detailed per-field errors and summary | Must | Partial | 0 errors on happy path; errors persisted with record ordinal + field + reason |
-| FR‑005 | Encryption / Password system | Authentication / password system | Could | Not started | Defined threat model + implemented auth (if UI is web); otherwise keep out of scope |
-| FR‑006 | Fixed-width Generator | Emit fixed‑width files per spec, optimized for throughput | Must | Implemented | Each row length equals spec row_length; writer streams output; correct placement by start/end positions |
+| FR‑005 | Encryption / Password system | Authentication / password system | Could | Not started | Threat model + implemented auth (if UI is web); otherwise keep out of scope |
+| FR‑006 | Fixed-width Generator | Emit fixed‑width files per spec, optimized for throughput | Must | Implemented (based on .xlsx) | Each row length equals spec row_length; writer streams output; correct placement by start/end positions |
 | FR‑007 | Logging / Artifacts | Persist run metadata, logs, and artifacts | Should | Partial | Run records persisted; export file record persisted; validation errors persisted; basic report produced |
 
 #### Nonfunctional requirements (NR)
@@ -28,8 +28,21 @@
 |---|---|---|---|
 | NR‑001 | Scalability | Support larger volumes (100k+) | Streamed writer; batch DB operations; avoid per-row round trips where possible |
 | NR‑002 | Maintainability | Modular code, clear interfaces, automated tests | Feature folders split by pipeline stage; tests cover pipeline and regressions |
-| NR‑003 | Compatibility | Support common DBs | Primary target: SQL Server; future adapter layer for MySQL/Postgres (optional) |
+| NR‑003 | Compatibility | Support common DBs | Primary target: SQL Server; future adapter layer for MySQL/Postgres (is optional) |
 | NR‑004 | Reliability | Deterministic runs; repeatable seed; resilient reruns | Same seed reproduces; reruns do not violate uniqueness; clear error messages |
+
+### Architecture overview (as-built)
+
+**Pipeline stages**
+
+1. **Spec import**: read XLSX → persist export spec + fields + domains
+2. **Mapping**: select mapping_set → compile rules → writer plan
+3. **Generation**: create run + deployers + assessments + responses + provider review
+4. **Validation**: validate each mapped value + persist validation errors
+5. **Export**: fixed‑width writer emits file + records export_file metadata
+6. **Reporting**: run summary + error counts + (future) coverage metrics
+
+**Architectural note:** DB stores the “catalog” (spec + fields + rules) so generation and exporting are data‑driven and versionable.
 
 ### Minimum Viable Product
 * Database that stores Pre-DHA information
