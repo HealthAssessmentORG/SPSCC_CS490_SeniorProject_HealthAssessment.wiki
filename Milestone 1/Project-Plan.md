@@ -9,18 +9,27 @@
 
 
 ### Functional and nonfunctional requirements
-* FR-001: [Random Data] - Produce 10,000+ random records per run with configurable variance and distributions; support deterministic seeding for reproducibility. (Must)
-* FR-002: [Data Order] - Define a relational schema derived from the provided PDF form, including field names, types, lengths, constraints, and mapping metadata. (Must)
-* FR-003: [Mapping] - Map database fields to export specification fields including the transformations, concatenation, padding, default values. Editable mapping definitions and versioned. (Must)
-* FR-004: [Validation] - Verify that mapped values conform to export schema constraints (lengths, allowed values, checksums). Provide a detailed output to see spcific validation fails. (Must)
-* FR-005: [Encryption of Data] - Password System (Could)
-* FR-006: [Fixed-width File Generator] - Emit flat-text fixed-width files according to spec, optimized for throughput (Must)
-* FR-007: [Logging] - metadata, logs, and storage. (Should)
 
-* NR-001: [Scalability] - Support larger volumes (100k+)
-* NR-002: [Maintainability] - Modular code, clear interfaces, automated tests
-* NR-003: [Compatibility] - Support common DBs
-* NR-004: [Reliability / Availability] - Deterministic runs with reproducible seed; rety system?
+#### Functional requirements (FR)
+
+| ID | Name | Requirement | Priority | Pre‑Alpha status | Acceptance criteria (DoD) |
+|---|---|---|---|---|---|
+| FR‑001 | Random Data | Produce 10,000+ random records/run with configurable variance & distributions; deterministic seeding for reproducibility | Must | Partial | `--gen 10000` completes; same seed reproduces identical output (byte-for-byte or field-for-field) |
+| FR‑002 | Data Order / Schema | Relational schema derived from the form: field names, types, lengths, constraints, and mapping metadata | Must | Partial | Schema supports core entities (run, assessment, response, review) + export catalog; constraints enforced where appropriate |
+| FR‑003 | Mapping | Map DB fields → export fields with transforms, concat, padding, defaults; mapping definitions editable + versioned | Must | Partial | Mapping set/version selects correct rules; rule changes are tracked; export reflects mapping changes |
+| FR‑004 | Validation | Verify mapped values conform to export constraints; produce detailed per-field errors and summary | Must | Partial | 0 errors on happy path; errors persisted with record ordinal + field + reason |
+| FR‑005 | Encryption / Password system | Authentication / password system | Could | Not started | Defined threat model + implemented auth (if UI is web); otherwise keep out of scope |
+| FR‑006 | Fixed-width Generator | Emit fixed‑width files per spec, optimized for throughput | Must | Implemented | Each row length equals spec row_length; writer streams output; correct placement by start/end positions |
+| FR‑007 | Logging / Artifacts | Persist run metadata, logs, and artifacts | Should | Partial | Run records persisted; export file record persisted; validation errors persisted; basic report produced |
+
+#### Nonfunctional requirements (NR)
+
+| ID | Name | Requirement | Target / Notes |
+|---|---|---|---|
+| NR‑001 | Scalability | Support larger volumes (100k+) | Streamed writer; batch DB operations; avoid per-row round trips where possible |
+| NR‑002 | Maintainability | Modular code, clear interfaces, automated tests | Feature folders split by pipeline stage; tests cover pipeline and regressions |
+| NR‑003 | Compatibility | Support common DBs | Primary target: SQL Server; future adapter layer for MySQL/Postgres (optional) |
+| NR‑004 | Reliability | Deterministic runs; repeatable seed; resilient reruns | Same seed reproduces; reruns do not violate uniqueness; clear error messages |
 
 ### Minimum Viable Product
 * Database that stores Pre-DHA information
