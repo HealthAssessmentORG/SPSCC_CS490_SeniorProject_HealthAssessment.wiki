@@ -75,12 +75,25 @@
 
 ### Product
 
-
 **Configuration Documentation needed**
 * User guide for export Tool
 * Engineer guide for database deployment
 
+## Documentation to produce
 
-**Systems Documentation needed**
-* Program documentation for export Tool
-* Design documentation for the database
+### Configuration documentation
+
+- User guide for export tool (how to run, inputs, outputs, troubleshooting)
+- Engineer guide for DB deployment (schema apply/reset, roles, environment variables)
+
+### System documentation
+
+- Program documentation for export tool (architecture, modules, extension points)
+- Design documentation for database schema + ERD + constraints
+
+## Test strategy
+
+- unit tests for transforms, padding, validation rules
+- integration tests against SQL Server (schema apply, generation, & export)
+- end‑to‑end smoke tests producing deterministic fixed‑width output
+- performance tests at 10k and 100k volumes
