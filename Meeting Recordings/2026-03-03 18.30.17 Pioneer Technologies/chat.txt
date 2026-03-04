@@ -1,0 +1,6 @@
+18:53:13	 From Kyle Geissinger  to  Nils(direct message) : npx tsx main.ts -form ./files/ExportFixedWidthForSmoke.xlsx -gen 100 --seed 0 --mapping-profile spec --out ./out/dd2975_prealpha_seed0.txt
+18:53:22	 From Kyle Geissinger  to  Nils(direct message) : 24.18.27.110
+18:53:31	 From Kyle Geissinger  to  Nils(direct message) : user: sa
+18:53:34	 From Kyle Geissinger  to  Nils(direct message) : pass: 3939
+18:53:44	 From Kyle Geissinger  to  Nils(direct message) : database master
+18:53:49	 From Kyle Geissinger  to  Nils(direct message) : port 1433

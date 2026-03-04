@@ -1,0 +1,1434 @@
+WEBVTT
+
+
+00:24:35.932 --> 00:24:37.932
+A…
+
+00:24:37.932 --> 00:24:38.684
+Hello!
+
+00:24:38.683 --> 00:24:39.795
+Hey, can you hear me?
+
+00:24:39.484 --> 00:24:41.484
+Yes.
+
+00:24:41.484 --> 00:24:41.830
+Yes.
+
+00:24:41.830 --> 00:24:43.752
+Alright, finally. It kept on crashing.
+
+00:24:47.899 --> 00:24:49.899
+Alrighty.
+
+00:24:49.899 --> 00:24:52.813
+Well, down to the wire, I did some more research today while I was out.
+
+00:24:52.874 --> 00:24:54.874
+Um…
+
+00:24:55.752 --> 00:24:59.752
+And as soon as I got home, just, like, an hour and a half ago,
+
+00:25:00.565 --> 00:25:06.565
+I fixed the connection problem, and so I can remotely house the server, the SQL server.
+
+00:25:08.253 --> 00:25:10.253
+Um…
+
+00:25:10.473 --> 00:25:12.473
+Right.
+
+00:25:12.473 --> 00:25:16.331
+It turned out that, um, like, 2 years ago, Xfinity changed…
+
+00:25:16.656 --> 00:25:24.656
+Um… the way that their port forwarding works, and if you reserve an IP, their port forwarding service just…
+
+00:25:24.854 --> 00:25:33.854
+considers the device offline. It just doesn't work. And they don't tell you this, and nobody will tell you this. The technician that came to my house had no idea what was going on.
+
+00:25:34.709 --> 00:25:36.709
+But I tried it, and boom, it works.
+
+00:25:36.727 --> 00:25:38.727
+Um…
+
+00:25:39.097 --> 00:25:44.097
+So, um, there's a new, um, branch with just a couple
+
+00:25:44.710 --> 00:25:47.710
+edits that should allow it to connect
+
+00:25:47.740 --> 00:25:49.740
+to my server here.
+
+00:25:49.680 --> 00:25:51.680
+Great.
+
+00:25:51.680 --> 00:25:55.899
+I got the response back, so I was able to connect to Kyle's server.
+
+00:25:56.462 --> 00:25:58.462
+Oh, I'm so happy!
+
+00:25:59.304 --> 00:26:01.304
+Oh my gosh.
+
+00:26:06.601 --> 00:26:09.601
+Must have been a good dev day, because I figured out a problem.
+
+00:26:09.994 --> 00:26:11.994
+The work assigned me, they gave me very…
+
+00:26:13.132 --> 00:26:15.132
+kind of last minute. We had a…
+
+00:26:15.403 --> 00:26:18.403
+trying to transfer data forms, uh…
+
+00:26:18.403 --> 00:26:21.458
+Postgres, uh, PostgreSQL,
+
+00:26:21.891 --> 00:26:23.891
+to a DuckTB installation.
+
+00:26:24.349 --> 00:26:28.349
+Never use neither of those technologies, but it was taking 10 minutes to transfer
+
+00:26:28.347 --> 00:26:31.875
+data. Well, it's a lot of data, 400,000 records.
+
+00:26:32.720 --> 00:26:34.720
+take a look at it.
+
+00:26:35.262 --> 00:26:39.262
+I had about, you know, you have, like, 2 hours of budget time left.
+
+00:26:40.414 --> 00:26:44.414
+So… but tried a few things, you know, devs wrote pretty good code.
+
+00:26:44.415 --> 00:26:46.408
+got it down to 5 seconds.
+
+00:26:47.953 --> 00:26:50.953
+So, yeah, once in a while, I get lucky.
+
+00:26:53.393 --> 00:26:55.393
+All right.
+
+00:26:56.157 --> 00:26:58.157
+Well, Kyle…
+
+00:27:00.281 --> 00:27:02.281
+Demo?
+
+00:27:02.281 --> 00:27:04.124
+Uh, yeah, so…
+
+00:27:04.421 --> 00:27:11.421
+Um, I could talk about what's going on on my machine first, or you could try running it on your end.
+
+00:27:13.007 --> 00:27:16.007
+Uh, why don't you do a demo to me?
+
+00:27:15.785 --> 00:27:17.785
+Okay.
+
+00:27:17.785 --> 00:27:22.179
+Let's do that, yeah. That way, I don't have to install any packages, you know, it's a little bit safer environment, and that's…
+
+00:27:22.835 --> 00:27:26.835
+That's really why I love to have you guys do a demonstration.
+
+00:27:27.199 --> 00:27:31.199
+So then we don't have to try to figure out my issues that's local to me.
+
+00:27:31.198 --> 00:27:32.358
+Yeah.
+
+00:27:32.358 --> 00:27:34.521
+Yep, okay, so…
+
+00:27:38.863 --> 00:27:41.863
+Let me just get everything…
+
+00:27:42.678 --> 00:27:44.678
+Over here on an extra monitor…
+
+00:28:00.559 --> 00:28:02.559
+Okay, so…
+
+00:28:07.851 --> 00:28:10.851
+Uh… this new, um…
+
+00:28:11.965 --> 00:28:14.965
+branch here, edits just a little bit.
+
+00:28:16.850 --> 00:28:18.850
+Visual Studio closed.
+
+00:28:23.252 --> 00:28:25.252
+get this over here.
+
+00:28:25.987 --> 00:28:27.987
+Okay.
+
+00:28:28.307 --> 00:28:31.307
+Uh, so, in our, uh…
+
+00:28:32.230 --> 00:28:34.230
+alpha here, we have…
+
+00:28:34.229 --> 00:28:39.533
+Um, this is the part of the program that grabs, like, the connection details.
+
+00:28:39.914 --> 00:28:42.914
+from environment variables, or…
+
+00:28:42.773 --> 00:28:44.773
+a .env file.
+
+00:28:45.354 --> 00:28:49.354
+Um, and then it… there's fallback details.
+
+00:28:49.353 --> 00:28:52.846
+Um, so this is my current IPv4.
+
+00:28:53.199 --> 00:28:57.199
+Um… that's the port for Microsoft SQL.
+
+00:28:58.262 --> 00:29:01.262
+Um, just the SA system administrator,
+
+00:29:01.762 --> 00:29:05.762
+user has admin controls on the database, and the password for that.
+
+00:29:06.607 --> 00:29:11.607
+Um, so when I connect to the SQL server, it's gonna be doing that.
+
+00:29:13.895 --> 00:29:17.895
+So the first run…
+
+00:29:18.268 --> 00:29:20.268
+is, um…
+
+00:29:22.579 --> 00:29:24.579
+There's DV schema apply.
+
+00:29:25.600 --> 00:29:27.600
+And it grabs that, uh…
+
+00:29:28.749 --> 00:29:30.749
+XQ… XLS…
+
+00:29:30.931 --> 00:29:32.931
+File. Where we got it.
+
+00:29:34.042 --> 00:29:36.042
+should be in Files.
+
+00:29:36.043 --> 00:29:37.164
+Yep. Yeah.
+
+00:29:41.203 --> 00:29:47.203
+So, this is what kneels me to, uh, replace the file that we were using that was sensitive.
+
+00:29:48.618 --> 00:29:51.618
+So this can be uploaded to the GitHub. It is on the GitHub.
+
+00:29:53.796 --> 00:29:56.796
+Um, do you want to say what's going on with this?
+
+00:29:57.918 --> 00:30:02.918
+Um, so we have a form type and form version, which
+
+00:30:02.954 --> 00:30:04.954
+basically populates it.
+
+00:30:05.194 --> 00:30:10.194
+Um, it uses type of form to filter the questions when
+
+00:30:10.193 --> 00:30:12.529
+it's applied into the function.
+
+00:30:12.963 --> 00:30:19.963
+Um, it does read the values and decides which kind of generator it wants to use.
+
+00:30:20.758 --> 00:30:24.758
+Um, I've used the equal syntax, so it will, like,
+
+00:30:25.443 --> 00:30:27.443
+this, uh…
+
+00:30:28.420 --> 00:30:33.420
+And then be like, okay, I have this array of values,
+
+00:30:33.675 --> 00:30:39.675
+And now I'm going to use the random number generator to choose one of them, so I don't have to hard code anything.
+
+00:30:40.175 --> 00:30:45.175
+Um, the length, start, and end positions determines the
+
+00:30:46.127 --> 00:30:48.127
+output, uh, via spaces.
+
+00:30:48.274 --> 00:30:50.274
+And it limits, uh…
+
+00:30:50.273 --> 00:30:57.532
+I don't believe it checks yet, based on the value and length, so it could get cut off by overriding from left to right.
+
+00:30:58.827 --> 00:31:01.827
+that may be an issue, or it may not be.
+
+00:31:06.646 --> 00:31:09.646
+And that's the entire thing. Oh, and the field order…
+
+00:31:09.646 --> 00:31:13.193
+It affects the order of which the data appears.
+
+00:31:13.848 --> 00:31:15.848
+I suppose it's gonna be my next question.
+
+00:31:16.505 --> 00:31:19.505
+So if I swap, like, rows 7 and 6,
+
+00:31:19.727 --> 00:31:22.727
+And they kept the numbers, but it still output correctly?
+
+00:31:23.284 --> 00:31:25.284
+Yeah, good.
+
+00:31:25.285 --> 00:31:25.774
+Um,
+
+00:31:27.328 --> 00:31:30.328
+If you, um…
+
+00:31:32.003 --> 00:31:34.003
+It should be based on the numbers.
+
+00:31:36.120 --> 00:31:40.120
+But, uh, I think I used, like, Excel formulas in there.
+
+00:31:42.313 --> 00:31:45.313
+So the Excel formulas might break, not necessarily…
+
+00:31:45.225 --> 00:31:47.225
+the program?
+
+00:31:47.224 --> 00:31:48.627
+Yeah.
+
+00:31:48.627 --> 00:31:49.692
+Okay. Um…
+
+00:31:50.585 --> 00:31:52.585
+So, have you tried it with more data, uh, more records?
+
+00:31:52.869 --> 00:31:55.869
+Or it's still the 9 records you have?
+
+00:31:56.622 --> 00:31:58.622
+Um…
+
+00:32:00.579 --> 00:32:09.579
+I've done it with the 20 on the, um, regular file. It's in, uh, other prior runs in my, uh,
+
+00:32:09.532 --> 00:32:11.532
+out folder.
+
+00:32:11.639 --> 00:32:13.639
+Like, um…
+
+00:32:14.858 --> 00:32:16.858
+what was it? It was pre-alf…
+
+00:32:17.160 --> 00:32:22.160
+something… I need to open up this folder so I can sort by…
+
+00:32:22.160 --> 00:32:22.594
+Let me rephrase my question.
+
+00:32:23.554 --> 00:32:25.554
+I see that the order… you're…
+
+00:32:25.555 --> 00:32:27.616
+you've got… you're taking care of 9 fields.
+
+00:32:27.561 --> 00:32:29.561
+Yes.
+
+00:32:29.561 --> 00:32:31.678
+Have you tried the whole set with over the 300?
+
+00:32:32.165 --> 00:32:34.165
+I…
+
+00:32:34.173 --> 00:32:36.173
+No.
+
+00:32:36.149 --> 00:32:38.149
+that… give it a try with that, um…
+
+00:32:38.149 --> 00:32:38.823
+I think 20.
+
+00:32:38.823 --> 00:32:42.711
+Okay. Because, uh, like, PayGrid has over 25.
+
+00:32:42.787 --> 00:32:47.787
+fields, and then you'll note that some of them, you know, might be…
+
+00:32:48.852 --> 00:32:50.852
+You need to look at it, because there might be a range.
+
+00:32:51.109 --> 00:32:54.109
+Right? Because some of the score fields, so you might end up with…
+
+00:32:54.578 --> 00:32:57.578
+some other unexpected entries?
+
+00:32:57.831 --> 00:32:59.831
+Probably.
+
+00:32:59.830 --> 00:32:59.945
+And you're… yeah.
+
+00:33:00.615 --> 00:33:02.615
+So, take a look and run it, um…
+
+00:33:02.993 --> 00:33:04.993
+you know, for, like, next week.
+
+00:33:06.369 --> 00:33:09.369
+Uh, next couple weeks, you know, you got 2 more weeks. Oh, goes by fast.
+
+00:33:09.369 --> 00:33:11.292
+Yep.
+
+00:33:11.291 --> 00:33:12.034
+Um, you know,
+
+00:33:12.053 --> 00:33:17.053
+Let's add that as your… because Milestone 5, you really don't need to do an update
+
+00:33:18.285 --> 00:33:20.285
+Um, so…
+
+00:33:20.611 --> 00:33:25.611
+But if you guys update this and show me an updated code, uh, application, that'll be, you know,
+
+00:33:26.486 --> 00:33:30.486
+extra bonus, or it gets you guys set up for next quarter.
+
+00:33:31.462 --> 00:33:33.462
+So you have this, um…
+
+00:33:33.627 --> 00:33:35.627
+breadth of two weeks.
+
+00:33:36.287 --> 00:33:39.287
+I'll… I'll hop into that in a minute.
+
+00:33:39.287 --> 00:33:42.806
+Um, to be able to make really big headway.
+
+00:33:45.017 --> 00:33:47.017
+for your success in the next quarter.
+
+00:33:47.929 --> 00:33:49.929
+So, good. All right.
+
+00:33:51.426 --> 00:33:53.426
+So… okay.
+
+00:33:53.426 --> 00:33:56.201
+So I'll just, uh, run it really quick. Um…
+
+00:33:56.200 --> 00:34:00.474
+So that's the, uh, output folder, there's nothing in there.
+
+00:34:01.455 --> 00:34:03.455
+And, uh, we'll go back…
+
+00:34:03.794 --> 00:34:05.794
+here, and…
+
+00:34:07.204 --> 00:34:10.204
+So we've got, uh, runs tight script…
+
+00:34:10.204 --> 00:34:12.239
+Without compiling it.
+
+00:34:12.239 --> 00:34:14.248
+main.ts…
+
+00:34:14.248 --> 00:34:16.852
+Um, there's that smoke.
+
+00:34:16.871 --> 00:34:18.871
+Excel file…
+
+00:34:19.918 --> 00:34:21.918
+Uh, generate 100 entries…
+
+00:34:22.106 --> 00:34:24.106
+the C0…
+
+00:34:24.753 --> 00:34:26.753
+Um, and if we run that…
+
+00:34:27.972 --> 00:34:29.972
+You'd see it's, uh, connecting…
+
+00:34:31.141 --> 00:34:33.141
+IPv4TCP…
+
+00:34:33.141 --> 00:34:34.066
+Mm-hmm.
+
+00:34:34.066 --> 00:34:37.459
+So, it's, uh, remote and should work anywhere.
+
+00:34:39.853 --> 00:34:41.853
+And it's gonna take a sec.
+
+00:34:48.554 --> 00:34:52.554
+Maybe a next, you know, next quarter, if you're not going to put, uh,
+
+00:34:52.508 --> 00:34:55.508
+a UI on it, then…
+
+00:34:56.532 --> 00:34:58.532
+Um, maybe Ellipsis?
+
+00:34:59.043 --> 00:35:01.043
+Yeah.
+
+00:35:01.044 --> 00:35:03.312
+Yeah, um… I wonder if Lisa.
+
+00:35:06.268 --> 00:35:09.268
+Oh, there we go. I just hit enter, and it finished.
+
+00:35:09.248 --> 00:35:11.248
+Good.
+
+00:35:11.249 --> 00:35:12.519
+Uh, it might have paused because I clicked on it.
+
+00:35:13.490 --> 00:35:15.490
+Um, so…
+
+00:35:15.779 --> 00:35:17.779
+Finished.
+
+00:35:17.780 --> 00:35:18.156
+moving it around pauses it, yeah.
+
+00:35:18.424 --> 00:35:20.424
+Finished, no errors.
+
+00:35:20.543 --> 00:35:24.543
+And… go back to that folder…
+
+00:35:26.947 --> 00:35:29.947
+Here we go. Fixed width text file.
+
+00:35:33.767 --> 00:35:35.767
+And should be 100 entries.
+
+00:35:41.037 --> 00:35:46.037
+you get the Y, U, and N, and you get the correct limits.
+
+00:35:46.781 --> 00:35:48.781
+Mm-hmm.
+
+00:35:48.782 --> 00:35:56.234
+the one thing, though, I would change, um, next time is pull from a random list of names and put them in the name fields.
+
+00:35:59.537 --> 00:36:01.537
+Come again?
+
+00:36:01.536 --> 00:36:02.521
+Just for… ease of use.
+
+00:36:03.211 --> 00:36:06.211
+Or making it easier to read what's happening.
+
+00:36:10.906 --> 00:36:13.906
+What's the special character LF after V?
+
+00:36:17.208 --> 00:36:19.208
+Longfeed. Okay.
+
+00:36:19.209 --> 00:36:21.724
+Oh, that's, um… that's just a new line. Uh, my text editor can show, uh,
+
+00:36:21.609 --> 00:36:23.609
+the symbols in line.
+
+00:36:23.608 --> 00:36:23.719
+end-of-line characters.
+
+00:36:23.936 --> 00:36:25.936
+That's just his editor.
+
+00:36:25.935 --> 00:36:28.400
+Yeah, sometimes I've got, uh, like…
+
+00:36:28.401 --> 00:36:32.661
+Some stuff needs CRLF or only LF, and…
+
+00:36:33.414 --> 00:36:35.414
+I've had issues, so I just always have it on.
+
+00:36:35.413 --> 00:36:37.352
+Yeah.
+
+00:36:37.352 --> 00:36:37.970
+So you can see what happens, yeah.
+
+00:36:39.131 --> 00:36:43.131
+Mine, uh, just makes everything scroll over.
+
+00:36:46.022 --> 00:36:48.022
+You use VIM?
+
+00:36:47.826 --> 00:36:50.826
+Um, I use VS Code.
+
+00:36:50.870 --> 00:36:52.870
+Okay.
+
+00:36:53.072 --> 00:36:57.072
+Um, I'm scared of them because I can't exit it.
+
+00:36:59.388 --> 00:37:01.388
+There's no CTRL-C, Z?
+
+00:37:02.441 --> 00:37:04.441
+Yeah, but when you open VIM, it says…
+
+00:37:05.145 --> 00:37:08.145
+Do you know how to close VIM? If not,
+
+00:37:09.479 --> 00:37:11.479
+leave now.
+
+00:37:11.567 --> 00:37:13.567
+Yeah.
+
+00:37:14.696 --> 00:37:16.696
+Alright, let's see…
+
+00:37:18.215 --> 00:37:20.215
+Um…
+
+00:37:20.215 --> 00:37:22.730
+that, and I just like UIs. I like clicking things.
+
+00:37:26.234 --> 00:37:30.234
+So… that's fine. Okay.
+
+00:37:31.724 --> 00:37:33.724
+It runs, it generates data,
+
+00:37:33.907 --> 00:37:35.907
+It connects the database.
+
+00:37:35.908 --> 00:37:37.740
+I'm doing a small test run on the
+
+00:37:37.764 --> 00:37:39.764
+fixed with export.
+
+00:37:39.632 --> 00:37:41.632
+Okay?
+
+00:37:42.718 --> 00:37:44.718
+Um…
+
+00:37:44.719 --> 00:37:45.230
+Still waiting for it to come back.
+
+00:37:46.123 --> 00:37:49.123
+So, that's the mapping, generation…
+
+00:37:49.332 --> 00:37:51.332
+Is it doing the validation yet?
+
+00:37:53.456 --> 00:37:57.456
+Uh, yeah, I think so. There's validation tests in there, right?
+
+00:37:57.771 --> 00:37:59.771
+It's probably my dial-up.
+
+00:38:02.782 --> 00:38:05.782
+Uh, it says validation errors 0.
+
+00:38:06.190 --> 00:38:09.190
+Uh, do we get an artifact of the validation?
+
+00:38:09.189 --> 00:38:10.900
+Can you see if I'm connecting?
+
+00:38:12.864 --> 00:38:14.864
+Uh…
+
+00:38:14.865 --> 00:38:14.932
+Uh… nothing coming up on screen yet.
+
+00:38:15.041 --> 00:38:17.041
+to my database?
+
+00:38:16.616 --> 00:38:18.616
+Yeah.
+
+00:38:17.664 --> 00:38:19.664
+Uh…
+
+00:38:27.241 --> 00:38:29.241
+I don't think so…
+
+00:38:37.018 --> 00:38:41.018
+Um, so the, uh, the validation tests, uh, I don't think it…
+
+00:38:40.993 --> 00:38:42.993
+outputs anything…
+
+00:38:45.820 --> 00:38:47.820
+Okay.
+
+00:38:52.083 --> 00:38:54.083
+So it might be good to get that.
+
+00:38:54.135 --> 00:38:56.135
+And…
+
+00:38:56.227 --> 00:38:58.227
+So we, you know…
+
+00:38:58.227 --> 00:39:00.561
+Just because he passed or failed,
+
+00:39:00.536 --> 00:39:02.536
+It'll be, you know…
+
+00:39:03.665 --> 00:39:05.665
+We don't want to take its word for it, we want some proof.
+
+00:39:06.149 --> 00:39:08.149
+evidence.
+
+00:39:07.512 --> 00:39:09.512
+It does, uh…
+
+00:39:09.505 --> 00:39:11.505
+pass its tests.
+
+00:39:11.505 --> 00:39:13.046
+Okay?
+
+00:39:14.103 --> 00:39:17.103
+Cool. Do we… so, uh, Nils, is there a…
+
+00:39:17.396 --> 00:39:22.396
+Do you do any sort of output, just in terms of what passed and what… if there was a failure?
+
+00:39:23.004 --> 00:39:25.004
+What failed?
+
+00:39:25.004 --> 00:39:29.931
+Um, when it does fail, I actually have a fail login here when I was running it.
+
+00:39:31.071 --> 00:39:34.071
+Um, it outputs, um…
+
+00:39:34.930 --> 00:39:38.930
+the, like, request error, and it gives you a very long, like,
+
+00:39:40.054 --> 00:39:42.054
+Um…
+
+00:39:42.082 --> 00:39:44.082
+Oh…
+
+00:39:45.002 --> 00:39:47.002
+like a… like a regular system error.
+
+00:39:46.762 --> 00:39:48.762
+I haven't yet, uh…
+
+00:39:49.751 --> 00:39:53.751
+made a nice little message, I just dumped the error message into the console.
+
+00:39:54.595 --> 00:39:57.595
+Okay. Um, so have you guys…
+
+00:39:57.834 --> 00:39:59.834
+follow-up question is, have you guys
+
+00:40:00.558 --> 00:40:06.558
+created a random generator that generates stuff out of scope, so it does blow up in you.
+
+00:40:06.967 --> 00:40:08.967
+Anya, when you do the validation.
+
+00:40:08.967 --> 00:40:09.494
+Um…
+
+00:40:09.484 --> 00:40:11.484
+I have not done that.
+
+00:40:11.483 --> 00:40:13.022
+Okay?
+
+00:40:13.021 --> 00:40:13.967
+I haven't done a blow-up.
+
+00:40:13.632 --> 00:40:15.632
+Okay, let's try that, too.
+
+00:40:16.787 --> 00:40:18.787
+In terms of, you know, we have male-female,
+
+00:40:18.563 --> 00:40:20.563
+Or, let's say, um…
+
+00:40:21.856 --> 00:40:23.856
+Uh… mmm…
+
+00:40:24.236 --> 00:40:27.236
+Date of birth, you know, what if it's an improper format?
+
+00:40:27.237 --> 00:40:31.185
+Or it's a different value than what was supposed to be in a database.
+
+00:40:31.596 --> 00:40:33.596
+Alright, so…
+
+00:40:34.406 --> 00:40:36.406
+Let's, uh, let's start to add those things.
+
+00:40:36.767 --> 00:40:38.767
+Okay.
+
+00:40:38.767 --> 00:40:39.843
+And we would be testing our program
+
+00:40:40.396 --> 00:40:45.396
+where our program is getting bad input from a database, right?
+
+00:40:45.396 --> 00:40:47.466
+Yeah. Or user.
+
+00:40:47.465 --> 00:40:48.837
+Because the program is what we're making.
+
+00:40:48.949 --> 00:40:50.949
+Mm-hmm.
+
+00:40:50.985 --> 00:40:52.985
+user person.
+
+00:40:52.984 --> 00:40:54.736
+The database is just attached in order for it to function.
+
+00:40:55.229 --> 00:41:01.229
+So, the core part of your software is doing the translation,
+
+00:41:01.966 --> 00:41:03.966
+output and confirmation.
+
+00:41:06.415 --> 00:41:09.415
+That's the, you know, that's the meat of it. So, random fill…
+
+00:41:09.527 --> 00:41:13.527
+is for you to be able to generate data that is compliant.
+
+00:41:14.082 --> 00:41:16.082
+And, later…
+
+00:41:17.220 --> 00:41:20.220
+or sooner than later, the data that is non-compliant
+
+00:41:22.988 --> 00:41:27.988
+So then, you could test to see if every single compliance is passing,
+
+00:41:28.652 --> 00:41:32.652
+excuse me, by checking to make sure that every single non-compliance
+
+00:41:32.665 --> 00:41:34.665
+doesn't pass.
+
+00:41:36.441 --> 00:41:38.441
+So if the value list is 1 through 4,
+
+00:41:39.149 --> 00:41:41.149
+put in a zero, put in the phi,
+
+00:41:40.966 --> 00:41:42.966
+put in 5,000…
+
+00:41:44.194 --> 00:41:47.194
+we should be getting a validation error on the out.
+
+00:41:47.688 --> 00:41:49.688
+Okay.
+
+00:41:49.688 --> 00:41:51.567
+It's because it's… you can't translate the value.
+
+00:41:53.286 --> 00:41:56.286
+So… there'll be a check.
+
+00:41:57.856 --> 00:41:59.856
+Um, secondarily,
+
+00:42:00.287 --> 00:42:02.287
+we have to make sure what went
+
+00:42:02.679 --> 00:42:06.679
+into the software, and what came out of the software,
+
+00:42:06.796 --> 00:42:08.796
+is what was expected.
+
+00:42:12.193 --> 00:42:14.193
+So… hmm.
+
+00:42:14.193 --> 00:42:14.251
+So…
+
+00:42:14.251 --> 00:42:16.184
+That's a tough one.
+
+00:42:17.264 --> 00:42:19.264
+I'm gonna have to think on that.
+
+00:42:19.264 --> 00:42:22.167
+Yeah, so that's a lot of your, you know,
+
+00:42:22.849 --> 00:42:24.849
+Alpha…
+
+00:42:25.028 --> 00:42:28.028
+and beta product through the next quarter is…
+
+00:42:28.868 --> 00:42:31.868
+Now you're gonna switch from getting things to run…
+
+00:42:31.886 --> 00:42:33.886
+to planning how…
+
+00:42:34.219 --> 00:42:39.219
+How can you make this validation work? How can you make sure that the output is accurate?
+
+00:42:40.940 --> 00:42:43.940
+For example, I just had a problem with my software.
+
+00:42:44.906 --> 00:42:46.906
+that pretty much does exactly what this thing does.
+
+00:42:47.383 --> 00:42:49.383
+We had a mapping issue.
+
+00:42:51.512 --> 00:42:54.512
+One of the field's text box was mapped incorrectly.
+
+00:42:57.074 --> 00:42:59.074
+And we didn't catch it.
+
+00:42:59.841 --> 00:43:01.841
+So, we need to be able to…
+
+00:43:02.265 --> 00:43:05.265
+Hopefully, you know, you'll… you'll be able to…
+
+00:43:05.265 --> 00:43:10.371
+provide me with an insight in terms of, you guys thought of a completely different way of doing a check.
+
+00:43:13.067 --> 00:43:16.067
+You know, I… it's hard for us to do that kind of check.
+
+00:43:17.268 --> 00:43:20.268
+We have distribution checks, we have frequency checks,
+
+00:43:21.235 --> 00:43:26.235
+We check to see how flat the distribution curve in our data generation is, and see if we do get a match.
+
+00:43:27.886 --> 00:43:29.886
+uh… look at statistics.
+
+00:43:31.936 --> 00:43:36.936
+Uh, look, maybe we talk… there's a thing we talked about in the requirements, or…
+
+00:43:36.948 --> 00:43:38.948
+some ideas was, um…
+
+00:43:39.965 --> 00:43:41.965
+data visualization.
+
+00:43:43.987 --> 00:43:45.987
+So, those are the things to think about.
+
+00:43:46.142 --> 00:43:48.142
+uh… booked.
+
+00:43:48.488 --> 00:43:50.488
+brainstorm, validation checks.
+
+00:43:50.562 --> 00:43:52.562
+Maybe do some research?
+
+00:43:53.397 --> 00:43:58.397
+online, you could add Gemini, ChatGPT, those are just fine, too.
+
+00:43:59.368 --> 00:44:01.368
+That may lead you into other areas of thought.
+
+00:44:03.224 --> 00:44:06.224
+Okay? So for alpha product, though, it runs.
+
+00:44:07.298 --> 00:44:09.298
+Um, if you guys could…
+
+00:44:10.549 --> 00:44:13.549
+work on getting this to run against every single field.
+
+00:44:15.303 --> 00:44:17.303
+before end of the semester, or the quarter,
+
+00:44:17.305 --> 00:44:19.305
+That would be extra bonus points.
+
+00:44:20.425 --> 00:44:22.425
+Okay?
+
+00:44:22.424 --> 00:44:22.678
+What if we did, like,
+
+00:44:22.840 --> 00:44:25.840
+a refactor with the beta?
+
+00:44:26.405 --> 00:44:28.405
+Um…
+
+00:44:31.145 --> 00:44:34.145
+Is there something else we could do with Alpha 2?
+
+00:44:35.337 --> 00:44:37.337
+Or…
+
+00:44:37.958 --> 00:44:39.958
+Um…
+
+00:44:42.081 --> 00:44:44.081
+Yeah.
+
+00:44:45.775 --> 00:44:47.775
+think about it, maybe. Let's get…
+
+00:44:48.806 --> 00:44:53.806
+Let's… I'm available during the day on Friday, if we're gonna chat just
+
+00:44:54.944 --> 00:44:56.944
+give you guys a couple days to brainstorm, you know.
+
+00:44:57.824 --> 00:45:00.824
+between now and Alpha-2 date, what can you do?
+
+00:45:01.153 --> 00:45:03.153
+what can we do? What… what…
+
+00:45:03.154 --> 00:45:03.248
+Mm-hmm.
+
+00:45:03.248 --> 00:45:07.386
+you know, if we front-load everything, it'll make it easier. Okay.
+
+00:45:07.500 --> 00:45:09.500
+Before I forget…
+
+00:45:09.546 --> 00:45:12.546
+Um, let's talk about Milestone 5.
+
+00:45:14.089 --> 00:45:16.089
+I will send you guys a quick questionnaire.
+
+00:45:16.824 --> 00:45:19.824
+Google Form, and your responses will be private.
+
+00:45:20.599 --> 00:45:23.599
+So, that means that, you know, comments you put in, nails,
+
+00:45:23.749 --> 00:45:27.749
+will not be shared with Kyle, and the vice versa for you, Kyle, okay?
+
+00:45:28.475 --> 00:45:30.475
+So this will be, um, self-reflection.
+
+00:45:31.284 --> 00:45:33.284
+Um, and you get to…
+
+00:45:33.284 --> 00:45:36.089
+provide yourself with what you think your grade
+
+00:45:36.942 --> 00:45:39.942
+is. Okay, I'll put that into consideration.
+
+00:45:40.519 --> 00:45:45.519
+Um, and so what went well, what used to be changed, what didn't go well,
+
+00:45:46.183 --> 00:45:48.183
+you know, what were some of the challenges?
+
+00:45:51.748 --> 00:45:56.748
+And what did you do well? What could you… what could you do better?
+
+00:45:57.847 --> 00:46:00.847
+And how you feel, uh, your cohorts
+
+00:46:01.403 --> 00:46:03.403
+may be able to, you know, contribute.
+
+00:46:03.403 --> 00:46:05.403
+more, um…
+
+00:46:06.169 --> 00:46:11.169
+Uh… a little bit differently, right? Maybe changing strategy.
+
+00:46:11.604 --> 00:46:15.604
+So that would help me next quarter in terms of guiding you guys as you guys go.
+
+00:46:16.959 --> 00:46:20.959
+through. So this is doing… sort of like a performance review on yourself.
+
+00:46:21.980 --> 00:46:23.980
+And then, um, it'll be short.
+
+00:46:24.852 --> 00:46:30.852
+Um, and then, let's see, there's an updated project plan, so that'll be a good thing for us to talk about.
+
+00:46:31.365 --> 00:46:33.365
+During the next couple weeks.
+
+00:46:33.486 --> 00:46:35.486
+We have 3…
+
+00:46:35.482 --> 00:46:37.482
+No, we had 2 weeks left.
+
+00:46:37.923 --> 00:46:41.923
+uh… to see what you guys want to do with…
+
+00:46:41.966 --> 00:46:45.966
+Milestone 2, go take a look at the requirements document.
+
+00:46:46.290 --> 00:46:48.290
+You know, that you guys read at the very beginning.
+
+00:46:48.562 --> 00:46:50.562
+Double-check on that to see…
+
+00:46:51.586 --> 00:46:53.586
+Whether or not the project plan includes that.
+
+00:46:54.445 --> 00:46:58.445
+And… what else? Can you pull from it? What else are you not gonna do with it?
+
+00:46:59.616 --> 00:47:02.616
+Um, and then…
+
+00:47:03.206 --> 00:47:05.206
+I will give you guys some feedback.
+
+00:47:06.790 --> 00:47:09.790
+And then set a goal for quarter two.
+
+00:47:11.233 --> 00:47:14.233
+a brief plan of how to achieve them.
+
+00:47:15.618 --> 00:47:17.618
+So, a lot of this will be in the, um…
+
+00:47:18.902 --> 00:47:20.902
+self-reflection, um…
+
+00:47:21.544 --> 00:47:23.544
+questionnaire that I'll send to you.
+
+00:47:25.127 --> 00:47:27.127
+Okay? And then the…
+
+00:47:29.486 --> 00:47:33.486
+The goal one, how to achieve it, and I'd like to have you guys share that with me.
+
+00:47:34.022 --> 00:47:36.022
+Uh, two weeks from now.
+
+00:47:36.232 --> 00:47:38.232
+Okay.
+
+00:47:38.231 --> 00:47:39.165
+Okay?
+
+00:47:40.208 --> 00:47:44.208
+So some of it would be, like, we talked about, data checks, validation checks, confirmation checks.
+
+00:47:44.815 --> 00:47:49.815
+data validation output, what should it be, right? One of the requirements that we have is,
+
+00:47:50.545 --> 00:47:52.545
+Your data QA,
+
+00:47:52.627 --> 00:47:54.627
+validation output.
+
+00:47:54.650 --> 00:47:56.650
+needs to be well-formed.
+
+00:47:56.875 --> 00:47:58.875
+Has to be purty.
+
+00:47:59.191 --> 00:48:01.191
+should be readable.
+
+00:48:01.191 --> 00:48:03.406
+Yeah.
+
+00:48:03.405 --> 00:48:05.583
+Okay? Um, if I may screen share real quick…
+
+00:48:06.316 --> 00:48:08.316
+Uh, for…
+
+00:48:09.306 --> 00:48:11.306
+Example…
+
+00:48:16.003 --> 00:48:18.003
+I'm gonna…
+
+00:48:18.145 --> 00:48:20.145
+I got 4 minutes, alright.
+
+00:48:24.504 --> 00:48:27.504
+I just sent you a screen share request, Kyle.
+
+00:48:27.217 --> 00:48:29.217
+Oh, yeah.
+
+00:48:35.019 --> 00:48:37.019
+Let's see, I want…
+
+00:48:45.035 --> 00:48:47.035
+668…
+
+00:48:50.642 --> 00:48:52.642
+Two? Okay.
+
+00:48:53.084 --> 00:48:55.084
+So…
+
+00:49:05.244 --> 00:49:07.244
+This is Ain…
+
+00:49:07.419 --> 00:49:09.419
+example of…
+
+00:49:10.234 --> 00:49:13.234
+a… the low bar of…
+
+00:49:14.485 --> 00:49:19.485
+well-formed output. This is a console application I have to write.
+
+00:49:19.543 --> 00:49:21.543
+I had to write for a class.
+
+00:49:22.311 --> 00:49:24.311
+And…
+
+00:49:24.312 --> 00:49:26.564
+It's a formatted…
+
+00:49:26.504 --> 00:49:28.504
+text file.
+
+00:49:29.381 --> 00:49:32.381
+Okay? This is human-readable.
+
+00:49:32.381 --> 00:49:34.383
+Not a machine-readable document.
+
+00:49:35.866 --> 00:49:38.866
+Another one is…
+
+00:49:38.905 --> 00:49:40.905
+I also have a phone.
+
+00:49:42.551 --> 00:49:44.551
+Let's see…
+
+00:49:51.352 --> 00:49:53.352
+That's not a good one.
+
+00:50:03.683 --> 00:50:05.683
+Oh, it's about the same, but there's…
+
+00:50:06.839 --> 00:50:10.839
+Right, a lot of human readable, it's tapped in, you got layouts and…
+
+00:50:12.152 --> 00:50:14.152
+Alright, here we go.
+
+00:50:14.367 --> 00:50:16.367
+All right, now, can you guys see it?
+
+00:50:16.811 --> 00:50:18.811
+Yes.
+
+00:50:18.811 --> 00:50:19.660
+Alright. Alright, so this is, like…
+
+00:50:20.500 --> 00:50:22.500
+I like this one better, it's a little more formatted.
+
+00:50:23.307 --> 00:50:25.307
+You know…
+
+00:50:26.647 --> 00:50:28.647
+Is grammar corrected?
+
+00:50:30.363 --> 00:50:32.363
+It's very human-readable, okay?
+
+00:50:37.249 --> 00:50:41.249
+um… another example would be one I just turned in…
+
+00:50:42.063 --> 00:50:44.063
+When I'm working on.
+
+00:50:46.147 --> 00:50:51.147
+If you want to go nuts, then you could do, like, a markdown document and print it to PDF.
+
+00:50:53.809 --> 00:50:55.809
+I know I can do the markdown stuff.
+
+00:50:56.075 --> 00:50:58.075
+Okay.
+
+00:50:58.766 --> 00:51:01.766
+So, right, this is an assignment, I had to do MongoDB output.
+
+00:51:03.459 --> 00:51:06.459
+And what that result allows me to do is then have the task
+
+00:51:07.439 --> 00:51:09.439
+This is direct copy from the syllabus.
+
+00:51:10.309 --> 00:51:14.309
+And then I'm putting in the statements that actually the professor could use to run,
+
+00:51:14.718 --> 00:51:16.718
+this, um…
+
+00:51:17.430 --> 00:51:19.430
+to get the outputs that he's asking for.
+
+00:51:20.187 --> 00:51:22.187
+So, a couple examples of…
+
+00:51:24.166 --> 00:51:26.166
+human-readable document.
+
+00:51:27.290 --> 00:51:30.290
+So, don't be, uh…
+
+00:51:30.290 --> 00:51:34.363
+One of the last things you'll have to produce as an artifact from the, um…
+
+00:51:35.459 --> 00:51:37.459
+final product. Okay?
+
+00:51:38.396 --> 00:51:40.396
+Okay?
+
+00:51:40.395 --> 00:51:42.400
+Alright, so we got a minute and a half left. Any questions?
+
+00:51:46.326 --> 00:51:48.326
+Um…
+
+00:51:51.591 --> 00:51:53.591
+So, milestone…
+
+00:51:54.694 --> 00:51:59.694
+Was I misremembering things, or… I had thought milestone 5 was…
+
+00:51:59.763 --> 00:52:01.763
+alpha 2, and then it was
+
+00:52:02.072 --> 00:52:06.072
+after milestone 5 was self-reflection and stuff.
+
+00:52:08.005 --> 00:52:11.005
+Um… Milestone 5 is the end of the quarter.
+
+00:52:11.006 --> 00:52:13.006
+Okay.
+
+00:52:13.005 --> 00:52:14.825
+Yeah, right? Isn't that right?
+
+00:52:17.066 --> 00:52:19.066
+Yeah, because you guys said quarter next week, right?
+
+00:52:19.735 --> 00:52:21.735
+Well, 2 weeks from now.
+
+00:52:23.620 --> 00:52:25.620
+So… yup.
+
+00:52:25.620 --> 00:52:26.588
+Yeah, Milestone 5 is solid.
+
+00:52:27.900 --> 00:52:29.900
+Yeah.
+
+00:52:29.901 --> 00:52:31.923
+reflection. That's week 9 and 10, so that means it's 7 or 8 right now.
+
+00:52:32.459 --> 00:52:34.459
+Yeah, so quarter two…
+
+00:52:34.459 --> 00:52:36.459
+we start again.
+
+00:52:36.883 --> 00:52:40.883
+And… yeah, Alpha-2 is the beginning of…
+
+00:52:42.217 --> 00:52:44.217
+Uh, uh, first two weeks, you're gonna have second alpha.
+
+00:52:44.471 --> 00:52:46.471
+Okay.
+
+00:52:46.470 --> 00:52:48.910
+So that means that you get, like, 3 weeks.
+
+00:52:49.672 --> 00:52:53.672
+Right? You get a week off, or technically you have, like, 5 weeks to work on Alpha 2.
+
+00:52:54.297 --> 00:52:56.297
+If you're nuts, like me.
+
+00:52:56.599 --> 00:52:58.599
+In terms of, I got 5 weeks,
+
+00:52:59.018 --> 00:53:01.018
+I'm gonna cram in as much as we can.
+

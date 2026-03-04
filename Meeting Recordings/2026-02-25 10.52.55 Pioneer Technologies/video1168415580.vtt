@@ -1,0 +1,1641 @@
+WEBVTT
+
+
+00:10:10.643 --> 00:10:14.643
+much more, um, industrial experience.
+
+00:10:14.747 --> 00:10:17.747
+Or, you know what? You could put that, like,
+
+00:10:18.256 --> 00:10:20.256
+Uh, next quarter goal. Like, you know what?
+
+00:10:20.783 --> 00:10:24.783
+We got this thing, but we want to put it on a bigger cloud server.
+
+00:10:25.205 --> 00:10:29.205
+get the full server experience and play with it, and just get more of that.
+
+00:10:30.789 --> 00:10:32.789
+That would be cool, right now.
+
+00:10:33.165 --> 00:10:36.165
+Kyle, if it runs on my local machine…
+
+00:10:36.905 --> 00:10:38.905
+Using a local 2017…
+
+00:10:39.020 --> 00:10:41.020
+Not a big deal.
+
+00:10:41.323 --> 00:10:49.323
+Yeah, um, I think if we wanted to do… because, like, we could do, um, I know Azure does SQL hosting, I believe.
+
+00:10:49.750 --> 00:10:51.750
+Um, but we'd have to…
+
+00:10:52.036 --> 00:10:58.036
+Um, use a different thing. The, um… what is it called? Tedious? Tedious. Um…
+
+00:10:57.984 --> 00:10:59.984
+That sounds tedious.
+
+00:10:59.498 --> 00:11:02.498
+Yeah! Uh…
+
+00:11:02.499 --> 00:11:04.107
+Yeah.
+
+00:11:04.399 --> 00:11:06.399
+Yeah, via the…
+
+00:11:06.398 --> 00:11:07.406
+Different column component to connect to.
+
+00:11:07.625 --> 00:11:09.625
+your server?
+
+00:11:09.625 --> 00:11:15.045
+We'd have to replace what we're using to connect to the SQL server.
+
+00:11:15.045 --> 00:11:16.858
+that part would have to be redone.
+
+00:11:16.858 --> 00:11:21.320
+inside the code. Yeah, so that's, um, that's why I'm working on this, is so hopefully we don't have to do that.
+
+00:11:22.410 --> 00:11:25.410
+Yeah, and you guys are time-boxed, just in terms of schedule, so…
+
+00:11:26.636 --> 00:11:28.636
+Kyle, I really appreciate you communicating. This is…
+
+00:11:28.847 --> 00:11:31.847
+You guys are doing a good job communicating up to me.
+
+00:11:32.343 --> 00:11:35.343
+Like, hey, we're having technical issues, you're communicating up,
+
+00:11:36.545 --> 00:11:38.545
+That's part of the whole…
+
+00:11:38.714 --> 00:11:41.714
+design of the course that I had.
+
+00:11:43.252 --> 00:11:47.252
+Right? A lot of it, as you saw, the huge part of it was communication, communication, communication.
+
+00:11:48.335 --> 00:11:50.335
+So, um…
+
+00:11:50.804 --> 00:11:53.804
+You're not gonna get docked points if that's what you're worried about.
+
+00:11:53.919 --> 00:11:55.919
+you know, more you communicate,
+
+00:11:56.439 --> 00:11:59.439
+And you guys are putting in good faith effort,
+
+00:11:59.872 --> 00:12:04.872
+and the product works, and it's good, and you could cover a lot of breadth of topics.
+
+00:12:07.900 --> 00:12:09.900
+That's the goal of the project.
+
+00:12:09.777 --> 00:12:11.777
+Mm-hmm.
+
+00:12:11.776 --> 00:12:13.613
+So, it sounds like you guys are working…
+
+00:12:13.812 --> 00:12:18.812
+Well, I'm looking at your commits, you know, and just coming from you, and you know Kyle.
+
+00:12:19.588 --> 00:12:21.588
+Ignoring those commits, and earlier on, you're, you know,
+
+00:12:22.715 --> 00:12:27.715
+Uh… oh, I need to stop talking, but, uh, like, you know, you're helping Nils commit
+
+00:12:28.086 --> 00:12:30.086
+Yeah.
+
+00:12:30.086 --> 00:12:32.369
+their stuff in… so, good job on teamwork, too.
+
+00:12:32.597 --> 00:12:37.597
+you know, I think getting that technology thing figured out last… two weeks ago was a big hurdle for us.
+
+00:12:38.218 --> 00:12:40.218
+And great job, proud of both of you.
+
+00:12:41.156 --> 00:12:45.156
+Um, and Nils, were you able… are you able to commit now, or is still…
+
+00:12:45.155 --> 00:12:47.217
+going through…
+
+00:12:47.216 --> 00:12:51.826
+Um, I've annoyed CenturyLink again, and it seems like the signal has gone back up.
+
+00:12:51.962 --> 00:12:53.962
+Mm-hmm.
+
+00:12:53.962 --> 00:12:56.331
+I will annoy them again if it happens again.
+
+00:12:59.499 --> 00:13:01.499
+Um, I was able to…
+
+00:13:01.868 --> 00:13:03.868
+Um…
+
+00:13:03.926 --> 00:13:08.926
+update parts of the project plan, and then I was able to get GitHub Actions, um…
+
+00:13:09.684 --> 00:13:21.684
+the application currently uses your export fixed width, uh, for your, uh, Excel spreadsheet. Would it be okay if I uploaded that to the GitHub repo so that
+
+00:13:21.621 --> 00:13:24.621
+Um, it can still use that file in its testing.
+
+00:13:25.484 --> 00:13:27.484
+Um…
+
+00:13:27.483 --> 00:13:28.863
+Or is that…?
+
+00:13:29.838 --> 00:13:31.838
+I would have to change it, but yeah.
+
+00:13:34.022 --> 00:13:39.022
+Yeah, change it. Like, you could… how about this? You make a copy of it into a separate Excel spreadsheet,
+
+00:13:39.029 --> 00:13:41.029
+Mm-hmm.
+
+00:13:41.029 --> 00:13:41.289
+And upload it is fine, I just…
+
+00:13:41.327 --> 00:13:43.327
+Yeah.
+
+00:13:43.348 --> 00:13:45.348
+That's fine.
+
+00:13:45.348 --> 00:13:50.611
+Okay, I'll just… I'll write another Excel spreadsheet file that's separate.
+
+00:13:50.362 --> 00:13:52.362
+Yeah.
+
+00:13:52.362 --> 00:13:54.221
+with different things in it.
+
+00:13:54.221 --> 00:13:55.511
+Mm-hmm.
+
+00:13:56.024 --> 00:14:00.024
+I just wanted to check in with that before I proceed.
+
+00:14:00.690 --> 00:14:03.690
+Yeah. But it's a private to a point, so…
+
+00:14:03.661 --> 00:14:05.661
+Yeah.
+
+00:14:05.660 --> 00:14:07.534
+I'll just write something else, a different, uh…
+
+00:14:08.511 --> 00:14:14.511
+export, uh, format. And because of how I've written it, I can pretty much write anything in that export format that you've
+
+00:14:14.501 --> 00:14:16.501
+set up.
+
+00:14:17.443 --> 00:14:19.443
+Yeah.
+
+00:14:19.443 --> 00:14:20.933
+So, it can be any kind of file, so long as it's in that format.
+
+00:14:24.267 --> 00:14:28.267
+I saw that I was spooking my nose in the GitHub Actions, and…
+
+00:14:29.396 --> 00:14:32.396
+saw that stuff, I mean, that's cool. Hopefully you guys like it.
+
+00:14:32.371 --> 00:14:34.371
+Mm-hmm.
+
+00:14:33.251 --> 00:14:35.251
+Um…
+
+00:14:35.969 --> 00:14:37.969
+Your unit tests are passing.
+
+00:14:38.707 --> 00:14:40.707
+But your integration smokes…
+
+00:14:40.841 --> 00:14:42.841
+Yeah, it's missing that file.
+
+00:14:42.543 --> 00:14:44.543
+Okay, all right, all right.
+
+00:14:44.543 --> 00:14:45.502
+That's… that's… that's the reason why.
+
+00:14:47.403 --> 00:14:50.403
+That's cool. I mean, how do you guys feel so far?
+
+00:14:51.727 --> 00:14:58.727
+Um, I thought it was pretty cool, um, how it tested every time I committed to see what worked and what didn't.
+
+00:14:58.758 --> 00:15:00.758
+I really like that feedback.
+
+00:15:01.282 --> 00:15:03.282
+Um…
+
+00:15:03.540 --> 00:15:08.540
+it was a bit of a pain to figure out the syntax.
+
+00:15:08.693 --> 00:15:10.693
+But that was because I'm just…
+
+00:15:12.167 --> 00:15:14.167
+I've only used YAML a few times.
+
+00:15:14.167 --> 00:15:17.319
+Mm-hmm. Yeah, it's a book.
+
+00:15:17.319 --> 00:15:17.786
+So,
+
+00:15:19.026 --> 00:15:21.026
+So it was just a learning, uh…
+
+00:15:21.073 --> 00:15:26.073
+an in-progress learning experience, like I'm building an airplane in flight.
+
+00:15:27.749 --> 00:15:29.749
+Um…
+
+00:15:30.174 --> 00:15:37.174
+Andrew on Wang, or NG, I don't know how to pronounce his name properly, of Coursera fame.
+
+00:15:37.636 --> 00:15:39.636
+Mm-hmm.
+
+00:15:39.636 --> 00:15:40.721
+He just uses, uh…
+
+00:15:41.476 --> 00:15:45.476
+Gemini and other API, uh, AI tools to actually formulate his YAMLs.
+
+00:15:46.760 --> 00:15:48.760
+So, um, for me,
+
+00:15:48.759 --> 00:15:50.428
+That's another thing that you can do.
+
+00:15:50.428 --> 00:15:53.805
+I would encourage you guys to incorporate AI,
+
+00:15:54.608 --> 00:15:58.608
+into your development process without doing a development for you.
+
+00:16:00.370 --> 00:16:05.370
+Um, asking it questions, or, like, how I cheat with my work that I do is I'm like,
+
+00:16:05.930 --> 00:16:11.930
+Well, I have… this last couple weeks, I've been using the old technology called Visual Fox Pro, which I haven't touched in 15 years.
+
+00:16:12.902 --> 00:16:14.902
+That sounds old.
+
+00:16:14.903 --> 00:16:18.837
+I'm asking a lot of questions, like, how do I do this? Is this right? You know, have it actually put in comments to your code?
+
+00:16:18.885 --> 00:16:23.885
+or review your comments, your code to see if there are any potential issues they could find.
+
+00:16:23.908 --> 00:16:25.908
+Mm-hmm.
+
+00:16:25.907 --> 00:16:26.864
+So it could be like, hmm, a little bit like Copilot.
+
+00:16:27.403 --> 00:16:29.403
+Yeah.
+
+00:16:29.402 --> 00:16:30.513
+We're not allowed to use Copilot at the office here.
+
+00:16:31.336 --> 00:16:37.336
+So, okay. Um, overall, are there any other questions, Kyle or Nils, you guys wanted to get across?
+
+00:16:37.786 --> 00:16:39.786
+Uh, that was my thing.
+
+00:16:40.159 --> 00:16:42.159
+that was it for me.
+
+00:16:42.158 --> 00:16:42.445
+Um…
+
+00:16:42.462 --> 00:16:46.462
+We have some, I believe, some updates on, uh,
+
+00:16:46.636 --> 00:16:50.636
+project plan, and there's the GitHub action stuff.
+
+00:16:50.996 --> 00:16:52.996
+Um, and…
+
+00:16:53.353 --> 00:16:55.353
+Obviously, we're working on…
+
+00:16:55.473 --> 00:16:58.473
+deployment and features and stuff for the actual…
+
+00:16:58.641 --> 00:17:00.641
+alpha itself.
+
+00:17:01.220 --> 00:17:05.220
+Um, and the goal is to have something for you to run on your machine.
+
+00:17:05.475 --> 00:17:10.475
+Um, is there anything that we're, like, forgetting? I just don't want to forget anything.
+
+00:17:10.498 --> 00:17:12.498
+to look into…
+
+00:17:12.497 --> 00:17:14.373
+Good question. I love you guys… Kyle?
+
+00:17:14.709 --> 00:17:16.709
+I love how you're thinking.
+
+00:17:17.765 --> 00:17:20.765
+Thinking ahead, checking double, triple checking, so good job.
+
+00:17:21.787 --> 00:17:23.787
+Um, you guys have really…
+
+00:17:25.756 --> 00:17:27.756
+You guys matured a lot.
+
+00:17:28.132 --> 00:17:30.132
+Thank you.
+
+00:17:30.133 --> 00:17:32.946
+You guys focus… you're very focused on this stuff, so I really appreciate it.
+
+00:17:33.087 --> 00:17:35.087
+I think cutting code is fun, though.
+
+00:17:35.902 --> 00:17:37.902
+Oh.
+
+00:17:37.902 --> 00:17:38.215
+Alright, I've lost…
+
+00:17:38.535 --> 00:17:40.535
+Yeah.
+
+00:17:40.536 --> 00:17:42.012
+Partner the… the schedule's tight.
+
+00:17:43.145 --> 00:17:46.145
+But, um, and I know, it's a little on a…
+
+00:17:46.895 --> 00:17:52.895
+little bit, you know, too hot, but not too spicy, you know, it's like a 1 or 2 star.
+
+00:17:52.740 --> 00:17:56.740
+As long as it's not a 4- or 5-star burning the hole in your mind, it's good.
+
+00:17:57.774 --> 00:18:01.774
+It wouldn't feel bad if this was, like, THE work that we were doing, but we have…
+
+00:18:02.415 --> 00:18:04.415
+Other.
+
+00:18:04.415 --> 00:18:06.687
+other classes, and I have work-study stuff, and there's…
+
+00:18:06.909 --> 00:18:08.909
+personal life stuff.
+
+00:18:09.298 --> 00:18:11.298
+So…
+
+00:18:11.297 --> 00:18:11.787
+Yeah. I'm with y'all.
+
+00:18:11.787 --> 00:18:13.485
+If this was the main thing, I'd be fine.
+
+00:18:14.112 --> 00:18:17.112
+Oh, I'm with you, too. I get you, I gotcha.
+
+00:18:18.004 --> 00:18:20.004
+I'm in the same boat, so…
+
+00:18:20.547 --> 00:18:22.547
+You guys have done a good job, you know.
+
+00:18:22.924 --> 00:18:26.924
+Milestone Force, an alpha product, the demo to me.
+
+00:18:27.405 --> 00:18:30.405
+Uh, and then, you know, document customer feedback.
+
+00:18:31.217 --> 00:18:38.217
+update the project plan and document a DevOps trial run findings, which now you do have it. You just want to summarize it.
+
+00:18:38.217 --> 00:18:42.311
+Uh, you know, having me just go look at… oh, go look at the, uh…
+
+00:18:42.564 --> 00:18:46.564
+You could have actions. That… that works, you know, that gets you, like,
+
+00:18:48.147 --> 00:18:53.147
+a B-, in terms of, oh, I have to do the work to get there, but if you guys were to say, hey,
+
+00:18:54.476 --> 00:18:59.476
+Here's where we… when we started, these were failing, this is how we fixed it. Now, for the last 5 runs, we have
+
+00:19:00.016 --> 00:19:06.016
+success funds. So whenever you commit, it's successful, or it actually tells me that it's failing when it needs to.
+
+00:19:06.708 --> 00:19:08.708
+Yeah.
+
+00:19:08.708 --> 00:19:09.820
+you know, that quick, like, blurp,
+
+00:19:10.971 --> 00:19:13.971
+That'll be good. You know, you can put that in, like, a…
+
+00:19:13.971 --> 00:19:14.204
+So, project history.
+
+00:19:14.347 --> 00:19:17.347
+our Milestone 4 meeting…
+
+00:19:17.475 --> 00:19:19.475
+Um, agenda?
+
+00:19:21.077 --> 00:19:23.077
+Right? Some sort of documented, then…
+
+00:19:23.077 --> 00:19:25.927
+important thing is, hang on to these documents.
+
+00:19:27.164 --> 00:19:29.164
+Uh, you might want to even put it up on the…
+
+00:19:29.164 --> 00:19:32.965
+Um, the wiki. This wiki is going to be
+
+00:19:33.132 --> 00:19:37.132
+I'm hoping a really strong
+
+00:19:37.382 --> 00:19:39.382
+resume…
+
+00:19:39.526 --> 00:19:41.526
+for you.
+
+00:19:41.526 --> 00:19:48.961
+Yeah, I think, um, one or two of the smaller meetings in the beginning didn't get captured because I failed to set it up properly.
+
+00:19:49.626 --> 00:19:56.626
+Um, but I've been storing, like, information from our meetings and transcripts and stuff like that.
+
+00:19:57.225 --> 00:20:07.225
+Um, so we can have, you know, like, a history of that, and then possibly, um, towards the end, when we do kind of like a, like a posthumous
+
+00:20:07.691 --> 00:20:10.691
+um… type of thing of, like, how it went.
+
+00:20:10.690 --> 00:20:10.771
+Hot Watch.
+
+00:20:10.986 --> 00:20:12.986
+Mm-hmm.
+
+00:20:12.986 --> 00:20:16.051
+Um, we can actually look at specifically what happened and say, you know,
+
+00:20:16.421 --> 00:20:18.421
+This didn't work.
+
+00:20:18.422 --> 00:20:22.480
+during this milestone, we had this difficulty and talked about this, and blah blah blah, and this is how we solved it.
+
+00:20:23.314 --> 00:20:26.314
+That type of thing. So, we'll have all of this information.
+
+00:20:26.424 --> 00:20:28.424
+Good. Yeah.
+
+00:20:28.598 --> 00:20:30.598
+And being able to talk about it,
+
+00:20:31.801 --> 00:20:35.801
+at an interview, a lot of interviews just kind of talk… I'm gonna talk a little bit about
+
+00:20:36.381 --> 00:20:38.381
+how some of the interviews might be structured.
+
+00:20:38.788 --> 00:20:40.788
+Um…
+
+00:20:41.148 --> 00:20:46.148
+the… there's a technical aspect of interview that's gonna test your knowledge and experience.
+
+00:20:46.582 --> 00:20:48.582
+Yeah.
+
+00:20:48.582 --> 00:20:48.770
+Right? Um…
+
+00:20:50.041 --> 00:20:53.041
+there's a lot of prep you could do. You could go a place like, um…
+
+00:20:53.585 --> 00:20:55.585
+Um… oh gosh.
+
+00:20:55.585 --> 00:20:56.783
+Elite Code, um…
+
+00:20:56.327 --> 00:21:00.327
+Yeah. Um, uh…
+
+00:21:00.307 --> 00:21:02.307
+Gosh. No, there…
+
+00:21:02.307 --> 00:21:03.788
+Codemasters or something?
+
+00:21:03.647 --> 00:21:07.647
+Yeah, where you get, like, coding, and you get green belts.
+
+00:21:08.093 --> 00:21:13.093
+Yeah, or, like, little stars, like coding interview-type questions, but there's a bunch of them.
+
+00:21:13.123 --> 00:21:17.123
+Yeah. Um, Code Ninja?
+
+00:21:17.122 --> 00:21:19.115
+thought it was?
+
+00:21:21.306 --> 00:21:23.306
+Um, so there are a few other…
+
+00:21:23.513 --> 00:21:26.513
+of those you could do to start learning, um…
+
+00:21:27.245 --> 00:21:32.245
+algorithms, but that's later. You don't have to do that now, unless you're crazy and you… or…
+
+00:21:32.245 --> 00:21:37.327
+You're into those things, which I would think is cool, because that's what I'm into.
+
+00:21:38.425 --> 00:21:42.425
+a lot of the work I do with algorithms. But the other part is soft skills.
+
+00:21:43.714 --> 00:21:45.714
+And…
+
+00:21:45.714 --> 00:21:45.793
+how you talk about things.
+
+00:21:46.164 --> 00:21:51.164
+Um, how you are able to express and relate and harness
+
+00:21:51.279 --> 00:21:53.279
+Relationships…
+
+00:21:53.855 --> 00:21:55.855
+And also be expressive,
+
+00:21:57.149 --> 00:21:59.149
+in your… of your thoughts.
+
+00:22:01.546 --> 00:22:06.546
+we're gonna ask, for example, you're gonna get asked the question, what was it… what was the…
+
+00:22:06.788 --> 00:22:08.788
+But one of your favorite projects
+
+00:22:08.619 --> 00:22:10.619
+Why?
+
+00:22:11.453 --> 00:22:16.453
+And what were the challenges of it, and how did you surmount it? Or, if you didn't,
+
+00:22:17.070 --> 00:22:19.070
+How would you go about it differently?
+
+00:22:22.042 --> 00:22:27.042
+And so then the person doing the interview, we're gonna check to see how you all answered
+
+00:22:27.042 --> 00:22:29.220
+Each of those four sub-questions.
+
+00:22:32.241 --> 00:22:34.241
+And so we're checking your articulation…
+
+00:22:34.690 --> 00:22:36.690
+Uh, your vocabulary,
+
+00:22:37.282 --> 00:22:42.282
+your technical, uh, lexicon, you're including in the conversation.
+
+00:22:42.520 --> 00:22:44.520
+Your demeanor,
+
+00:22:46.201 --> 00:22:49.201
+And how you treat others, and how you would…
+
+00:22:49.201 --> 00:22:54.543
+or how you hold, or at least how you express the opinions of your teammates
+
+00:22:55.029 --> 00:22:57.029
+your cohorts, or even the instructors.
+
+00:22:58.819 --> 00:23:01.819
+And that's a big aspect of an interview, especially at…
+
+00:23:02.283 --> 00:23:04.283
+Oh, well, even at any tier.
+
+00:23:05.893 --> 00:23:08.893
+We're looking to see how good of a teammate you would be
+
+00:23:09.105 --> 00:23:11.105
+working with the dynamics of a team.
+
+00:23:13.479 --> 00:23:15.479
+So, being able to
+
+00:23:15.963 --> 00:23:17.963
+Like, you guys have all this documentation,
+
+00:23:18.826 --> 00:23:23.826
+And talking about the challenges you had, like, even a little bit of frustration or challenges, the big challenge, like,
+
+00:23:23.640 --> 00:23:25.640
+Time management was a big issue.
+
+00:23:26.667 --> 00:23:28.667
+you know, you had to do this, this, this, and this.
+
+00:23:28.881 --> 00:23:30.881
+technical issues, these challenges,
+
+00:23:31.256 --> 00:23:36.256
+And despite all of this, you had a great time, because they post a different learning experience.
+
+00:23:36.951 --> 00:23:41.951
+how you frame the conversation is important, and having this as your resource
+
+00:23:45.568 --> 00:23:48.568
+That'll be good. I think that'll really help. You could have a section that
+
+00:23:49.285 --> 00:23:53.285
+you know, as long as you guys are okay talking about each other,
+
+00:23:54.504 --> 00:23:58.504
+Right? Saying, final conclusion, like, final remarks.
+
+00:23:58.519 --> 00:24:00.519
+by each of you.
+
+00:24:02.210 --> 00:24:06.210
+That would be really good to have. And so someone like me, who goes look at it, and like,
+
+00:24:07.414 --> 00:24:10.414
+in your resume, say, this is my portfolio, go to this
+
+00:24:10.415 --> 00:24:12.266
+project.
+
+00:24:14.041 --> 00:24:16.041
+You're calling and I was saying, this is the best I have.
+
+00:24:16.929 --> 00:24:18.929
+This tells me how good I am.
+
+00:24:19.077 --> 00:24:21.077
+what I'm good at.
+
+00:24:21.320 --> 00:24:23.320
+And it demonstrates teamwork,
+
+00:24:24.494 --> 00:24:30.494
+You did project planning, and I'm gonna see your… you're gonna see the revisions, and if I like it, I'm gonna dig into what you guys did.
+
+00:24:32.325 --> 00:24:34.325
+Because I always… as a person who's gonna…
+
+00:24:34.481 --> 00:24:36.481
+And if you're you, yeah, I dig into your code.
+
+00:24:38.271 --> 00:24:43.271
+I look at your comments, how you're commenting, what kind of library you're using, are you doing something I never thought of?
+
+00:24:43.866 --> 00:24:46.866
+Oh, you're doing everything just by the book, which would be boring.
+
+00:24:49.579 --> 00:24:58.579
+Right? Did you try something? And looking at… I might even ask, like, what was the year, what was the curriculum you took? I might go… I… sometimes I go look at the, uh, projects.
+
+00:24:58.326 --> 00:25:00.326
+In class?
+
+00:25:01.091 --> 00:25:03.091
+that's available through the curriculum that you took.
+
+00:25:03.091 --> 00:25:08.673
+And I'm going to review the quick… if they have online syllabus, I would look at it and compare what year did.
+
+00:25:09.845 --> 00:25:11.845
+with your project against those things?
+
+00:25:14.323 --> 00:25:16.323
+Um, and…
+
+00:25:17.253 --> 00:25:20.253
+That's what gets categorized as an assessment.
+
+00:25:20.564 --> 00:25:22.564
+on the soft skill set.
+
+00:25:23.820 --> 00:25:29.820
+I think there'll be… both be pros and cons to having a brand new bachelor's degree.
+
+00:25:30.186 --> 00:25:34.186
+I think it'll be interesting to see how that plays out.
+
+00:25:34.186 --> 00:25:34.468
+Yeah.
+
+00:25:36.204 --> 00:25:39.204
+So, that would be a good one, too. How do you want to frame it, right?
+
+00:25:40.206 --> 00:25:44.206
+Frame it in a sense that we were an experiment, you guys were an experimental program.
+
+00:25:45.754 --> 00:25:47.754
+It was, right, NASA…
+
+00:25:47.753 --> 00:25:48.932
+Yeah.
+
+00:25:48.932 --> 00:25:49.741
+project.
+
+00:25:51.591 --> 00:25:53.591
+And… you guys…
+
+00:25:53.582 --> 00:25:56.582
+work helped create
+
+00:25:56.635 --> 00:25:58.635
+Um…
+
+00:26:01.111 --> 00:26:03.111
+help define the program,
+
+00:26:04.037 --> 00:26:06.037
+and grow it, and get it more mature.
+
+00:26:08.864 --> 00:26:13.864
+Then my next question is, okay, how did you do that? So you guys might want to talk about how that happened.
+
+00:26:14.955 --> 00:26:19.955
+Or, you know, like, you had… maybe you guys want to have a conversation with the project.
+
+00:26:20.342 --> 00:26:22.342
+Or we might ask, though, so how did it go?
+
+00:26:24.087 --> 00:26:26.087
+And the first thing you guys say is, well, kind of rocky.
+
+00:26:27.542 --> 00:26:29.542
+then we'll be like, oh, that…
+
+00:26:29.947 --> 00:26:31.947
+You know, it's like, you know, you're like…
+
+00:26:32.160 --> 00:26:36.160
+It was unique. You know, you really relished the experience that no one else will have.
+
+00:26:37.828 --> 00:26:41.828
+And you were… you felt like you were actively involved as the…
+
+00:26:42.524 --> 00:26:46.524
+professors and as the program were being tuned,
+
+00:26:47.083 --> 00:26:49.083
+to meet new industry standards as it was changing.
+
+00:26:51.474 --> 00:26:53.474
+Alright? Those are some good words. I'll be like, oh!
+
+00:26:53.046 --> 00:26:55.046
+Yeah.
+
+00:26:54.863 --> 00:26:56.863
+Oh. Yeah.
+
+00:26:56.863 --> 00:26:57.972
+Yeah, I was like, dang.
+
+00:26:58.339 --> 00:27:01.339
+Okay, you got… you have a very positive mindset.
+
+00:27:02.092 --> 00:27:04.092
+your perceptive, mindful,
+
+00:27:06.184 --> 00:27:08.184
+Right. And driven.
+
+00:27:08.990 --> 00:27:12.990
+You didn't throw up your hands, though, with this new program, I don't like it. No, you're like, I stuck with it.
+
+00:27:13.259 --> 00:27:15.259
+Because there, I saw a value in it for me.
+
+00:27:16.596 --> 00:27:18.596
+If you say a value in it for you,
+
+00:27:18.602 --> 00:27:20.602
+What was the values?
+
+00:27:23.175 --> 00:27:25.175
+work. So…
+
+00:27:26.581 --> 00:27:28.581
+Um, this is going to be the showcase of it. So…
+
+00:27:29.678 --> 00:27:31.678
+So far, so good. Everything's looking real nice.
+
+00:27:32.997 --> 00:27:36.997
+Um, you know, you guys got… did earn, like, 100% on the extra credit, so…
+
+00:27:37.882 --> 00:27:39.882
+That's fine, giving you guys that surprise.
+
+00:27:40.517 --> 00:27:42.517
+If you guys do something that's not on the list,
+
+00:27:43.388 --> 00:27:48.388
+add to a little bit, like, you know what, Satoshi, or like, hey, we did this… we're doing this, we're like,
+
+00:27:49.828 --> 00:27:51.828
+we thought this was cool.
+
+00:27:52.239 --> 00:27:54.239
+or we thought you might… this might help you.
+
+00:27:55.459 --> 00:27:57.459
+Right? Like…
+
+00:27:57.695 --> 00:28:01.695
+that, alright? Surprise me, or to tell me, it's like, hey, we're gonna…
+
+00:28:01.529 --> 00:28:03.529
+We did this, it's…
+
+00:28:04.120 --> 00:28:06.120
+it's gonna help.
+
+00:28:06.120 --> 00:28:08.162
+Okay.
+
+00:28:09.313 --> 00:28:13.313
+Awesome. As long as it's within the framework of the project.
+
+00:28:13.313 --> 00:28:15.094
+project.
+
+00:28:15.094 --> 00:28:15.557
+Mm-hmm.
+
+00:28:15.558 --> 00:28:18.339
+Yeah, and that's really important. Going rogue on a project is a…
+
+00:28:18.976 --> 00:28:20.976
+Bad idea.
+
+00:28:20.977 --> 00:28:21.368
+Anti-patter.
+
+00:28:21.945 --> 00:28:23.945
+Adding features that's not asked for.
+
+00:28:26.080 --> 00:28:28.080
+adding documentation that is not needed,
+
+00:28:29.310 --> 00:28:36.310
+However, we do, on the list, we have configuration systems documentation, so Nils, you guys, Kyle, you guys said…
+
+00:28:37.302 --> 00:28:39.302
+I'm gonna write how to run this project.
+
+00:28:39.580 --> 00:28:41.580
+Yes.
+
+00:28:41.260 --> 00:28:43.260
+That's definitely within the…
+
+00:28:43.418 --> 00:28:45.418
+scope.
+
+00:28:45.418 --> 00:28:46.038
+paradigm. Yes, let's go.
+
+00:28:46.038 --> 00:28:46.391
+Yeah.
+
+00:28:47.640 --> 00:28:49.640
+Oh, yes, you've made this thing. How do I use it?
+
+00:28:49.587 --> 00:28:51.587
+Yeah.
+
+00:28:51.590 --> 00:28:53.590
+I could figure out a lot of stuff.
+
+00:28:54.163 --> 00:28:56.163
+you know…
+
+00:28:56.163 --> 00:29:04.914
+I remember that one GitHub, uh, comment where they were like, I don't want code, I want an EXE, why are these smelly nerds giving me code?
+
+00:29:14.302 --> 00:29:16.302
+Yeah.
+
+00:29:16.301 --> 00:29:16.835
+Yeah, there's been a joke online recently where someone's like, my computer's having a problem, and then someone will come up to them and send them a GitHub link, and they're like, what do I do with this? What do I do?
+
+00:29:18.680 --> 00:29:20.680
+Yeah. Yeah.
+
+00:29:20.680 --> 00:29:21.380
+Yeah…
+
+00:29:21.380 --> 00:29:25.982
+I don't know, my life is kind of like that. We're setting, like, GitHub, like, yeah, you should try this GitHub. What?
+
+00:29:26.302 --> 00:29:28.302
+What, what?
+
+00:29:28.302 --> 00:29:29.356
+What does it do? How do I use it?
+
+00:29:29.357 --> 00:29:30.059
+Yeah, that's okay. I mean, I ran into a problem last night.
+
+00:29:30.058 --> 00:29:32.322
+there's no documentation for.
+
+00:29:33.074 --> 00:29:35.074
+I was trying to install MongoDB,
+
+00:29:35.315 --> 00:29:37.315
+updated version of MongoDB.
+
+00:29:37.840 --> 00:29:39.840
+And whenever I tried to start out the service,
+
+00:29:40.557 --> 00:29:42.557
+The service would fail.
+
+00:29:43.478 --> 00:29:46.478
+Poor blocked, poor blocked, poor blocked. I was like, what port is blocked?
+
+00:29:46.755 --> 00:29:48.755
+And every time I brought up the UI…
+
+00:29:48.755 --> 00:29:48.940
+And didn't say.
+
+00:29:50.005 --> 00:29:52.005
+They pulled up the old one,
+
+00:29:53.103 --> 00:29:55.103
+Uh, version 6…
+
+00:29:56.136 --> 00:29:58.136
+04, and I'm like, what the heck's going on?
+
+00:29:58.136 --> 00:30:00.637
+I'm going… I'm installing a new one, spawning up the old one.
+
+00:30:00.721 --> 00:30:03.721
+And I'm pulling my hair, I'm on this stolen stuff, I'm rebooting,
+
+00:30:04.559 --> 00:30:06.559
+checking my system, you know, my environment variables…
+
+00:30:07.117 --> 00:30:09.117
+you know, I'm kind of get in deep.
+
+00:30:13.914 --> 00:30:15.914
+Right? Yeah.
+
+00:30:15.913 --> 00:30:16.847
+you know, I'm looking up, like, how to uninstall services through a command line, which I'm like, I don't feel like I should be doing this, but it's my machine, so if I screw it up, it's on me.
+
+00:30:16.980 --> 00:30:18.980
+I have a laptop, just in case.
+
+00:30:20.388 --> 00:30:22.388
+And… turns out…
+
+00:30:26.314 --> 00:30:28.314
+Uh…
+
+00:30:28.313 --> 00:30:28.971
+I had a container running. I had a Docker container from over… the class I took
+
+00:30:29.228 --> 00:30:32.228
+full of… no, spring of 25.
+
+00:30:31.986 --> 00:30:33.986
+Oh no!
+
+00:30:33.627 --> 00:30:35.627
+But I've been running.
+
+00:30:35.584 --> 00:30:37.584
+And it's just been there.
+
+00:30:37.584 --> 00:30:39.546
+Yeah, it was a MongoDB project.
+
+00:30:40.050 --> 00:30:45.050
+And as soon as I turn it off and deleted it, rebooted, everything ran fine.
+
+00:30:45.050 --> 00:30:47.007
+hour and a half lost.
+
+00:30:46.684 --> 00:30:48.684
+Oof.
+
+00:30:48.962 --> 00:30:54.962
+So, I got to work, and I was able to follow along with the lecture, but, you know, it was still a pain in the butt. So, yeah.
+
+00:30:55.206 --> 00:30:59.206
+So, preventing that kind of situation with the code you guys have,
+
+00:30:59.304 --> 00:31:01.304
+It's a tremendous help.
+
+00:31:01.438 --> 00:31:03.438
+Yeah.
+
+00:31:03.439 --> 00:31:04.492
+So, you know…
+
+00:31:04.839 --> 00:31:06.839
+Maybe you guys talk about…
+
+00:31:07.746 --> 00:31:10.746
+you know, if they're talking, for example, project management experience,
+
+00:31:12.149 --> 00:31:16.149
+You might want to talk about this. Like, you know, we… you guys worked hard with the customer,
+
+00:31:18.719 --> 00:31:22.719
+on how to stay within the project, how to stay within the scope, and you guys really
+
+00:31:23.168 --> 00:31:26.168
+talked about staying in scope, what's in scope, what's not in scope.
+
+00:31:27.252 --> 00:31:31.252
+and making good calls, and customers are complimenting you guys on it.
+
+00:31:33.239 --> 00:31:37.239
+You know, it's like, hey, we didn't… it wasn't on the list, we did it, he gave us a whole bunch of, you know, every time.
+
+00:31:37.562 --> 00:31:42.562
+we got extra credits every couple classes, because we did extra, we did more, we did better.
+
+00:31:44.239 --> 00:31:46.239
+That sounds very good in an interview.
+
+00:31:46.239 --> 00:31:48.132
+Yep.
+
+00:31:49.491 --> 00:31:52.491
+Um, the how-to, I think I…
+
+00:31:53.991 --> 00:31:56.991
+I think I did in the README, at least for the pre-alpha.
+
+00:31:56.992 --> 00:31:57.097
+Yep.
+
+00:31:57.286 --> 00:31:59.286
+I saw it. I read it.
+
+00:31:59.286 --> 00:32:00.546
+Oh, awesome.
+
+00:32:00.546 --> 00:32:03.149
+Yeah. So it was good enough. I was like, eh…
+
+00:32:03.399 --> 00:32:05.399
+I didn't get the chance to run your stuff.
+
+00:32:05.494 --> 00:32:07.494
+Okay.
+
+00:32:07.494 --> 00:32:07.787
+Because I've been trying to get my stuff to run.
+
+00:32:08.278 --> 00:32:10.278
+But, um, no…
+
+00:32:10.439 --> 00:32:12.439
+I think I'll be able to run it this weekend.
+
+00:32:13.014 --> 00:32:15.014
+If I have time?
+
+00:32:15.013 --> 00:32:16.338
+Yeah.
+
+00:32:16.338 --> 00:32:17.799
+my wife's gonna be with what time, but it's okay.
+
+00:32:18.739 --> 00:32:20.739
+Um, and…
+
+00:32:21.787 --> 00:32:26.787
+keep working this hard. You guys, you know, keep the velocity, keep the pressure on yourself,
+
+00:32:27.953 --> 00:32:29.953
+Um, it's good to have these
+
+00:32:30.884 --> 00:32:33.884
+I mean, I know these meetings are a pain in the butt for you guys to set aside time.
+
+00:32:34.053 --> 00:32:36.053
+It does force us…
+
+00:32:36.771 --> 00:32:38.771
+two have to meet a goal.
+
+00:32:39.023 --> 00:32:41.023
+Yeah.
+
+00:32:41.023 --> 00:32:41.040
+Yeah.
+
+00:32:41.041 --> 00:32:42.368
+So…
+
+00:32:42.367 --> 00:32:43.956
+it's a pretty good constraint.
+
+00:32:47.378 --> 00:32:54.378
+So then that would be another way you guys talk about. It's like, how'd you guys meet these project management? You know, this looks like a big project.
+
+00:32:56.263 --> 00:33:01.263
+And… okay, think about how you guys are meeting the project, how you guys improved.
+
+00:33:02.715 --> 00:33:04.715
+meeting the project. What are you guys learning about yourself?
+
+00:33:05.719 --> 00:33:11.719
+And what is your… what are you learning about what you need to improve about yourself, and what is it that you already have that's really helping you?
+
+00:33:14.175 --> 00:33:17.175
+I already had these skills, and I needed to improve on these areas,
+
+00:33:17.175 --> 00:33:19.645
+And… but by doing all of those,
+
+00:33:21.698 --> 00:33:28.698
+I got better. I got… and, you know, how did you get better? It's like, well, I was able to, you know, week one, week two, week three, we were here, and then…
+
+00:33:29.286 --> 00:33:36.286
+you know, our product got better at week 4 and 5, and next semester we rocked it. We were able to get, like, way ahead of the milestones.
+
+00:33:36.972 --> 00:33:38.972
+Because we got so much better.
+
+00:33:40.035 --> 00:33:47.035
+It kept on getting better. Again, that helps build your resume, helps build your interview. Those are the things you can't put in a resume.
+
+00:33:47.542 --> 00:33:52.542
+Those are the things you could… you can't even put in the cover letter, but certainly could talk about it during your interview.
+
+00:33:52.722 --> 00:33:54.722
+Yeah.
+
+00:33:54.723 --> 00:33:58.751
+Yeah, hopefully next quarter we get to just be like, bang, feature, bang, feature, bang, feature, bang, feature.
+
+00:33:58.737 --> 00:34:00.737
+Yeah.
+
+00:34:00.737 --> 00:34:02.238
+And have everything work perfectly the first time.
+
+00:34:04.795 --> 00:34:06.795
+Yeah. All right.
+
+00:34:07.793 --> 00:34:09.793
+So, Kyle, let me know about…
+
+00:34:10.291 --> 00:34:14.291
+The SQL Server stuff, either way will be fine. You'll still get full marks.
+
+00:34:15.143 --> 00:34:17.143
+Yeah, I… I really want… well…
+
+00:34:18.452 --> 00:34:23.452
+To be honest, I need to fix this regardless, because I host stuff for other reasons and whatnot.
+
+00:34:23.576 --> 00:34:25.576
+So, um…
+
+00:34:25.574 --> 00:34:26.531
+Either way, it has to be done.
+
+00:34:26.531 --> 00:34:31.247
+Yeah, it's gonna get fixed, but whether I fix it today or we fix it later.
+
+00:34:31.746 --> 00:34:33.746
+Mm-hmm.
+
+00:34:33.745 --> 00:34:33.844
+Yeah.
+
+00:34:33.976 --> 00:34:35.976
+Okay.
+
+00:34:36.502 --> 00:34:39.502
+Annills, good job, you know, I was… I was…
+
+00:34:39.598 --> 00:34:42.598
+I was happy to see that DevOps stuff happen. I was like, oh yeah!
+
+00:34:44.195 --> 00:34:46.195
+Yeah.
+
+00:34:46.194 --> 00:34:51.464
+Yeah, that's the thing. It's just, it took a lot of research to figure out the right questions to ask, and like, oh, this is how you do it.
+
+00:34:51.573 --> 00:34:53.573
+Mm-hmm.
+
+00:34:53.573 --> 00:34:56.740
+Because it's not the most easily accessible documentation.
+
+00:34:57.508 --> 00:35:00.508
+Well, it's my clinics. They're like, well, go figure it out.
+
+00:35:00.280 --> 00:35:02.280
+Yeah.
+
+00:35:02.278 --> 00:35:04.312
+Yeah, here's the schema, and here's all the values.
+
+00:35:05.981 --> 00:35:07.981
+Good luck. So, good job.
+
+00:35:07.594 --> 00:35:09.594
+Yeah.
+
+00:35:09.595 --> 00:35:10.793
+Learning how to read those things is fun, too, so…
+
+00:35:11.657 --> 00:35:13.657
+Okay, any last…
+
+00:35:15.136 --> 00:35:17.136
+thoughts?
+
+00:35:17.722 --> 00:35:19.722
+Um…
+
+00:35:19.696 --> 00:35:21.696
+I don't think so.
+
+00:35:21.695 --> 00:35:22.856
+Okay.
+
+00:35:22.856 --> 00:35:22.993
+Uh, yeah.
+
+00:35:23.597 --> 00:35:26.597
+call just the red light blinking behind you looks like Dave.
+
+00:35:28.979 --> 00:35:31.979
+Oh, what is that? Uh… let's see…
+
+00:35:32.605 --> 00:35:38.605
+Oh, that's actually, um, the front of my computer case has, um…
+
+00:35:38.597 --> 00:35:44.597
+a red blinking power LED, and it's being reflected off of something behind me.
+
+00:35:45.224 --> 00:35:47.224
+Neat.
+
+00:35:47.224 --> 00:35:48.601
+So that's… that's just my computer.
+
+00:35:48.598 --> 00:35:50.598
+My desktop.
+
+00:35:50.598 --> 00:35:50.908
+Alright.
+
+00:35:51.748 --> 00:35:56.748
+Alright, uh, thanks for meeting with us, and, um…
+
+00:35:56.693 --> 00:35:58.693
+We'll have, uh…
+
+00:35:59.003 --> 00:36:04.003
+Everything will be due and up there on the GitHub repo Tuesday.
+
+00:36:04.871 --> 00:36:10.871
+And then… I think you were… or was… are you busy next Tuesday, or was that something else?
+
+00:36:11.120 --> 00:36:13.120
+Tuesday, I'm okay.
+
+00:36:13.649 --> 00:36:15.649
+Okay.
+
+00:36:15.649 --> 00:36:20.297
+It was, uh, yesterday, though, now I wasn't available, and I'm not available this Friday. I am in San Diego.
+
+00:36:20.655 --> 00:36:22.655
+Okay.
+
+00:36:22.655 --> 00:36:23.382
+And around the time you guys usually want to meet, uh…
+
+00:36:24.554 --> 00:36:26.554
+I am busy.
+
+00:36:27.338 --> 00:36:29.338
+Yeah.
+
+00:36:29.338 --> 00:36:29.975
+I'm watching over black belt tests, so…
+
+00:36:30.350 --> 00:36:32.350
+Hmm, neat.
+
+00:36:32.351 --> 00:36:33.910
+Yeah.
+
+00:36:33.909 --> 00:36:35.091
+Okay, so we should, uh, be able to…
+
+00:36:35.867 --> 00:36:37.867
+uh… show off and…
+
+00:36:38.175 --> 00:36:40.175
+deploy it on Tuesday.
+
+00:36:40.800 --> 00:36:43.800
+Sounds good. Probably want to do some, uh, practice
+
+00:36:45.103 --> 00:36:47.103
+come up with a script, and then run through those.
+
+00:36:47.103 --> 00:36:49.536
+Rather than going off the hit… shooting from the hip.
+
+00:36:50.432 --> 00:36:52.432
+Okay.
+
+00:36:52.432 --> 00:36:53.607
+Yeah.
+
+00:36:53.719 --> 00:36:55.719
+When I do a demo,
+
+00:36:56.206 --> 00:36:59.206
+I… if, especially with a customer, I…
+
+00:36:59.205 --> 00:37:02.342
+have a script, and the customer gets the script.
+
+00:37:03.399 --> 00:37:05.399
+You don't have to send me, like, a script, but then I go over it,
+
+00:37:06.538 --> 00:37:11.538
+In front of myself, if it's a big deal, if I'm doing it in front of a bunch of CEOs, then I do it in front of my team.
+
+00:37:12.318 --> 00:37:15.318
+might even do it in front of the… my… my boss, the CEO.
+
+00:37:15.776 --> 00:37:17.776
+the company.
+
+00:37:17.980 --> 00:37:20.980
+And say, how's it look? And, you know…
+
+00:37:20.971 --> 00:37:22.971
+Right now, you guys have each other.
+
+00:37:24.645 --> 00:37:26.645
+And say, I'm gonna… we're gonna do demo… demo.
+
+00:37:26.738 --> 00:37:28.738
+You know, do it to each other.
+
+00:37:28.738 --> 00:37:29.896
+I'm gonna read this to you.
+
+00:37:29.395 --> 00:37:31.395
+Yeah.
+
+00:37:31.395 --> 00:37:34.240
+And, um, to double-check, uh, we'll demo on Windows.
+
+00:37:34.596 --> 00:37:36.596
+Right. I'm…
+
+00:37:36.596 --> 00:37:37.541
+whatever you have.
+
+00:37:37.541 --> 00:37:43.171
+I'm running Windows, and I can get, like, the virtual environment and other stuff
+
+00:37:43.170 --> 00:37:46.877
+set up on Windows, um, so whatever…
+
+00:37:48.400 --> 00:37:50.400
+Target system? That is Windows now.
+
+00:37:50.401 --> 00:37:53.486
+Um, Nils has… I'll make sure that it works on Windows and add that bit to it.
+
+00:37:53.076 --> 00:37:55.076
+Okay.
+
+00:37:55.077 --> 00:38:00.610
+I could just show a little preview of, like, oh, here, it works on Linux, as a side note.
+
+00:38:00.677 --> 00:38:02.677
+I'll be good.
+
+00:38:02.678 --> 00:38:03.046
+What doesn't work on Linux?
+
+00:38:03.811 --> 00:38:05.811
+Windows applications.
+
+00:38:08.746 --> 00:38:10.746
+trying to get Linux, um…
+
+00:38:11.907 --> 00:38:14.907
+to run SQL Server instance in a Docker
+
+00:38:15.517 --> 00:38:17.517
+or Podman was a challenge for my team.
+
+00:38:18.003 --> 00:38:22.003
+But we got it running. So, we haven't quite gone to Kubernetes
+
+00:38:22.014 --> 00:38:24.014
+off-stream, but we're gonna get…
+
+00:38:24.394 --> 00:38:26.394
+We're going.
+
+00:38:26.393 --> 00:38:27.573
+Yeah, so, because…
+
+00:38:28.535 --> 00:38:32.535
+We have, uh, got a little over, but I have a system where…
+
+00:38:32.897 --> 00:38:34.897
+have my team implemented
+
+00:38:35.514 --> 00:38:37.514
+Uh, we need dev environments.
+
+00:38:39.077 --> 00:38:44.077
+which mirror the production environment. Various production environments, and each of our branches have
+
+00:38:44.459 --> 00:38:46.459
+its own dedicated SQL server.
+
+00:38:46.980 --> 00:38:48.980
+Hmm.
+
+00:38:48.979 --> 00:38:51.264
+Uh, with ND database. All the databases in those instances are named the same.
+
+00:38:52.381 --> 00:38:57.381
+So that means that we're not going to end up with garbage collection issue where SQL Server instances have different
+
+00:38:58.797 --> 00:39:02.797
+the SQL Server instances for different branches. You're gonna have, like, replicates.
+
+00:39:03.956 --> 00:39:06.956
+So that means at the end of the day, when you go into a…
+
+00:39:06.960 --> 00:39:12.960
+SQL Server like that, you don't know what you're dealing with. You're like, which database should I connect to? What's going on?
+
+00:39:13.237 --> 00:39:17.237
+But if you had a dedicated SQL Server instance for it, we just have a registry,
+
+00:39:18.143 --> 00:39:22.143
+of Branch SQL Server. Branch SQL Server, branch SQL Server, and…
+
+00:39:22.144 --> 00:39:25.595
+each one of those are cookie cutter, you don't have to fix your connection strings.
+
+00:39:25.724 --> 00:39:28.724
+You just change the, um…
+
+00:39:29.874 --> 00:39:31.874
+port, or the IP address,
+
+00:39:31.870 --> 00:39:33.870
+And you're good to go.
+
+00:39:34.255 --> 00:39:37.255
+And when you're done with the branch, you just drop the hole
+
+00:39:37.744 --> 00:39:39.744
+container, and it's gone.
+
+00:39:40.764 --> 00:39:46.764
+So you don't become reliant on, oh, we're using this database that we created for this project 5 years ago,
+
+00:39:46.894 --> 00:39:48.894
+We're still using it as a test database.
+
+00:39:50.336 --> 00:39:56.336
+Uh-uh. We're done with that. But that's, like, a lot of the legacy issues, and a lot of company issues that you have… they have.
+
+00:39:57.609 --> 00:40:01.609
+So instead, we would do the containerized SQL Server instances that we bring up when we need it,
+
+00:40:01.590 --> 00:40:03.590
+And I told, you know, my…
+
+00:40:04.379 --> 00:40:06.379
+My lead, and I say, I need a database.
+
+00:40:07.091 --> 00:40:09.091
+Hm.
+
+00:40:09.091 --> 00:40:10.039
+And it's like, when? It's like, now. It's like, okay.
+
+00:40:10.494 --> 00:40:12.494
+give me a couple minutes, it's up.
+
+00:40:12.517 --> 00:40:14.517
+Bang. Done.
+
+00:40:15.122 --> 00:40:19.122
+You know, so, um, it's cool. I really want…
+
+00:40:19.650 --> 00:40:22.650
+I'm trying to get the professors to let…
+
+00:40:23.224 --> 00:40:27.224
+my guy come in and talk about that, because I think it's pretty cool stuff. So, okay.
+
+00:40:28.554 --> 00:40:30.554
+Thanks, guys. Kyle?
+
+00:40:31.658 --> 00:40:33.658
+We good?
+
+00:40:33.658 --> 00:40:34.493
+Yep.
+
+00:40:35.341 --> 00:40:37.341
+Alright. Wait.
+
+00:40:37.341 --> 00:40:38.638
+Alright, thank you.
+

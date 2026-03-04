@@ -1,0 +1,481 @@
+18:54:55 Hello!
+18:54:55 Hey, can you hear me?
+18:54:58 Yes.
+18:54:58 Yes.
+18:54:59 Alright, finally. It kept on crashing.
+18:55:06 Alrighty.
+18:55:06 Well, down to the wire, I did some more research today while I was out.
+18:55:12 Um…
+18:55:13 And as soon as I got home, just, like, an hour and a half ago,
+18:55:18 I fixed the connection problem, and so I can remotely house the server, the SQL server.
+18:55:27 Um…
+18:55:29 Right.
+18:55:29 It turned out that, um, like, 2 years ago, Xfinity changed…
+18:55:35 Um… the way that their port forwarding works, and if you reserve an IP, their port forwarding service just…
+18:55:43 considers the device offline. It just doesn't work. And they don't tell you this, and nobody will tell you this. The technician that came to my house had no idea what was going on.
+18:55:52 But I tried it, and boom, it works.
+18:55:55 Um…
+18:55:57 So, um, there's a new, um, branch with just a couple
+18:56:03 edits that should allow it to connect
+18:56:06 to my server here.
+18:56:08 Great.
+18:56:08 I got the response back, so I was able to connect to Kyle's server.
+18:56:15 Oh, I'm so happy!
+18:56:17 Oh my gosh.
+18:56:24 Must have been a good dev day, because I figured out a problem.
+18:56:29 The work assigned me, they gave me very…
+18:56:31 kind of last minute. We had a…
+18:56:34 trying to transfer data forms, uh…
+18:56:36 Postgres, uh, PostgreSQL,
+18:56:40 to a DuckTB installation.
+18:56:42 Never use neither of those technologies, but it was taking 10 minutes to transfer
+18:56:46 data. Well, it's a lot of data, 400,000 records.
+18:56:51 take a look at it.
+18:56:53 I had about, you know, you have, like, 2 hours of budget time left.
+18:56:58 So… but tried a few things, you know, devs wrote pretty good code.
+18:57:02 got it down to 5 seconds.
+18:57:05 So, yeah, once in a while, I get lucky.
+18:57:11 All right.
+18:57:15 Well, Kyle…
+18:57:18 Demo?
+18:57:20 Uh, yeah, so…
+18:57:24 Um, I could talk about what's going on on my machine first, or you could try running it on your end.
+18:57:32 Uh, why don't you do a demo to me?
+18:57:34 Okay.
+18:57:34 Let's do that, yeah. That way, I don't have to install any packages, you know, it's a little bit safer environment, and that's…
+18:57:40 That's really why I love to have you guys do a demonstration.
+18:57:45 So then we don't have to try to figure out my issues that's local to me.
+18:57:48 Yeah.
+18:57:50 Yep, okay, so…
+18:57:58 Let me just get everything…
+18:58:00 Over here on an extra monitor…
+18:58:19 Okay, so…
+18:58:26 Uh… this new, um…
+18:58:30 branch here, edits just a little bit.
+18:58:35 Visual Studio closed.
+18:58:41 get this over here.
+18:58:44 Okay.
+18:58:46 Uh, so, in our, uh…
+18:58:51 alpha here, we have…
+18:58:52 Um, this is the part of the program that grabs, like, the connection details.
+18:58:58 from environment variables, or…
+18:59:01 a .env file.
+18:59:04 Um, and then it… there's fallback details.
+18:59:07 Um, so this is my current IPv4.
+18:59:12 Um… that's the port for Microsoft SQL.
+18:59:16 Um, just the SA system administrator,
+18:59:20 user has admin controls on the database, and the password for that.
+18:59:25 Um, so when I connect to the SQL server, it's gonna be doing that.
+18:59:33 So the first run…
+18:59:37 is, um…
+18:59:40 There's DV schema apply.
+18:59:43 And it grabs that, uh…
+18:59:47 XQ… XLS…
+18:59:50 File. Where we got it.
+18:59:53 should be in Files.
+18:59:53 Yep. Yeah.
+18:59:59 So, this is what kneels me to, uh, replace the file that we were using that was sensitive.
+19:00:06 So this can be uploaded to the GitHub. It is on the GitHub.
+19:00:13 Um, do you want to say what's going on with this?
+19:00:16 Um, so we have a form type and form version, which
+19:00:21 basically populates it.
+19:00:24 Um, it uses type of form to filter the questions when
+19:00:28 it's applied into the function.
+19:00:31 Um, it does read the values and decides which kind of generator it wants to use.
+19:00:38 Um, I've used the equal syntax, so it will, like,
+19:00:45 this, uh…
+19:00:46 And then be like, okay, I have this array of values,
+19:00:52 And now I'm going to use the random number generator to choose one of them, so I don't have to hard code anything.
+19:00:58 Um, the length, start, and end positions determines the
+19:01:03 output, uh, via spaces.
+19:01:06 And it limits, uh…
+19:01:08 I don't believe it checks yet, based on the value and length, so it could get cut off by overriding from left to right.
+19:01:17 that may be an issue, or it may not be.
+19:01:24 And that's the entire thing. Oh, and the field order…
+19:01:27 It affects the order of which the data appears.
+19:01:32 I suppose it's gonna be my next question.
+19:01:34 So if I swap, like, rows 7 and 6,
+19:01:38 And they kept the numbers, but it still output correctly?
+19:01:41 Yeah, good.
+19:01:42 Um,
+19:01:46 If you, um…
+19:01:50 It should be based on the numbers.
+19:01:54 But, uh, I think I used, like, Excel formulas in there.
+19:01:59 So the Excel formulas might break, not necessarily…
+19:02:04 the program?
+19:02:04 Yeah.
+19:02:06 Okay. Um…
+19:02:08 So, have you tried it with more data, uh, more records?
+19:02:11 Or it's still the 9 records you have?
+19:02:15 Um…
+19:02:18 I've done it with the 20 on the, um, regular file. It's in, uh, other prior runs in my, uh,
+19:02:28 out folder.
+19:02:30 Like, um…
+19:02:33 what was it? It was pre-alf…
+19:02:36 something… I need to open up this folder so I can sort by…
+19:02:39 Let me rephrase my question.
+19:02:41 I see that the order… you're…
+19:02:43 you've got… you're taking care of 9 fields.
+19:02:46 Yes.
+19:02:47 Have you tried the whole set with over the 300?
+19:02:51 I…
+19:02:53 No.
+19:02:54 that… give it a try with that, um…
+19:02:55 I think 20.
+19:02:56 Okay. Because, uh, like, PayGrid has over 25.
+19:03:02 fields, and then you'll note that some of them, you know, might be…
+19:03:06 You need to look at it, because there might be a range.
+19:03:09 Right? Because some of the score fields, so you might end up with…
+19:03:12 some other unexpected entries?
+19:03:16 Probably.
+19:03:17 And you're… yeah.
+19:03:18 So, take a look and run it, um…
+19:03:21 you know, for, like, next week.
+19:03:24 Uh, next couple weeks, you know, you got 2 more weeks. Oh, goes by fast.
+19:03:27 Yep.
+19:03:27 Um, you know,
+19:03:30 Let's add that as your… because Milestone 5, you really don't need to do an update
+19:03:37 Um, so…
+19:03:39 But if you guys update this and show me an updated code, uh, application, that'll be, you know,
+19:03:45 extra bonus, or it gets you guys set up for next quarter.
+19:03:50 So you have this, um…
+19:03:52 breadth of two weeks.
+19:03:54 I'll… I'll hop into that in a minute.
+19:03:57 Um, to be able to make really big headway.
+19:04:03 for your success in the next quarter.
+19:04:06 So, good. All right.
+19:04:09 So… okay.
+19:04:10 So I'll just, uh, run it really quick. Um…
+19:04:14 So that's the, uh, output folder, there's nothing in there.
+19:04:19 And, uh, we'll go back…
+19:04:22 here, and…
+19:04:25 So we've got, uh, runs tight script…
+19:04:28 Without compiling it.
+19:04:30 main.ts…
+19:04:32 Um, there's that smoke.
+19:04:35 Excel file…
+19:04:38 Uh, generate 100 entries…
+19:04:41 the C0…
+19:04:43 Um, and if we run that…
+19:04:45 You'd see it's, uh, connecting…
+19:04:49 IPv4TCP…
+19:04:50 Mm-hmm.
+19:04:51 So, it's, uh, remote and should work anywhere.
+19:04:57 And it's gonna take a sec.
+19:05:06 Maybe a next, you know, next quarter, if you're not going to put, uh,
+19:05:12 a UI on it, then…
+19:05:14 Um, maybe Ellipsis?
+19:05:17 Yeah.
+19:05:18 Yeah, um… I wonder if Lisa.
+19:05:24 Oh, there we go. I just hit enter, and it finished.
+19:05:28 Good.
+19:05:28 Uh, it might have paused because I clicked on it.
+19:05:32 Um, so…
+19:05:35 Finished.
+19:05:34 moving it around pauses it, yeah.
+19:05:37 Finished, no errors.
+19:05:39 And… go back to that folder…
+19:05:45 Here we go. Fixed width text file.
+19:05:51 And should be 100 entries.
+19:05:58 you get the Y, U, and N, and you get the correct limits.
+19:06:05 Mm-hmm.
+19:06:06 the one thing, though, I would change, um, next time is pull from a random list of names and put them in the name fields.
+19:06:18 Come again?
+19:06:18 Just for… ease of use.
+19:06:22 Or making it easier to read what's happening.
+19:06:29 What's the special character LF after V?
+19:06:36 Longfeed. Okay.
+19:06:32 Oh, that's, um… that's just a new line. Uh, my text editor can show, uh,
+19:06:40 the symbols in line.
+19:06:40 end-of-line characters.
+19:06:42 That's just his editor.
+19:06:43 Yeah, sometimes I've got, uh, like…
+19:06:46 Some stuff needs CRLF or only LF, and…
+19:06:51 I've had issues, so I just always have it on.
+19:06:53 Yeah.
+19:06:54 So you can see what happens, yeah.
+19:06:58 Mine, uh, just makes everything scroll over.
+19:07:04 You use VIM?
+19:07:06 Um, I use VS Code.
+19:07:09 Okay.
+19:07:11 Um, I'm scared of them because I can't exit it.
+19:07:17 There's no CTRL-C, Z?
+19:07:20 Yeah, but when you open VIM, it says…
+19:07:23 Do you know how to close VIM? If not,
+19:07:28 leave now.
+19:07:30 Yeah.
+19:07:32 Alright, let's see…
+19:07:37 Um…
+19:07:37 that, and I just like UIs. I like clicking things.
+19:07:45 So… that's fine. Okay.
+19:07:50 It runs, it generates data,
+19:07:53 It connects the database.
+19:07:53 I'm doing a small test run on the
+19:07:56 fixed with export.
+19:07:58 Okay?
+19:08:02 Um…
+19:08:01 Still waiting for it to come back.
+19:08:04 So, that's the mapping, generation…
+19:08:08 Is it doing the validation yet?
+19:08:11 Uh, yeah, I think so. There's validation tests in there, right?
+19:08:16 It's probably my dial-up.
+19:08:21 Uh, it says validation errors 0.
+19:08:24 Uh, do we get an artifact of the validation?
+19:08:27 Can you see if I'm connecting?
+19:08:32 Uh…
+19:08:30 Uh… nothing coming up on screen yet.
+19:08:33 to my database?
+19:08:35 Yeah.
+19:08:37 Uh…
+19:08:45 I don't think so…
+19:08:54 Um, so the, uh, the validation tests, uh, I don't think it…
+19:08:59 outputs anything…
+19:09:04 Okay.
+19:09:10 So it might be good to get that.
+19:09:13 And…
+19:09:14 So we, you know…
+19:09:16 Just because he passed or failed,
+19:09:19 It'll be, you know…
+19:09:21 We don't want to take its word for it, we want some proof.
+19:09:24 evidence.
+19:09:26 It does, uh…
+19:09:28 pass its tests.
+19:09:29 Okay?
+19:09:31 Cool. Do we… so, uh, Nils, is there a…
+19:09:35 Do you do any sort of output, just in terms of what passed and what… if there was a failure?
+19:09:42 What failed?
+19:09:41 Um, when it does fail, I actually have a fail login here when I was running it.
+19:09:49 Um, it outputs, um…
+19:09:53 the, like, request error, and it gives you a very long, like,
+19:09:59 Um…
+19:10:01 Oh…
+19:10:02 like a… like a regular system error.
+19:10:05 I haven't yet, uh…
+19:10:08 made a nice little message, I just dumped the error message into the console.
+19:10:12 Okay. Um, so have you guys…
+19:10:16 follow-up question is, have you guys
+19:10:19 created a random generator that generates stuff out of scope, so it does blow up in you.
+19:10:25 Anya, when you do the validation.
+19:10:26 Um…
+19:10:28 I have not done that.
+19:10:29 Okay?
+19:10:30 I haven't done a blow-up.
+19:10:32 Okay, let's try that, too.
+19:10:34 In terms of, you know, we have male-female,
+19:10:37 Or, let's say, um…
+19:10:41 Uh… mmm…
+19:10:42 Date of birth, you know, what if it's an improper format?
+19:10:45 Or it's a different value than what was supposed to be in a database.
+19:10:50 Alright, so…
+19:10:53 Let's, uh, let's start to add those things.
+19:10:55 Okay.
+19:10:55 And we would be testing our program
+19:10:59 where our program is getting bad input from a database, right?
+19:11:03 Yeah. Or user.
+19:11:04 Because the program is what we're making.
+19:11:07 Mm-hmm.
+19:11:10 user person.
+19:11:09 The database is just attached in order for it to function.
+19:11:13 So, the core part of your software is doing the translation,
+19:11:20 output and confirmation.
+19:11:24 That's the, you know, that's the meat of it. So, random fill…
+19:11:28 is for you to be able to generate data that is compliant.
+19:11:32 And, later…
+19:11:34 or sooner than later, the data that is non-compliant
+19:11:40 So then, you could test to see if every single compliance is passing,
+19:11:47 excuse me, by checking to make sure that every single non-compliance
+19:11:51 doesn't pass.
+19:11:54 So if the value list is 1 through 4,
+19:11:57 put in a zero, put in the phi,
+19:12:00 put in 5,000…
+19:12:02 we should be getting a validation error on the out.
+19:12:06 Okay.
+19:12:06 It's because it's… you can't translate the value.
+19:12:11 So… there'll be a check.
+19:12:16 Um, secondarily,
+19:12:18 we have to make sure what went
+19:12:21 into the software, and what came out of the software,
+19:12:25 is what was expected.
+19:12:30 So… hmm.
+19:12:30 So…
+19:12:32 That's a tough one.
+19:12:35 I'm gonna have to think on that.
+19:12:37 Yeah, so that's a lot of your, you know,
+19:12:42 Alpha…
+19:12:44 and beta product through the next quarter is…
+19:12:46 Now you're gonna switch from getting things to run…
+19:12:50 to planning how…
+19:12:52 How can you make this validation work? How can you make sure that the output is accurate?
+19:12:59 For example, I just had a problem with my software.
+19:13:03 that pretty much does exactly what this thing does.
+19:13:05 We had a mapping issue.
+19:13:09 One of the field's text box was mapped incorrectly.
+19:13:15 And we didn't catch it.
+19:13:18 So, we need to be able to…
+19:13:20 Hopefully, you know, you'll… you'll be able to…
+19:13:23 provide me with an insight in terms of, you guys thought of a completely different way of doing a check.
+19:13:31 You know, I… it's hard for us to do that kind of check.
+19:13:35 We have distribution checks, we have frequency checks,
+19:13:39 We check to see how flat the distribution curve in our data generation is, and see if we do get a match.
+19:13:46 uh… look at statistics.
+19:13:50 Uh, look, maybe we talk… there's a thing we talked about in the requirements, or…
+19:13:55 some ideas was, um…
+19:13:59 data visualization.
+19:14:01 So, those are the things to think about.
+19:14:05 uh… booked.
+19:14:06 brainstorm, validation checks.
+19:14:09 Maybe do some research?
+19:14:12 online, you could add Gemini, ChatGPT, those are just fine, too.
+19:14:17 That may lead you into other areas of thought.
+19:14:20 Okay? So for alpha product, though, it runs.
+19:14:25 Um, if you guys could…
+19:14:29 work on getting this to run against every single field.
+19:14:33 before end of the semester, or the quarter,
+19:14:35 That would be extra bonus points.
+19:14:39 Okay?
+19:14:39 What if we did, like,
+19:14:42 a refactor with the beta?
+19:14:45 Um…
+19:14:48 Is there something else we could do with Alpha 2?
+19:14:53 Or…
+19:14:57 Um…
+19:15:00 Yeah.
+19:15:03 think about it, maybe. Let's get…
+19:15:06 Let's… I'm available during the day on Friday, if we're gonna chat just
+19:15:13 give you guys a couple days to brainstorm, you know.
+19:15:16 between now and Alpha-2 date, what can you do?
+19:15:19 what can we do? What… what…
+19:15:19 Mm-hmm.
+19:15:21 you know, if we front-load everything, it'll make it easier. Okay.
+19:15:26 Before I forget…
+19:15:28 Um, let's talk about Milestone 5.
+19:15:31 I will send you guys a quick questionnaire.
+19:15:34 Google Form, and your responses will be private.
+19:15:38 So, that means that, you know, comments you put in, nails,
+19:15:42 will not be shared with Kyle, and the vice versa for you, Kyle, okay?
+19:15:46 So this will be, um, self-reflection.
+19:15:50 Um, and you get to…
+19:15:51 provide yourself with what you think your grade
+19:15:55 is. Okay, I'll put that into consideration.
+19:15:59 Um, and so what went well, what used to be changed, what didn't go well,
+19:16:04 you know, what were some of the challenges?
+19:16:10 And what did you do well? What could you… what could you do better?
+19:16:15 And how you feel, uh, your cohorts
+19:16:19 may be able to, you know, contribute.
+19:16:21 more, um…
+19:16:26 Uh… a little bit differently, right? Maybe changing strategy.
+19:16:29 So that would help me next quarter in terms of guiding you guys as you guys go.
+19:16:34 through. So this is doing… sort of like a performance review on yourself.
+19:16:40 And then, um, it'll be short.
+19:16:43 Um, and then, let's see, there's an updated project plan, so that'll be a good thing for us to talk about.
+19:16:49 During the next couple weeks.
+19:16:52 We have 3…
+19:16:54 No, we had 2 weeks left.
+19:16:56 uh… to see what you guys want to do with…
+19:17:00 Milestone 2, go take a look at the requirements document.
+19:17:04 You know, that you guys read at the very beginning.
+19:17:07 Double-check on that to see…
+19:17:09 Whether or not the project plan includes that.
+19:17:12 And… what else? Can you pull from it? What else are you not gonna do with it?
+19:17:19 Um, and then…
+19:17:21 I will give you guys some feedback.
+19:17:25 And then set a goal for quarter two.
+19:17:29 a brief plan of how to achieve them.
+19:17:33 So, a lot of this will be in the, um…
+19:17:37 self-reflection, um…
+19:17:40 questionnaire that I'll send to you.
+19:17:42 Okay? And then the…
+19:17:48 The goal one, how to achieve it, and I'd like to have you guys share that with me.
+19:17:53 Uh, two weeks from now.
+19:17:54 Okay.
+19:17:55 Okay?
+19:17:57 So some of it would be, like, we talked about, data checks, validation checks, confirmation checks.
+19:18:03 data validation output, what should it be, right? One of the requirements that we have is,
+19:18:09 Your data QA,
+19:18:11 validation output.
+19:18:13 needs to be well-formed.
+19:18:15 Has to be purty.
+19:18:17 should be readable.
+19:18:19 Yeah.
+19:18:19 Okay? Um, if I may screen share real quick…
+19:18:25 Uh, for…
+19:18:28 Example…
+19:18:34 I'm gonna…
+19:18:37 I got 4 minutes, alright.
+19:18:43 I just sent you a screen share request, Kyle.
+19:18:46 Oh, yeah.
+19:18:53 Let's see, I want…
+19:19:03 668…
+19:19:10 Two? Okay.
+19:19:11 So…
+19:19:23 This is Ain…
+19:19:26 example of…
+19:19:29 a… the low bar of…
+19:19:33 well-formed output. This is a console application I have to write.
+19:19:38 I had to write for a class.
+19:19:41 And…
+19:19:42 It's a formatted…
+19:19:45 text file.
+19:19:47 Okay? This is human-readable.
+19:19:50 Not a machine-readable document.
+19:19:55 Another one is…
+19:19:58 I also have a phone.
+19:20:01 Let's see…
+19:20:10 That's not a good one.
+19:20:22 Oh, it's about the same, but there's…
+19:20:24 Right, a lot of human readable, it's tapped in, you got layouts and…
+19:20:31 Alright, here we go.
+19:20:32 All right, now, can you guys see it?
+19:20:35 Yes.
+19:20:35 Alright. Alright, so this is, like…
+19:20:38 I like this one better, it's a little more formatted.
+19:20:41 You know…
+19:20:45 Is grammar corrected?
+19:20:48 It's very human-readable, okay?
+19:20:55 um… another example would be one I just turned in…
+19:21:00 When I'm working on.
+19:21:04 If you want to go nuts, then you could do, like, a markdown document and print it to PDF.
+19:21:11 I know I can do the markdown stuff.
+19:21:15 Okay.
+19:21:16 So, right, this is an assignment, I had to do MongoDB output.
+19:21:21 And what that result allows me to do is then have the task
+19:21:25 This is direct copy from the syllabus.
+19:21:28 And then I'm putting in the statements that actually the professor could use to run,
+19:21:33 this, um…
+19:21:35 to get the outputs that he's asking for.
+19:21:38 So, a couple examples of…
+19:21:43 human-readable document.
+19:21:45 So, don't be, uh…
+19:21:48 One of the last things you'll have to produce as an artifact from the, um…
+19:21:54 final product. Okay?
+19:21:56 Okay?
+19:21:57 Alright, so we got a minute and a half left. Any questions?
+19:22:05 Um…
+19:22:09 So, milestone…
+19:22:12 Was I misremembering things, or… I had thought milestone 5 was…
+19:22:18 alpha 2, and then it was
+19:22:20 after milestone 5 was self-reflection and stuff.
+19:22:26 Um… Milestone 5 is the end of the quarter.
+19:22:29 Okay.
+19:22:30 Yeah, right? Isn't that right?
+19:22:34 Yeah, because you guys said quarter next week, right?
+19:22:38 Well, 2 weeks from now.
+19:22:41 So… yup.
+19:22:43 Yeah, Milestone 5 is solid.
+19:22:47 Yeah.
+19:22:45 reflection. That's week 9 and 10, so that means it's 7 or 8 right now.
+19:22:51 Yeah, so quarter two…
+19:22:53 we start again.
+19:22:55 And… yeah, Alpha-2 is the beginning of…
+19:23:00 Uh, uh, first two weeks, you're gonna have second alpha.
+19:23:03 Okay.
+19:23:04 So that means that you get, like, 3 weeks.
+19:23:07 Right? You get a week off, or technically you have, like, 5 weeks to work on Alpha 2.
+19:23:12 If you're nuts, like me.
+19:23:15 In terms of, I got 5 weeks,
+19:23:17 I'm gonna cram in as much as we can.
+18:56:47 Ooh
+19:00:06 Yeah.
+19:04:06 Mm-hmm.
+19:14:22 Mm-hmm.
+19:23:20 To get
