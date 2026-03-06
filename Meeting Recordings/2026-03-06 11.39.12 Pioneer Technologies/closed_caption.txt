@@ -1,0 +1,517 @@
+12:02:20 Hey, Kyle?
+12:02:21 Hello. Uh…
+12:02:23 How's it go?
+12:02:24 It's going alright. Um, we just have, uh, for some reason, our math final this quarter is
+12:02:31 This weekend, instead of, like, finals week.
+12:02:39 Yeah, I'd imagine most… everyone is a little busy getting ready for that.
+12:02:45 Alright, what's… what's the topic for the math?
+12:02:49 It's a linear algebra class.
+12:02:52 Um, so a lot of matrix and vector math.
+12:03:02 It's been a while since I took the linear.
+12:03:05 It's fun! You can…
+12:03:08 do a lot of crazy stuff with…
+12:03:11 matrixes…
+12:03:15 No. I took Lenya Azerbadus sophomore year at PLU. That puts me at…
+12:03:22 1997.
+12:03:24 Oh, wow.
+12:03:25 Just shy of 30 years ago.
+12:03:32 Um, yeah, I… I think with the…
+12:03:35 emails and with the, uh…
+12:03:39 final, I'm sure…
+12:03:42 Nils will be here, um…
+12:03:43 But I can, you know, relay information.
+12:03:56 Uh, like Aid said in the email, um, what I'm probably gonna focus on next is the database side of things, so that we have…
+12:04:07 you know, all of the fields in the database, and um…
+12:04:16 a more robust thing forerting stuff into the database, so that we can, uh, put in weird and
+12:04:24 bad data.
+12:04:25 Mm-hmm.
+12:04:30 Okay.
+12:04:31 Um, and then I figure…
+12:04:34 As we put in bad data, there's probably a lot of stuff we can prevent just with constraints in the SQL database.
+12:04:41 Um…
+12:04:42 So, we'll probably have…
+12:04:45 Um, a new database creation script.
+12:04:51 And, uh…
+12:04:56 Because I've just been pasting the script in and running it by hand, but I know you can set it up to where
+12:05:03 If you create… if you create it, then it just automatically populates everything.
+12:05:09 So I'll probably do that.
+12:05:11 So, if you were to put in constraints,
+12:05:15 Um, how would it allow… how would that result in allowing you guys to be able to do, um…
+12:05:21 failure checks in the validation, because the validation, we want things to fail to verify that the validation is working.
+12:05:28 If the validation's always giving you a pass, then validation… you cannot guarantee that the validation's working.
+12:05:33 when we were trying to push it through some sort of live data.
+12:05:39 Um… well, if the… if the program is working with the database, and something is literally not possible with the
+12:05:47 database.
+12:05:52 Well, um… I guess we would be testing…
+12:05:56 Does our program, uh, put stuff into the database? Like…
+12:06:00 Do we use it to enter the form?
+12:06:04 Or…
+12:06:09 Right now, no. That's not the goal of this…
+12:06:12 Okay.
+12:06:11 product. Yeah, so…
+12:06:14 We have a similar product in-house,
+12:06:19 Um, that we use pretty robust random generation.
+12:06:24 Well, the… one of the important things when we're doing software QA,
+12:06:28 is, especially with an engine like a validation engine.
+12:06:32 Just to make sure that the engine itself is integral.
+12:06:36 We assume that the data is bad, and we wanted to catch everything when it's bad. So, one of the tests that we ought to do
+12:06:44 is every single field should pass and also have a fail.
+12:06:48 Mm-hmm.
+12:06:50 So, if the database…
+12:06:54 conditions…
+12:06:57 prevent us from generating bad data, then we have to do a, um…
+12:07:03 in-stream, um, midstream injection of bad data.
+12:07:06 Yeah, that was what I would… that was what I was thinking of just now.
+12:07:12 Um…
+12:07:14 That would be, for you guys, you know, creating extra, extra assets that now you gotta make sure the midstream asset is actually generating bad data.
+12:07:22 So, every step you add in the software development process
+12:07:27 We have to…
+12:07:29 Verify, confirm and verify that it's functioning correctly, and potentially regression tests, so you didn't break what you already have.
+12:07:36 Mm-hmm.
+12:07:36 So, you know, that…
+12:07:41 That's a really… that's one of the key aspects of software engineering, is to prevent and make sure that you're not breaking things.
+12:07:49 So, if we were to… if you were to… I mean, I think it's a good idea to put something in midstream.
+12:07:54 And then, um…
+12:07:56 That also makes it so that if something changes with the database that allowed for a new kind of bad data, we would hopefully
+12:08:04 already have safeguards against it, right? Like…
+12:08:07 That would be the idea, like, if the database changed at some point,
+12:08:14 If the constraints failed for whatever reason, I don't know why they would fail, but…
+12:08:20 Well, a condition in which the constraint may not be a most appropriate is, um…
+12:08:26 interoperability with other data systems.
+12:08:29 So if you have external data that's being fed into your database,
+12:08:34 And we need to export it. We need a…
+12:08:38 output check to make sure that only good data gets sent out.
+12:08:41 Mm-hmm.
+12:08:42 if external services are giving us bad data,
+12:08:46 we might… we probably want to prevent that from happening.
+12:08:50 Um, and the…
+12:08:53 We also use, for our client systems,
+12:08:58 And normalized data.
+12:09:00 Which means that it's a key-value pair, so then there is no constraint that's applyable, because every field is normalized and thus could be the same.
+12:09:09 So, sort of like a J… a little bit akin to, like, uh…
+12:09:14 NoSQL structure, like a document database, like, um…
+12:09:17 Mm-hmm.
+12:09:18 NoSQL, which stands NoSQL usually doesn't have a constraint being applied.
+12:09:23 So then you do a validation on the read.
+12:09:28 in that situation, how would your, you know,
+12:09:31 You kind of see that there is some added wrinkles that's happening.
+12:09:36 I also use these validation tools
+12:09:39 to generate good and bad data,
+12:09:43 And see if what I generated is actually good?
+12:09:46 Right? We don't assume that our validation routine is good, our data generation routine is good.
+12:09:52 We then take… I take… we take it through and pass it through the validation routine.
+12:09:56 Like yours? You guys are working on?
+12:09:59 And then turn it around,
+12:10:02 And then… map it, and then I know that that's a good data.
+12:10:09 then I could put that into our system.
+12:10:11 for other QA purposes.
+12:10:14 And I want… also want the data that fails, and know which records failed.
+12:10:20 then knowing that which records, or which fields failed, uh, allows me
+12:10:25 allows my team, or someone else to engineer a test that specifically targeted failure
+12:10:31 For example, by feeding that data into the software application to see the validations get…
+12:10:38 Client-style validations catch those errors, and is it catching the right error?
+12:10:42 So the ability to have that control
+12:10:45 is really helpful.
+12:10:48 And for you guys, as part of the exercise, or part of your training,
+12:10:52 You're learning how to use a database. I think having a constraint is good,
+12:10:57 But also knowing when to use constraints,
+12:10:59 And when that uses the constraints, uh, will be a good extra knowledge to have.
+12:11:05 Yeah, I'm sure, as I get down the form, there's… there's a lot of…
+12:11:10 I can probably already just now think of a ton of edge cases that
+12:11:15 you can't just do with a constraint.
+12:11:18 Like, obviously, you can, um…
+12:11:20 Free text.
+12:11:21 Yeah.
+12:11:24 Yeah.
+12:11:26 Plus, there's also a lot…
+12:11:29 Um, some constraints might take a lot more effort to implement,
+12:11:34 Where it might be easier to implement it in code rather than in the database.
+12:11:39 Right. Constraints usually are applied for key and critical fields.
+12:11:46 um… for… I like to keep…
+12:11:48 As a DBA,
+12:11:49 Mm-hmm.
+12:11:50 I'd like to ensure the data coming in should already be good.
+12:11:55 Okay, I can try to work with that, that seems like a, uh, interesting…
+12:11:59 idea to work with.
+12:12:01 It also means I'll have to do less work with the database creation script, so…
+12:12:09 Yeah.
+12:12:06 Right? And the other part, benefit of that, which is good observation, which is a great observation,
+12:12:14 is maintenance is also less.
+12:12:16 Mm-hmm.
+12:12:17 schema adjustments are also okay.
+12:12:20 Um, and…
+12:12:22 check constraints also makes it easier
+12:12:26 Uh, for you to understand.
+12:12:28 For example, if an insert fails,
+12:12:33 check constraints, or let's say you're doing a rapid through one of those, or heaven forbid, you use a trigger,
+12:12:39 Um… I don't…
+12:12:41 I don't like triggers, I recommend that. Always against writing triggers.
+12:12:46 But, um, anything that the database does automatically,
+12:12:52 at a, um, granular level.
+12:12:55 is a problem that you can't solve by looking at the output from the application, or from the query.
+12:13:03 answer failed.
+12:13:04 Right.
+12:13:05 Right? And it's failing, it checks, but it says check constraint fail, but what if you have 20 of those? You don't have… and you try to insert
+12:13:12 100,000 records, or 200,000 records.
+12:13:16 you know, it's better to have a documentation that says you…
+12:13:20 You should have good data, but then…
+12:13:24 Right? And then you should have an import routine that does the validation and data inoculation process.
+12:13:31 That relies on the expertise of the developer, rather than… or the software engineer, or the DBA.
+12:13:38 Rather than…
+12:13:41 relying…
+12:13:43 or trusting on the underlying data,
+12:13:46 base structure to prod…
+12:13:49 provide, uh, data quality.
+12:13:52 Yeah.
+12:13:53 Which is problematic, because actually your database is never in your control.
+12:13:59 You're never in control of your data because…
+12:14:04 Other entities…
+12:14:06 or other, um, yeah, let's call it entities. I tried to avoid it, that language, but other operators, let's call it.
+12:14:12 Okay? Other operators, so that could… other actors…
+12:14:16 Better aligned, better term, because it could be software or somebody.
+12:14:19 Mm-hmm.
+12:14:20 has access to your data.
+12:14:23 Your data is always mutable.
+12:14:25 Okay. All right, beautiful.
+12:14:26 Right.
+12:14:27 So…
+12:14:29 You should never trust your data. Your data is never in a homeostasis.
+12:14:34 Especially in the scenario we have, where our program is exporting stuff from the database, and
+12:14:43 to test it, we're putting stuff in there, but when it's deployed, we don't… we aren't putting stuff into there.
+12:14:49 that's not what we're working on. So we have to…
+12:14:51 make sure that everything is okay on our side over what we have control over, so that makes sense.
+12:14:58 Yup.
+12:15:00 Another example, we have a massive enterprise database that stores
+12:15:05 I think 5 county worth of…
+12:15:08 data.
+12:15:09 Oh, wow.
+12:15:10 you know, it's a big database. Um…
+12:15:14 And I… this team, there's, like, 14 data operators.
+12:15:19 database programmers that are
+12:15:22 constantly changing the state of the data, which…
+12:15:26 for someone like myself, that's a little bit scary.
+12:15:30 Yeah, yeah.
+12:15:29 you know, you should never have that, but that's how they operate, so it's a unique situation.
+12:15:35 Um, the empirical approach that I have for data maintenance and management is
+12:15:41 That theory doesn't necessarily apply in that team, but in that situation, your software is never running on a
+12:15:48 solid ground. So, instead, for…
+12:15:52 Um, a lot of the software systems
+12:15:54 that I write, where you assume that the schema, the general structure of the data is there, but we never trust what's in the records.
+12:16:02 Mm-hmm.
+12:16:03 Unless we do, like, foreign key constraints.
+12:16:05 we have better control.
+12:16:08 referential integrity is maintained,
+12:16:11 And relationships are maintained, but the data…
+12:16:13 Could be weird. And that's where, like, data export validation that you're working on, or
+12:16:19 I'm working on today, last couple days,
+12:16:22 is really going to be helpful.
+12:16:25 Yeah, so…
+12:16:25 And your software… I mean, I…
+12:16:27 I see a definite use for it, potentially, for me, for my team, for data validation.
+12:16:32 Yeah, so going forward…
+12:16:34 trying to keep kind of a, uh…
+12:16:37 separation between the database and our program.
+12:16:41 So that the actual program that we're working on is more stable and stands more on its own, and is…
+12:16:48 If something changes, then it can…
+12:16:51 you know, stand up to that.
+12:16:54 Okay.
+12:16:54 So don't tightly couple your data in your process.
+12:17:00 Um, usually loose coupling is preferred.
+12:17:04 tight coupling, though powerful,
+12:17:07 Has a tendency to overcomplicate maintenance, and actually, leisability
+12:17:12 And so, comprehensibility of your entire architecture.
+12:17:16 You want to write atomic components that then are
+12:17:21 related at a…
+12:17:23 runtime level?
+12:17:24 Mm-hmm.
+12:17:25 Instead of in a state level, a homeostasis level.
+12:17:28 You want the things to be disconnected.
+12:17:30 Yeah, I was originally thinking of that, like, tight coupling specifically because
+12:17:35 it was specific to a specific form
+12:17:40 in a specific version of a form.
+12:17:42 And so because of that,
+12:17:46 setting, I was thinking, okay, so we… we have it be very tight to this specific form.
+12:17:51 So we can have that tighter coupling. That was what I was originally thinking at the start of the project.
+12:17:57 Um, but…
+12:17:59 I think it would be a good idea to do…
+12:18:03 loose coupling instead, and work with that.
+12:18:06 philosophy.
+12:18:06 Yeah. Good.
+12:18:10 That way, then you could…
+12:18:10 It makes more sense for, like, the project as, like, a project to work on,
+12:18:15 rather than…
+12:18:17 project to do.
+12:18:17 Um… a product or something…
+12:18:21 Um, like, if I was…
+12:18:23 like, setting this up on my own server, and I was making something for me, I would want…
+12:18:29 that tight coupling, because I know what's going on, and I have control over what's going on.
+12:18:34 So this makes more sense.
+12:18:36 I don't write type… I don't write tightly coupled code anymore, unless I have to.
+12:18:42 Yeah.
+12:18:42 I have. No, you're… as you're pro…
+12:18:46 continue in your life. You're gonna write.
+12:18:49 you know, 10, 20, 100 software products.
+12:18:51 A year.
+12:18:52 Mm-hmm.
+12:18:55 I mean, I write one every couple days.
+12:18:57 You know, just little tools, little tools, little tools.
+12:19:01 And if you were to tightly couple stuff…
+12:19:04 You might be…
+12:19:07 looking at your code and chasing down a rabbit hole,
+12:19:11 That goes so deep, because that's what you're tightly coupled.
+12:19:14 Uh, conditions, uh, resultant, because that means that something that's way over here
+12:19:20 is impacting something like this over here.
+12:19:23 And you gotta jump through a lot of things to figure out how it's tightly coupled.
+12:19:27 And that's where an entity, um,
+12:19:31 into your model, and…
+12:19:33 MVC model really helps.
+12:19:36 start to dig, allow you to decouple your software,
+12:19:39 And then use interfaces to allow for connectivity, but contextual data existence is separated from actual
+12:19:47 source of data that's coming from.
+12:19:48 Mm-hmm.
+12:19:51 In terms of you don't care where the data's coming from, just the fact that you have the data,
+12:19:56 that looks like this is enough.
+12:20:00 Because context of the origin
+12:20:02 and context. A collection is a separate concern.
+12:20:05 Yeah.
+12:20:08 The hobbyist in me really, uh…
+12:20:11 enjoys that kind of…
+12:20:15 tight coupling, where you've got, um, like, a lot of stuff with, like, older game consoles relied on really specific behavior of the hardware they were working with.
+12:20:24 And stuff like that. And there's some… there's some really interesting stuff.
+12:20:28 In that… in that space. But that's…
+12:20:32 purely, like, hobby stuff.
+12:20:34 it takes a bunch of time and causes a lot of problems, but they're interesting problems.
+12:20:40 But when you're doing work, you don't want interesting problems, you want smooth work.
+12:20:45 Right, um, the…
+12:20:51 That tight coupling, if you really like that kind of stuff, and you enjoy the, um, writing,
+12:20:57 dedicated software
+12:20:59 for platform,
+12:21:01 the micro…
+12:21:03 circuits, or, um, systems, um, hardware automation, not quite robotics.
+12:21:11 Yeah.
+12:21:13 Um, might be…
+12:21:14 a good opportunity… might present you with better opportunities, or different opportunities.
+12:21:19 like, IoT, um…
+12:21:24 like, sensors.
+12:21:27 Because then those are written to target very specific hard… subset of hardware.
+12:21:31 Yeah, there's a really interesting, um…
+12:21:35 project, uh, like…
+12:21:38 Uh, it was… it was a Kickstarter, uh, it's already done now.
+12:21:43 But, uh, making, like,
+12:21:46 game controllers, and you're working with specific…
+12:21:49 hardware and manufacturing
+12:21:51 you know, just a specific controller, and like…
+12:21:54 Sure, it has to interface with, like, this game console and a computer, but you can do a lot of software stuff that's just super specific to this controller, and isn't gonna be used for anything else.
+12:22:05 Mm-hmm.
+12:22:07 Um… super interesting project.
+12:22:08 Yep.
+12:22:10 Have you heard of MicroPython?
+12:22:12 or circuitry Python?
+12:22:14 No.
+12:22:15 Those are probably something I will really interest you. Circuitry Python is pretty cool.
+12:22:20 It's built on top of MicroPython.
+12:22:24 Um, and it targets a very specific subset of microcontrollers.
+12:22:28 Uh, it's developed by Lady Ada.
+12:22:31 owner of Adafruit.
+12:22:34 I don't know the certifiable genius.
+12:22:37 Worked at my MIT.
+12:22:39 figured out that there wasn't enough companies making microcontrollers, specific type of controllers that she wanted.
+12:22:44 So she just decided to design them and start up a company.
+12:22:49 now it's a very powerful
+12:22:53 Um, and motivational company.
+12:22:56 Oh, it works for, uh, uh…
+12:22:56 So…
+12:22:59 Pi Pico. That's cool.
+12:23:00 Yeah, so my micro-circus, that's what she and the company specializes in.
+12:23:06 And they… all their hardware worked together.
+12:23:09 So, uh, especially circuitry Python. It's also a good entry-level
+12:23:15 a little high-level language.
+12:23:17 And you could use Microsoft…
+12:23:21 uh… go, I think?
+12:23:23 Hmm.
+12:23:24 Microsoft's online programming language?
+12:23:26 a lot of my daughters use it for learning, uh, programming.
+12:23:30 Uh, to actually program it. What it does is that takes that
+12:23:34 visual programming in terms of the JavaScript, and you run a…
+12:23:39 built-in Java library, but also you could run it as a cert…
+12:23:43 Python library.
+12:23:46 That's cool.
+12:23:46 So, it makes it very cool. So…
+12:23:49 Microcontrollers is not…
+12:23:50 touted as a big field, but it is a niche field, and they need software developers that know how to do that, especially connected to enterprise systems.
+12:23:59 over the crowd… cloud.
+12:24:01 So, like, onto a platform as a service, right? Or PaaS, or…
+12:24:06 SaaS software as a service.
+12:24:09 Alright, sensor and data collection, uh, you know,
+12:24:12 some ethics might get involved, but, you know, like, because that turns into surveillance.
+12:24:16 But, um, home automation,
+12:24:20 Alright? Um, a lot of those automated gadgets and devices
+12:24:24 use these things.
+12:24:25 Yeah.
+12:24:28 So…
+12:24:31 So we kind of went off-topic. We… how much time have we got left?
+12:24:36 Okay, we still have 10 minutes… 15 minutes?
+12:24:38 I think so, yeah.
+12:24:40 Okay. All right. So, um…
+12:24:44 In terms of…
+12:24:49 Were you guys able to make any progress this week?
+12:24:53 Uh, I think it's just been getting ready for this math final, um…
+12:24:59 I did, like I said, uh…
+12:25:03 make plans for what I plan to work on next.
+12:25:06 Mm-hmm.
+12:25:07 Um…
+12:25:10 And I haven't heard from Nils, but I should see Nils on Saturday for this math final.
+12:25:17 Okay.
+12:25:19 Um, and then…
+12:25:20 After the math final, then…
+12:25:23 should be free to work on stuff.
+12:25:25 All right. So I'm just looking at changes submitted.
+12:25:30 So, um…
+12:25:32 probably…
+12:25:35 Okay? I mean, you guys should still have a beta alpha, so that's pretty cool.
+12:25:43 Can you make a new issue?
+12:25:48 Yeah.
+12:25:48 Um, and then…
+12:25:51 define a task for you guys for milestone 5.
+12:25:55 to, um, that you guys want to accomplish?
+12:26:00 No.
+12:26:07 like, you know, what do you want to get down now before end of the quarter?
+12:26:12 Then, if you do hit some of those goals,
+12:26:15 you know, those are extra points.
+12:26:19 extra credits.
+12:26:22 So… and then, um…
+12:26:28 Like, on those Saturday.
+12:26:31 For .NET, there's a thing called Spectre Console, and I can't find one for TypeScript.
+12:26:37 But it's pretty cool.
+12:26:44 Oh, a command line…
+12:26:47 UI library.
+12:26:51 I like to think it's pretty dope.
+12:26:54 Oh, that looks cool.
+12:26:55 Yeah. So…
+12:26:58 If you guys, right, writing a UI,
+12:27:01 What typescript…
+12:27:04 or with Python is a biggest pain in the high end.
+12:27:07 But if you could do a beautiful console app,
+12:27:10 that allows your users to interact and make changes.
+12:27:14 And it's very robust, like what you see on screen.
+12:27:18 with Spectre Console.
+12:27:20 That would mean having a UI goal.
+12:27:22 You're like, you know what, we… you guys gotta do a console app. I'm like, what the heck? Is it all… do I have to put everything in by hand?
+12:27:28 And you guys are like, uh-uh, no, this is way cool.
+12:27:33 Yeah, that would be interesting. Um…
+12:27:37 It's unique, it's different.
+12:27:37 Speaking of, I had… I found, um, there's a library for TypeScript
+12:27:42 Uh, that, like, comes with TypeScript, uh, for interpreting command line arguments.
+12:27:49 Um, so I was gonna look into that.
+12:27:52 Um, but… let's see…
+12:27:57 Um, my team, one of… a lot of them don't like command line work.
+12:28:01 I don't mind it, you know, as long as I get my…
+12:28:06 Markdown document, or what to put in.
+12:28:07 But if you set this thing up and say, well, put… if you check this, you gotta put this in, check this, you gotta put this in, you could make a wizard out of it.
+12:28:16 with Wizard Progress.
+12:28:18 Uh, those would be kind of pretty cool.
+12:28:21 I might have found one called Ink.
+12:28:26 Um, I'll have to look more into this.
+12:28:44 It's color…
+12:28:44 Oh, it's being used by a lot of things.
+12:28:47 say, clawed code.
+12:29:02 Star Wiki…
+12:29:07 I think a lot of the information on the usage is in the README.
+12:29:11 It's a really long README.
+12:29:13 holy smokes.
+12:29:16 It's a really long README.
+12:29:20 Now, it might be worth taking a look. Yeah, there might be, um, like a how-to.
+12:29:26 We'll sell focus next.
+12:29:32 So, it's got some…
+12:29:35 buttons…
+12:29:40 This is crazy.
+12:29:43 You do boxes…
+12:29:44 It has radio groups?
+12:29:49 Lists progress bars?
+12:29:48 So, take a look. This looks, like, very similar to…
+12:29:54 Um…
+12:29:56 is…
+12:29:58 It also has screen reader-friendly output.
+12:30:15 Oh, wow. Yeah, I gotta look into this. This is really cool.
+12:30:21 Now, ink React for Interactive Command Ass.
+12:30:30 That just breaks my mind.
+12:30:33 How does it work?
+12:30:49 Sometimes, mainly on those days.
+12:30:51 You didn't matter.
+12:31:12 So it's a terminal app that runs in a…
+12:31:30 So I found a pretty cool camp had a thing on how to do it.
+12:31:44 Huh.
+12:31:49 Yeah, if you get this to work, I wanna… I wanna see it.
+12:31:54 Dominic, our unit tests that we write in…
+12:31:58 TypeScript much more usable.
+12:32:01 Yeah, that… I think this would be really cool.
+12:32:04 you know.
+12:32:07 Okay.
+12:32:08 We'll definitely look into that.
+12:32:11 Okay, so you could even say, try something out, you know,
+12:32:16 Real quick, but one of the things I would definitely…
+12:32:19 put it in our chat, was having an output.
+12:32:26 Of some sort.
+12:32:32 Yeah.
+12:32:38 validation messages to the text file would be helpful, so that way you know, and Nils know,
+12:32:44 that the validation is actually passing, and failing when it needs to.
+12:32:50 Yeah.
+12:32:51 Yeah.
+12:32:53 So, and then, thus, we talked about, you know, try inserting some invalid data.
+12:32:58 You know, like an invalid date.
+12:33:02 No…
+12:33:04 140, 2,075.
+12:33:07 That's not a valid date.
+12:33:11 Um, 13…
+12:33:13 55, you know, year 3000, that's not a valid date.
+12:33:17 Who knows, maybe, you know…
+12:33:19 So…
+12:33:21 Yeah.
+12:33:22 Uh, alrighty, I have…
+12:33:24 an issue open…
+12:33:26 And, um…
+12:33:28 When I get in contact with
+12:33:31 Nils all suggests.
+12:33:35 Nils ad stuff there of what to work on for Alpha 2.
+12:33:41 Sounds good.
+12:34:07 It's good.
+12:34:13 And you think we just got, like, a couple… oh…
+12:34:15 It says we have 7 minutes.
+12:34:17 I'd like to give you back some… not give you back, but make sure you have some time to yours.
+12:34:21 prepare for your exam.
+12:34:25 Yeah, there's, uh…
+12:34:27 study guide, and there's, uh… we get to bring a double-sided piece of paper.
+12:34:33 So… part of it is, you know, figuring out what information you need,
+12:34:38 to be able to do everything, so…
+12:34:43 I like my master's degree classes. They say it's open book.
+12:34:51 But it just gets to a point where a lot of the stuff is…
+12:34:54 Even if you have an open book, it's more how you understand the algorithms, and that you can't.
+12:34:58 put everything in your notebook that way, so…
+12:35:01 Yeah, you… yeah.
+12:35:04 low memory, I don't agree.
+12:35:06 anymore. Memorize stuff. I'm like…
+12:35:10 Yeah, yeah.
+12:35:13 I get it if you're like a… so…
+12:35:15 you know, on the side, I do… I'm a…
+12:35:21 Mm-hmm.
+12:35:17 you know, run a martial art… I would karate… I would teach karate, so we have tournaments, and you need officials.
+12:35:26 In those situations, yeah, we have to have things memorized.
+12:35:28 You know, for software engineering, I'm like, what? What the heck, man?
+12:35:34 I use AI.
+12:35:34 Yeah, definitely. Yeah, definitely with…
+12:35:37 help with that.
+12:35:38 software engineering, it's very easy to just
+12:35:41 go and find the piece. The number one skill is definitely finding the information you need.
+12:35:48 And then the number 2 skill is understanding the information. Once you find it.
+12:35:52 Yeah.
+12:35:55 But, you know, yeah.
+12:35:57 knowing how to apply and how to leverage is a whole different…
+12:36:02 story.
+12:36:04 Yeah. Okay.
+12:36:07 Kyle?
+12:36:09 You got enough?
+12:36:10 Yep.
+12:36:11 All right? Good luck with your…
+12:36:14 Final?
+12:36:15 Thank you. Alright, uh…
+12:36:17 Uh, thanks for meeting…

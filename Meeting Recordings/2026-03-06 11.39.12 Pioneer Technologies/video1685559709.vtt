@@ -1,0 +1,1554 @@
+WEBVTT
+
+
+00:23:07.089 --> 00:23:09.089
+Hey, Kyle?
+
+00:23:09.089 --> 00:23:11.209
+Hello. Uh…
+
+00:23:11.209 --> 00:23:12.250
+How's it go?
+
+00:23:12.250 --> 00:23:18.475
+It's going alright. Um, we just have, uh, for some reason, our math final this quarter is
+
+00:23:18.464 --> 00:23:21.464
+This weekend, instead of, like, finals week.
+
+00:23:26.909 --> 00:23:30.909
+Yeah, I'd imagine most… everyone is a little busy getting ready for that.
+
+00:23:33.187 --> 00:23:35.187
+Alright, what's… what's the topic for the math?
+
+00:23:36.654 --> 00:23:39.654
+It's a linear algebra class.
+
+00:23:39.558 --> 00:23:43.558
+Um, so a lot of matrix and vector math.
+
+00:23:48.930 --> 00:23:50.930
+It's been a while since I took the linear.
+
+00:23:53.005 --> 00:23:55.005
+It's fun! You can…
+
+00:23:55.874 --> 00:23:57.874
+do a lot of crazy stuff with…
+
+00:23:58.304 --> 00:24:00.304
+matrixes…
+
+00:24:01.774 --> 00:24:08.774
+No. I took Lenya Azerbadus sophomore year at PLU. That puts me at…
+
+00:24:08.778 --> 00:24:10.778
+1997.
+
+00:24:11.170 --> 00:24:13.170
+Oh, wow.
+
+00:24:13.170 --> 00:24:14.205
+Just shy of 30 years ago.
+
+00:24:19.523 --> 00:24:22.523
+Um, yeah, I… I think with the…
+
+00:24:23.528 --> 00:24:25.528
+emails and with the, uh…
+
+00:24:26.331 --> 00:24:28.331
+final, I'm sure…
+
+00:24:28.608 --> 00:24:30.608
+Nils will be here, um…
+
+00:24:31.012 --> 00:24:34.012
+But I can, you know, relay information.
+
+00:24:43.773 --> 00:24:51.773
+Uh, like Aid said in the email, um, what I'm probably gonna focus on next is the database side of things, so that we have…
+
+00:24:54.081 --> 00:24:59.081
+you know, all of the fields in the database, and um…
+
+00:25:03.329 --> 00:25:10.329
+a more robust thing forerting stuff into the database, so that we can, uh, put in weird and
+
+00:25:10.392 --> 00:25:12.392
+bad data.
+
+00:25:12.131 --> 00:25:14.131
+Mm-hmm.
+
+00:25:17.184 --> 00:25:19.184
+Okay.
+
+00:25:19.182 --> 00:25:21.059
+Um, and then I figure…
+
+00:25:21.243 --> 00:25:27.243
+As we put in bad data, there's probably a lot of stuff we can prevent just with constraints in the SQL database.
+
+00:25:27.828 --> 00:25:29.828
+Um…
+
+00:25:29.828 --> 00:25:31.970
+So, we'll probably have…
+
+00:25:32.898 --> 00:25:36.898
+Um, a new database creation script.
+
+00:25:38.100 --> 00:25:40.100
+And, uh…
+
+00:25:44.273 --> 00:25:50.273
+Because I've just been pasting the script in and running it by hand, but I know you can set it up to where
+
+00:25:50.283 --> 00:25:55.283
+If you create… if you create it, then it just automatically populates everything.
+
+00:25:56.295 --> 00:25:58.295
+So I'll probably do that.
+
+00:25:58.526 --> 00:26:00.526
+So, if you were to put in constraints,
+
+00:26:02.231 --> 00:26:07.231
+Um, how would it allow… how would that result in allowing you guys to be able to do, um…
+
+00:26:08.076 --> 00:26:15.076
+failure checks in the validation, because the validation, we want things to fail to verify that the validation is working.
+
+00:26:15.367 --> 00:26:20.367
+If the validation's always giving you a pass, then validation… you cannot guarantee that the validation's working.
+
+00:26:20.445 --> 00:26:23.445
+when we were trying to push it through some sort of live data.
+
+00:26:25.453 --> 00:26:33.453
+Um… well, if the… if the program is working with the database, and something is literally not possible with the
+
+00:26:33.435 --> 00:26:35.435
+database.
+
+00:26:38.492 --> 00:26:42.492
+Well, um… I guess we would be testing…
+
+00:26:42.585 --> 00:26:47.585
+Does our program, uh, put stuff into the database? Like…
+
+00:26:48.560 --> 00:26:50.560
+Do we use it to enter the form?
+
+00:26:51.411 --> 00:26:53.411
+Or…
+
+00:26:55.446 --> 00:26:58.446
+Right now, no. That's not the goal of this…
+
+00:26:58.974 --> 00:27:00.974
+Okay.
+
+00:27:00.974 --> 00:27:01.444
+product. Yeah, so…
+
+00:27:01.593 --> 00:27:04.593
+We have a similar product in-house,
+
+00:27:06.173 --> 00:27:10.173
+Um, that we use pretty robust random generation.
+
+00:27:11.266 --> 00:27:14.266
+Well, the… one of the important things when we're doing software QA,
+
+00:27:15.180 --> 00:27:18.180
+is, especially with an engine like a validation engine.
+
+00:27:20.081 --> 00:27:22.081
+Just to make sure that the engine itself is integral.
+
+00:27:24.144 --> 00:27:31.144
+We assume that the data is bad, and we wanted to catch everything when it's bad. So, one of the tests that we ought to do
+
+00:27:31.080 --> 00:27:35.080
+is every single field should pass and also have a fail.
+
+00:27:35.607 --> 00:27:37.607
+Mm-hmm.
+
+00:27:37.865 --> 00:27:39.865
+So, if the database…
+
+00:27:40.392 --> 00:27:42.392
+conditions…
+
+00:27:44.691 --> 00:27:48.691
+prevent us from generating bad data, then we have to do a, um…
+
+00:27:49.875 --> 00:27:53.875
+in-stream, um, midstream injection of bad data.
+
+00:27:53.875 --> 00:27:58.220
+Yeah, that was what I would… that was what I was thinking of just now.
+
+00:27:58.057 --> 00:28:00.057
+Um…
+
+00:28:00.926 --> 00:28:08.926
+That would be, for you guys, you know, creating extra, extra assets that now you gotta make sure the midstream asset is actually generating bad data.
+
+00:28:10.413 --> 00:28:13.413
+So, every step you add in the software development process
+
+00:28:14.021 --> 00:28:16.021
+We have to…
+
+00:28:16.867 --> 00:28:23.867
+Verify, confirm and verify that it's functioning correctly, and potentially regression tests, so you didn't break what you already have.
+
+00:28:23.867 --> 00:28:25.699
+Mm-hmm.
+
+00:28:25.699 --> 00:28:26.207
+So, you know, that…
+
+00:28:28.992 --> 00:28:34.992
+That's a really… that's one of the key aspects of software engineering, is to prevent and make sure that you're not breaking things.
+
+00:28:36.739 --> 00:28:40.739
+So, if we were to… if you were to… I mean, I think it's a good idea to put something in midstream.
+
+00:28:41.808 --> 00:28:43.808
+And then, um…
+
+00:28:43.809 --> 00:28:50.860
+That also makes it so that if something changes with the database that allowed for a new kind of bad data, we would hopefully
+
+00:28:51.922 --> 00:28:53.922
+already have safeguards against it, right? Like…
+
+00:28:55.582 --> 00:28:59.582
+That would be the idea, like, if the database changed at some point,
+
+00:29:01.743 --> 00:29:05.743
+If the constraints failed for whatever reason, I don't know why they would fail, but…
+
+00:29:07.890 --> 00:29:12.890
+Well, a condition in which the constraint may not be a most appropriate is, um…
+
+00:29:13.823 --> 00:29:15.823
+interoperability with other data systems.
+
+00:29:17.687 --> 00:29:20.687
+So if you have external data that's being fed into your database,
+
+00:29:22.505 --> 00:29:24.505
+And we need to export it. We need a…
+
+00:29:25.786 --> 00:29:28.786
+output check to make sure that only good data gets sent out.
+
+00:29:28.786 --> 00:29:30.869
+Mm-hmm.
+
+00:29:30.869 --> 00:29:32.144
+if external services are giving us bad data,
+
+00:29:33.628 --> 00:29:36.628
+we might… we probably want to prevent that from happening.
+
+00:29:37.585 --> 00:29:39.585
+Um, and the…
+
+00:29:40.824 --> 00:29:43.824
+We also use, for our client systems,
+
+00:29:43.912 --> 00:29:45.912
+And normalized data.
+
+00:29:48.136 --> 00:29:56.136
+Which means that it's a key-value pair, so then there is no constraint that's applyable, because every field is normalized and thus could be the same.
+
+00:29:57.364 --> 00:30:01.364
+So, sort of like a J… a little bit akin to, like, uh…
+
+00:30:01.751 --> 00:30:04.751
+NoSQL structure, like a document database, like, um…
+
+00:30:04.751 --> 00:30:05.920
+Mm-hmm.
+
+00:30:05.920 --> 00:30:10.290
+NoSQL, which stands NoSQL usually doesn't have a constraint being applied.
+
+00:30:10.986 --> 00:30:13.986
+So then you do a validation on the read.
+
+00:30:15.289 --> 00:30:18.289
+in that situation, how would your, you know,
+
+00:30:19.254 --> 00:30:22.254
+You kind of see that there is some added wrinkles that's happening.
+
+00:30:22.919 --> 00:30:25.919
+I also use these validation tools
+
+00:30:27.056 --> 00:30:30.056
+to generate good and bad data,
+
+00:30:31.024 --> 00:30:33.024
+And see if what I generated is actually good?
+
+00:30:33.993 --> 00:30:38.993
+Right? We don't assume that our validation routine is good, our data generation routine is good.
+
+00:30:39.830 --> 00:30:42.830
+We then take… I take… we take it through and pass it through the validation routine.
+
+00:30:43.944 --> 00:30:45.944
+Like yours? You guys are working on?
+
+00:30:46.561 --> 00:30:48.561
+And then turn it around,
+
+00:30:50.070 --> 00:30:55.070
+And then… map it, and then I know that that's a good data.
+
+00:30:56.686 --> 00:30:58.686
+then I could put that into our system.
+
+00:30:58.687 --> 00:31:00.944
+for other QA purposes.
+
+00:31:01.879 --> 00:31:05.879
+And I want… also want the data that fails, and know which records failed.
+
+00:31:07.620 --> 00:31:12.620
+then knowing that which records, or which fields failed, uh, allows me
+
+00:31:13.393 --> 00:31:18.393
+allows my team, or someone else to engineer a test that specifically targeted failure
+
+00:31:19.056 --> 00:31:24.056
+For example, by feeding that data into the software application to see the validations get…
+
+00:31:25.160 --> 00:31:29.160
+Client-style validations catch those errors, and is it catching the right error?
+
+00:31:29.723 --> 00:31:31.723
+So the ability to have that control
+
+00:31:31.857 --> 00:31:33.857
+is really helpful.
+
+00:31:35.106 --> 00:31:39.106
+And for you guys, as part of the exercise, or part of your training,
+
+00:31:39.777 --> 00:31:43.777
+You're learning how to use a database. I think having a constraint is good,
+
+00:31:44.367 --> 00:31:46.367
+But also knowing when to use constraints,
+
+00:31:47.043 --> 00:31:52.043
+And when that uses the constraints, uh, will be a good extra knowledge to have.
+
+00:31:52.451 --> 00:31:57.451
+Yeah, I'm sure, as I get down the form, there's… there's a lot of…
+
+00:31:57.312 --> 00:32:02.312
+I can probably already just now think of a ton of edge cases that
+
+00:32:02.458 --> 00:32:04.458
+you can't just do with a constraint.
+
+00:32:05.353 --> 00:32:07.353
+Like, obviously, you can, um…
+
+00:32:07.490 --> 00:32:09.490
+Free text.
+
+00:32:09.490 --> 00:32:10.254
+Yeah.
+
+00:32:10.544 --> 00:32:12.544
+Yeah.
+
+00:32:13.573 --> 00:32:15.573
+Plus, there's also a lot…
+
+00:32:16.147 --> 00:32:21.147
+Um, some constraints might take a lot more effort to implement,
+
+00:32:21.834 --> 00:32:25.834
+Where it might be easier to implement it in code rather than in the database.
+
+00:32:26.326 --> 00:32:31.326
+Right. Constraints usually are applied for key and critical fields.
+
+00:32:32.368 --> 00:32:35.368
+um… for… I like to keep…
+
+00:32:35.362 --> 00:32:37.362
+As a DBA,
+
+00:32:37.362 --> 00:32:38.536
+Mm-hmm.
+
+00:32:38.536 --> 00:32:41.294
+I'd like to ensure the data coming in should already be good.
+
+00:32:42.639 --> 00:32:46.639
+Okay, I can try to work with that, that seems like a, uh, interesting…
+
+00:32:46.609 --> 00:32:48.609
+idea to work with.
+
+00:32:49.533 --> 00:32:53.533
+It also means I'll have to do less work with the database creation script, so…
+
+00:32:56.107 --> 00:32:58.107
+Yeah.
+
+00:32:58.107 --> 00:32:59.666
+Right? And the other part, benefit of that, which is good observation, which is a great observation,
+
+00:33:01.274 --> 00:33:03.274
+is maintenance is also less.
+
+00:33:03.670 --> 00:33:05.670
+Mm-hmm.
+
+00:33:05.671 --> 00:33:06.318
+schema adjustments are also okay.
+
+00:33:07.133 --> 00:33:09.133
+Um, and…
+
+00:33:09.624 --> 00:33:12.624
+check constraints also makes it easier
+
+00:33:13.084 --> 00:33:15.084
+Uh, for you to understand.
+
+00:33:15.548 --> 00:33:17.548
+For example, if an insert fails,
+
+00:33:19.311 --> 00:33:25.311
+check constraints, or let's say you're doing a rapid through one of those, or heaven forbid, you use a trigger,
+
+00:33:26.392 --> 00:33:28.392
+Um… I don't…
+
+00:33:29.689 --> 00:33:32.689
+I don't like triggers, I recommend that. Always against writing triggers.
+
+00:33:33.544 --> 00:33:37.544
+But, um, anything that the database does automatically,
+
+00:33:38.953 --> 00:33:41.953
+at a, um, granular level.
+
+00:33:42.861 --> 00:33:49.861
+is a problem that you can't solve by looking at the output from the application, or from the query.
+
+00:33:49.864 --> 00:33:51.864
+answer failed.
+
+00:33:51.865 --> 00:33:53.018
+Right.
+
+00:33:53.017 --> 00:33:59.012
+Right? And it's failing, it checks, but it says check constraint fail, but what if you have 20 of those? You don't have… and you try to insert
+
+00:34:00.129 --> 00:34:02.129
+100,000 records, or 200,000 records.
+
+00:34:03.669 --> 00:34:06.669
+you know, it's better to have a documentation that says you…
+
+00:34:08.222 --> 00:34:10.222
+You should have good data, but then…
+
+00:34:11.306 --> 00:34:17.306
+Right? And then you should have an import routine that does the validation and data inoculation process.
+
+00:34:19.251 --> 00:34:25.251
+That relies on the expertise of the developer, rather than… or the software engineer, or the DBA.
+
+00:34:25.431 --> 00:34:27.431
+Rather than…
+
+00:34:27.542 --> 00:34:29.542
+relying…
+
+00:34:29.922 --> 00:34:32.922
+or trusting on the underlying data,
+
+00:34:33.769 --> 00:34:35.769
+base structure to prod…
+
+00:34:36.524 --> 00:34:39.524
+provide, uh, data quality.
+
+00:34:39.709 --> 00:34:41.709
+Yeah.
+
+00:34:41.708 --> 00:34:44.463
+Which is problematic, because actually your database is never in your control.
+
+00:34:47.148 --> 00:34:49.148
+You're never in control of your data because…
+
+00:34:50.358 --> 00:34:52.358
+Other entities…
+
+00:34:52.630 --> 00:34:59.630
+or other, um, yeah, let's call it entities. I tried to avoid it, that language, but other operators, let's call it.
+
+00:35:00.063 --> 00:35:03.063
+Okay? Other operators, so that could… other actors…
+
+00:35:03.482 --> 00:35:06.482
+Better aligned, better term, because it could be software or somebody.
+
+00:35:06.448 --> 00:35:08.448
+Mm-hmm.
+
+00:35:08.448 --> 00:35:09.464
+has access to your data.
+
+00:35:09.668 --> 00:35:11.668
+Your data is always mutable.
+
+00:35:12.342 --> 00:35:14.342
+Okay. All right, beautiful.
+
+00:35:14.341 --> 00:35:15.217
+Right.
+
+00:35:15.217 --> 00:35:16.324
+So…
+
+00:35:17.422 --> 00:35:21.422
+You should never trust your data. Your data is never in a homeostasis.
+
+00:35:22.221 --> 00:35:29.221
+Especially in the scenario we have, where our program is exporting stuff from the database, and
+
+00:35:29.995 --> 00:35:35.995
+to test it, we're putting stuff in there, but when it's deployed, we don't… we aren't putting stuff into there.
+
+00:35:36.870 --> 00:35:38.870
+that's not what we're working on. So we have to…
+
+00:35:38.870 --> 00:35:45.098
+make sure that everything is okay on our side over what we have control over, so that makes sense.
+
+00:35:44.058 --> 00:35:46.058
+Yup.
+
+00:35:46.506 --> 00:35:51.506
+Another example, we have a massive enterprise database that stores
+
+00:35:52.264 --> 00:35:55.264
+I think 5 county worth of…
+
+00:35:55.470 --> 00:35:57.470
+data.
+
+00:35:57.470 --> 00:35:57.999
+Oh, wow.
+
+00:35:58.001 --> 00:36:00.499
+you know, it's a big database. Um…
+
+00:36:00.647 --> 00:36:05.647
+And I… this team, there's, like, 14 data operators.
+
+00:36:06.155 --> 00:36:08.155
+database programmers that are
+
+00:36:09.100 --> 00:36:12.100
+constantly changing the state of the data, which…
+
+00:36:13.300 --> 00:36:16.300
+for someone like myself, that's a little bit scary.
+
+00:36:16.327 --> 00:36:18.327
+Yeah, yeah.
+
+00:36:18.326 --> 00:36:21.863
+you know, you should never have that, but that's how they operate, so it's a unique situation.
+
+00:36:22.229 --> 00:36:27.229
+Um, the empirical approach that I have for data maintenance and management is
+
+00:36:27.537 --> 00:36:34.537
+That theory doesn't necessarily apply in that team, but in that situation, your software is never running on a
+
+00:36:35.749 --> 00:36:38.749
+solid ground. So, instead, for…
+
+00:36:39.024 --> 00:36:41.024
+Um, a lot of the software systems
+
+00:36:41.207 --> 00:36:49.207
+that I write, where you assume that the schema, the general structure of the data is there, but we never trust what's in the records.
+
+00:36:49.294 --> 00:36:51.294
+Mm-hmm.
+
+00:36:51.295 --> 00:36:52.900
+Unless we do, like, foreign key constraints.
+
+00:36:52.900 --> 00:36:54.898
+we have better control.
+
+00:36:54.928 --> 00:36:56.928
+referential integrity is maintained,
+
+00:36:58.491 --> 00:37:00.491
+And relationships are maintained, but the data…
+
+00:37:00.909 --> 00:37:05.909
+Could be weird. And that's where, like, data export validation that you're working on, or
+
+00:37:06.921 --> 00:37:08.921
+I'm working on today, last couple days,
+
+00:37:08.920 --> 00:37:10.920
+is really going to be helpful.
+
+00:37:12.176 --> 00:37:14.176
+Yeah, so…
+
+00:37:14.176 --> 00:37:14.484
+And your software… I mean, I…
+
+00:37:15.064 --> 00:37:19.064
+I see a definite use for it, potentially, for me, for my team, for data validation.
+
+00:37:19.732 --> 00:37:21.732
+Yeah, so going forward…
+
+00:37:21.733 --> 00:37:23.961
+trying to keep kind of a, uh…
+
+00:37:24.349 --> 00:37:27.349
+separation between the database and our program.
+
+00:37:28.490 --> 00:37:35.490
+So that the actual program that we're working on is more stable and stands more on its own, and is…
+
+00:37:35.874 --> 00:37:37.874
+If something changes, then it can…
+
+00:37:38.076 --> 00:37:40.076
+you know, stand up to that.
+
+00:37:40.338 --> 00:37:42.338
+Okay.
+
+00:37:42.339 --> 00:37:44.715
+So don't tightly couple your data in your process.
+
+00:37:47.014 --> 00:37:50.014
+Um, usually loose coupling is preferred.
+
+00:37:51.031 --> 00:37:54.031
+tight coupling, though powerful,
+
+00:37:54.593 --> 00:37:59.593
+Has a tendency to overcomplicate maintenance, and actually, leisability
+
+00:38:00.142 --> 00:38:03.142
+And so, comprehensibility of your entire architecture.
+
+00:38:04.110 --> 00:38:07.110
+You want to write atomic components that then are
+
+00:38:07.546 --> 00:38:09.546
+related at a…
+
+00:38:10.017 --> 00:38:12.017
+runtime level?
+
+00:38:12.016 --> 00:38:13.171
+Mm-hmm.
+
+00:38:13.173 --> 00:38:15.624
+Instead of in a state level, a homeostasis level.
+
+00:38:15.644 --> 00:38:17.644
+You want the things to be disconnected.
+
+00:38:18.056 --> 00:38:23.056
+Yeah, I was originally thinking of that, like, tight coupling specifically because
+
+00:38:23.055 --> 00:38:26.903
+it was specific to a specific form
+
+00:38:27.472 --> 00:38:29.472
+in a specific version of a form.
+
+00:38:30.033 --> 00:38:32.033
+And so because of that,
+
+00:38:32.401 --> 00:38:38.401
+setting, I was thinking, okay, so we… we have it be very tight to this specific form.
+
+00:38:38.999 --> 00:38:43.999
+So we can have that tighter coupling. That was what I was originally thinking at the start of the project.
+
+00:38:43.994 --> 00:38:45.994
+Um, but…
+
+00:38:47.132 --> 00:38:49.132
+I think it would be a good idea to do…
+
+00:38:50.118 --> 00:38:53.118
+loose coupling instead, and work with that.
+
+00:38:53.142 --> 00:38:55.142
+philosophy.
+
+00:38:55.142 --> 00:38:55.501
+Yeah. Good.
+
+00:38:57.017 --> 00:38:59.017
+That way, then you could…
+
+00:38:59.016 --> 00:39:02.196
+It makes more sense for, like, the project as, like, a project to work on,
+
+00:39:02.208 --> 00:39:04.208
+rather than…
+
+00:39:04.478 --> 00:39:06.478
+project to do.
+
+00:39:06.480 --> 00:39:07.934
+Um… a product or something…
+
+00:39:08.110 --> 00:39:10.110
+Um, like, if I was…
+
+00:39:10.877 --> 00:39:15.877
+like, setting this up on my own server, and I was making something for me, I would want…
+
+00:39:16.494 --> 00:39:20.494
+that tight coupling, because I know what's going on, and I have control over what's going on.
+
+00:39:21.172 --> 00:39:23.172
+So this makes more sense.
+
+00:39:24.497 --> 00:39:28.497
+I don't write type… I don't write tightly coupled code anymore, unless I have to.
+
+00:39:29.315 --> 00:39:31.315
+Yeah.
+
+00:39:31.315 --> 00:39:32.547
+I have. No, you're… as you're pro…
+
+00:39:33.323 --> 00:39:35.323
+continue in your life. You're gonna write.
+
+00:39:35.764 --> 00:39:38.764
+you know, 10, 20, 100 software products.
+
+00:39:38.764 --> 00:39:40.846
+A year.
+
+00:39:40.846 --> 00:39:42.031
+Mm-hmm.
+
+00:39:41.739 --> 00:39:44.739
+I mean, I write one every couple days.
+
+00:39:44.739 --> 00:39:47.971
+You know, just little tools, little tools, little tools.
+
+00:39:48.556 --> 00:39:50.556
+And if you were to tightly couple stuff…
+
+00:39:51.740 --> 00:39:53.740
+You might be…
+
+00:39:54.464 --> 00:39:57.464
+looking at your code and chasing down a rabbit hole,
+
+00:39:57.649 --> 00:40:00.649
+That goes so deep, because that's what you're tightly coupled.
+
+00:40:01.290 --> 00:40:06.290
+Uh, conditions, uh, resultant, because that means that something that's way over here
+
+00:40:07.208 --> 00:40:10.208
+is impacting something like this over here.
+
+00:40:10.280 --> 00:40:14.280
+And you gotta jump through a lot of things to figure out how it's tightly coupled.
+
+00:40:15.023 --> 00:40:17.023
+And that's where an entity, um,
+
+00:40:17.639 --> 00:40:19.639
+into your model, and…
+
+00:40:19.759 --> 00:40:22.759
+MVC model really helps.
+
+00:40:23.646 --> 00:40:26.646
+start to dig, allow you to decouple your software,
+
+00:40:26.861 --> 00:40:33.861
+And then use interfaces to allow for connectivity, but contextual data existence is separated from actual
+
+00:40:33.861 --> 00:40:35.861
+source of data that's coming from.
+
+00:40:35.862 --> 00:40:37.863
+Mm-hmm.
+
+00:40:38.117 --> 00:40:43.117
+In terms of you don't care where the data's coming from, just the fact that you have the data,
+
+00:40:43.443 --> 00:40:45.443
+that looks like this is enough.
+
+00:40:46.963 --> 00:40:48.963
+Because context of the origin
+
+00:40:49.858 --> 00:40:51.858
+and context. A collection is a separate concern.
+
+00:40:52.792 --> 00:40:54.792
+Yeah.
+
+00:40:55.713 --> 00:40:58.713
+The hobbyist in me really, uh…
+
+00:40:58.713 --> 00:41:00.708
+enjoys that kind of…
+
+00:41:02.277 --> 00:41:11.277
+tight coupling, where you've got, um, like, a lot of stuff with, like, older game consoles relied on really specific behavior of the hardware they were working with.
+
+00:41:11.844 --> 00:41:15.844
+And stuff like that. And there's some… there's some really interesting stuff.
+
+00:41:15.843 --> 00:41:18.671
+In that… in that space. But that's…
+
+00:41:19.389 --> 00:41:21.389
+purely, like, hobby stuff.
+
+00:41:21.691 --> 00:41:26.691
+it takes a bunch of time and causes a lot of problems, but they're interesting problems.
+
+00:41:27.646 --> 00:41:32.646
+But when you're doing work, you don't want interesting problems, you want smooth work.
+
+00:41:33.381 --> 00:41:36.381
+Right, um, the…
+
+00:41:39.013 --> 00:41:44.013
+That tight coupling, if you really like that kind of stuff, and you enjoy the, um, writing,
+
+00:41:44.132 --> 00:41:46.132
+dedicated software
+
+00:41:46.142 --> 00:41:48.142
+for platform,
+
+00:41:48.243 --> 00:41:50.243
+the micro…
+
+00:41:51.275 --> 00:41:58.275
+circuits, or, um, systems, um, hardware automation, not quite robotics.
+
+00:41:58.845 --> 00:42:00.845
+Yeah.
+
+00:42:00.844 --> 00:42:01.697
+Um, might be…
+
+00:42:01.699 --> 00:42:06.713
+a good opportunity… might present you with better opportunities, or different opportunities.
+
+00:42:06.712 --> 00:42:09.580
+like, IoT, um…
+
+00:42:11.560 --> 00:42:13.560
+like, sensors.
+
+00:42:14.487 --> 00:42:18.487
+Because then those are written to target very specific hard… subset of hardware.
+
+00:42:19.622 --> 00:42:21.622
+Yeah, there's a really interesting, um…
+
+00:42:22.343 --> 00:42:24.343
+project, uh, like…
+
+00:42:24.913 --> 00:42:29.913
+Uh, it was… it was a Kickstarter, uh, it's already done now.
+
+00:42:30.246 --> 00:42:32.246
+But, uh, making, like,
+
+00:42:33.008 --> 00:42:36.008
+game controllers, and you're working with specific…
+
+00:42:36.163 --> 00:42:38.163
+hardware and manufacturing
+
+00:42:39.703 --> 00:42:41.703
+you know, just a specific controller, and like…
+
+00:42:41.703 --> 00:42:52.621
+Sure, it has to interface with, like, this game console and a computer, but you can do a lot of software stuff that's just super specific to this controller, and isn't gonna be used for anything else.
+
+00:42:52.950 --> 00:42:54.950
+Mm-hmm.
+
+00:42:54.950 --> 00:42:56.790
+Um… super interesting project.
+
+00:42:56.790 --> 00:42:56.977
+Yep.
+
+00:42:57.316 --> 00:42:59.316
+Have you heard of MicroPython?
+
+00:42:59.380 --> 00:43:01.380
+or circuitry Python?
+
+00:43:00.774 --> 00:43:02.774
+No.
+
+00:43:02.773 --> 00:43:07.217
+Those are probably something I will really interest you. Circuitry Python is pretty cool.
+
+00:43:07.543 --> 00:43:09.543
+It's built on top of MicroPython.
+
+00:43:10.817 --> 00:43:14.817
+Um, and it targets a very specific subset of microcontrollers.
+
+00:43:16.130 --> 00:43:18.130
+Uh, it's developed by Lady Ada.
+
+00:43:18.735 --> 00:43:20.735
+owner of Adafruit.
+
+00:43:21.747 --> 00:43:23.747
+I don't know the certifiable genius.
+
+00:43:24.122 --> 00:43:26.122
+Worked at my MIT.
+
+00:43:26.465 --> 00:43:31.465
+figured out that there wasn't enough companies making microcontrollers, specific type of controllers that she wanted.
+
+00:43:32.230 --> 00:43:35.230
+So she just decided to design them and start up a company.
+
+00:43:36.595 --> 00:43:39.595
+now it's a very powerful
+
+00:43:39.833 --> 00:43:42.833
+Um, and motivational company.
+
+00:43:43.564 --> 00:43:45.564
+Oh, it works for, uh, uh…
+
+00:43:45.564 --> 00:43:45.630
+So…
+
+00:43:45.760 --> 00:43:47.760
+Pi Pico. That's cool.
+
+00:43:47.760 --> 00:43:52.761
+Yeah, so my micro-circus, that's what she and the company specializes in.
+
+00:43:53.112 --> 00:43:56.112
+And they… all their hardware worked together.
+
+00:43:57.554 --> 00:44:01.554
+So, uh, especially circuitry Python. It's also a good entry-level
+
+00:44:02.778 --> 00:44:04.778
+a little high-level language.
+
+00:44:04.778 --> 00:44:06.839
+And you could use Microsoft…
+
+00:44:07.861 --> 00:44:09.861
+uh… go, I think?
+
+00:44:10.515 --> 00:44:12.515
+Hmm.
+
+00:44:12.514 --> 00:44:12.958
+Microsoft's online programming language?
+
+00:44:13.580 --> 00:44:16.580
+a lot of my daughters use it for learning, uh, programming.
+
+00:44:17.881 --> 00:44:20.881
+Uh, to actually program it. What it does is that takes that
+
+00:44:21.942 --> 00:44:25.942
+visual programming in terms of the JavaScript, and you run a…
+
+00:44:26.189 --> 00:44:30.189
+built-in Java library, but also you could run it as a cert…
+
+00:44:30.235 --> 00:44:32.235
+Python library.
+
+00:44:33.438 --> 00:44:35.438
+That's cool.
+
+00:44:35.438 --> 00:44:35.741
+So, it makes it very cool. So…
+
+00:44:35.851 --> 00:44:37.851
+Microcontrollers is not…
+
+00:44:37.851 --> 00:44:46.050
+touted as a big field, but it is a niche field, and they need software developers that know how to do that, especially connected to enterprise systems.
+
+00:44:45.926 --> 00:44:47.926
+over the crowd… cloud.
+
+00:44:48.211 --> 00:44:52.211
+So, like, onto a platform as a service, right? Or PaaS, or…
+
+00:44:52.864 --> 00:44:54.864
+SaaS software as a service.
+
+00:44:55.629 --> 00:44:58.629
+Alright, sensor and data collection, uh, you know,
+
+00:44:59.517 --> 00:45:03.517
+some ethics might get involved, but, you know, like, because that turns into surveillance.
+
+00:45:04.509 --> 00:45:06.509
+But, um, home automation,
+
+00:45:07.954 --> 00:45:10.954
+Alright? Um, a lot of those automated gadgets and devices
+
+00:45:10.959 --> 00:45:12.959
+use these things.
+
+00:45:12.958 --> 00:45:14.862
+Yeah.
+
+00:45:15.123 --> 00:45:17.123
+So…
+
+00:45:18.801 --> 00:45:21.801
+So we kind of went off-topic. We… how much time have we got left?
+
+00:45:23.795 --> 00:45:25.795
+Okay, we still have 10 minutes… 15 minutes?
+
+00:45:25.795 --> 00:45:27.801
+I think so, yeah.
+
+00:45:27.801 --> 00:45:30.797
+Okay. All right. So, um…
+
+00:45:30.788 --> 00:45:32.788
+In terms of…
+
+00:45:36.257 --> 00:45:39.257
+Were you guys able to make any progress this week?
+
+00:45:40.899 --> 00:45:45.899
+Uh, I think it's just been getting ready for this math final, um…
+
+00:45:47.165 --> 00:45:50.165
+I did, like I said, uh…
+
+00:45:50.826 --> 00:45:53.826
+make plans for what I plan to work on next.
+
+00:45:53.826 --> 00:45:55.679
+Mm-hmm.
+
+00:45:55.679 --> 00:45:56.337
+Um…
+
+00:45:58.410 --> 00:46:04.410
+And I haven't heard from Nils, but I should see Nils on Saturday for this math final.
+
+00:46:04.519 --> 00:46:06.519
+Okay.
+
+00:46:05.062 --> 00:46:07.062
+Um, and then…
+
+00:46:07.089 --> 00:46:09.089
+After the math final, then…
+
+00:46:10.380 --> 00:46:12.380
+should be free to work on stuff.
+
+00:46:13.418 --> 00:46:16.418
+All right. So I'm just looking at changes submitted.
+
+00:46:17.015 --> 00:46:19.015
+So, um…
+
+00:46:19.477 --> 00:46:21.477
+probably…
+
+00:46:22.672 --> 00:46:27.672
+Okay? I mean, you guys should still have a beta alpha, so that's pretty cool.
+
+00:46:31.532 --> 00:46:33.532
+Can you make a new issue?
+
+00:46:35.397 --> 00:46:37.397
+Yeah.
+
+00:46:37.397 --> 00:46:37.776
+Um, and then…
+
+00:46:38.686 --> 00:46:41.686
+define a task for you guys for milestone 5.
+
+00:46:42.995 --> 00:46:44.995
+to, um, that you guys want to accomplish?
+
+00:46:47.219 --> 00:46:49.219
+No.
+
+00:46:54.323 --> 00:46:58.323
+like, you know, what do you want to get down now before end of the quarter?
+
+00:46:59.517 --> 00:47:01.517
+Then, if you do hit some of those goals,
+
+00:47:02.899 --> 00:47:04.899
+you know, those are extra points.
+
+00:47:06.259 --> 00:47:08.259
+extra credits.
+
+00:47:09.736 --> 00:47:11.736
+So… and then, um…
+
+00:47:15.010 --> 00:47:17.010
+Like, on those Saturday.
+
+00:47:18.684 --> 00:47:23.684
+For .NET, there's a thing called Spectre Console, and I can't find one for TypeScript.
+
+00:47:23.958 --> 00:47:25.958
+But it's pretty cool.
+
+00:47:31.344 --> 00:47:34.344
+Oh, a command line…
+
+00:47:34.356 --> 00:47:36.356
+UI library.
+
+00:47:37.979 --> 00:47:39.979
+I like to think it's pretty dope.
+
+00:47:40.531 --> 00:47:42.531
+Oh, that looks cool.
+
+00:47:42.999 --> 00:47:44.999
+Yeah. So…
+
+00:47:46.452 --> 00:47:48.452
+If you guys, right, writing a UI,
+
+00:47:48.886 --> 00:47:50.886
+What typescript…
+
+00:47:51.162 --> 00:47:54.162
+or with Python is a biggest pain in the high end.
+
+00:47:55.541 --> 00:47:57.541
+But if you could do a beautiful console app,
+
+00:47:58.005 --> 00:48:01.005
+that allows your users to interact and make changes.
+
+00:48:01.942 --> 00:48:04.942
+And it's very robust, like what you see on screen.
+
+00:48:04.944 --> 00:48:06.944
+with Spectre Console.
+
+00:48:07.239 --> 00:48:09.239
+That would mean having a UI goal.
+
+00:48:10.087 --> 00:48:15.087
+You're like, you know what, we… you guys gotta do a console app. I'm like, what the heck? Is it all… do I have to put everything in by hand?
+
+00:48:16.381 --> 00:48:18.381
+And you guys are like, uh-uh, no, this is way cool.
+
+00:48:21.002 --> 00:48:23.002
+Yeah, that would be interesting. Um…
+
+00:48:24.133 --> 00:48:26.133
+It's unique, it's different.
+
+00:48:26.132 --> 00:48:29.401
+Speaking of, I had… I found, um, there's a library for TypeScript
+
+00:48:30.162 --> 00:48:35.162
+Uh, that, like, comes with TypeScript, uh, for interpreting command line arguments.
+
+00:48:36.703 --> 00:48:38.703
+Um, so I was gonna look into that.
+
+00:48:39.952 --> 00:48:41.952
+Um, but… let's see…
+
+00:48:43.962 --> 00:48:47.962
+Um, my team, one of… a lot of them don't like command line work.
+
+00:48:48.712 --> 00:48:51.712
+I don't mind it, you know, as long as I get my…
+
+00:48:52.585 --> 00:48:54.585
+Markdown document, or what to put in.
+
+00:48:55.750 --> 00:49:02.750
+But if you set this thing up and say, well, put… if you check this, you gotta put this in, check this, you gotta put this in, you could make a wizard out of it.
+
+00:49:03.085 --> 00:49:05.085
+with Wizard Progress.
+
+00:49:05.663 --> 00:49:07.663
+Uh, those would be kind of pretty cool.
+
+00:49:09.067 --> 00:49:12.067
+I might have found one called Ink.
+
+00:49:13.093 --> 00:49:15.093
+Um, I'll have to look more into this.
+
+00:49:31.146 --> 00:49:33.146
+It's color…
+
+00:49:33.145 --> 00:49:34.305
+Oh, it's being used by a lot of things.
+
+00:49:34.138 --> 00:49:36.138
+say, clawed code.
+
+00:49:48.814 --> 00:49:50.814
+Star Wiki…
+
+00:49:54.826 --> 00:49:57.826
+I think a lot of the information on the usage is in the README.
+
+00:49:58.178 --> 00:50:00.178
+It's a really long README.
+
+00:50:00.104 --> 00:50:02.104
+holy smokes.
+
+00:50:02.397 --> 00:50:05.397
+It's a really long README.
+
+00:50:07.461 --> 00:50:11.461
+Now, it might be worth taking a look. Yeah, there might be, um, like a how-to.
+
+00:50:12.339 --> 00:50:14.339
+We'll sell focus next.
+
+00:50:18.543 --> 00:50:20.543
+So, it's got some…
+
+00:50:21.616 --> 00:50:23.616
+buttons…
+
+00:50:26.801 --> 00:50:28.801
+This is crazy.
+
+00:50:29.881 --> 00:50:31.881
+You do boxes…
+
+00:50:31.881 --> 00:50:33.369
+It has radio groups?
+
+00:50:35.723 --> 00:50:37.723
+Lists progress bars?
+
+00:50:37.722 --> 00:50:39.414
+So, take a look. This looks, like, very similar to…
+
+00:50:40.080 --> 00:50:42.080
+Um…
+
+00:50:43.261 --> 00:50:45.261
+is…
+
+00:50:46.185 --> 00:50:48.185
+It also has screen reader-friendly output.
+
+00:51:02.614 --> 00:51:06.614
+Oh, wow. Yeah, I gotta look into this. This is really cool.
+
+00:51:07.583 --> 00:51:10.583
+Now, ink React for Interactive Command Ass.
+
+00:51:17.147 --> 00:51:19.147
+That just breaks my mind.
+
+00:51:20.647 --> 00:51:22.647
+How does it work?
+
+00:51:35.880 --> 00:51:37.880
+Sometimes, mainly on those days.
+
+00:51:37.917 --> 00:51:39.917
+You didn't matter.
+
+00:52:00.351 --> 00:52:04.351
+So it's a terminal app that runs in a…
+
+00:52:17.381 --> 00:52:21.381
+So I found a pretty cool camp had a thing on how to do it.
+
+00:52:31.903 --> 00:52:33.903
+Huh.
+
+00:52:36.974 --> 00:52:39.974
+Yeah, if you get this to work, I wanna… I wanna see it.
+
+00:52:41.510 --> 00:52:44.510
+Dominic, our unit tests that we write in…
+
+00:52:44.948 --> 00:52:47.948
+TypeScript much more usable.
+
+00:52:49.141 --> 00:52:51.141
+Yeah, that… I think this would be really cool.
+
+00:52:51.206 --> 00:52:53.206
+you know.
+
+00:52:54.349 --> 00:52:56.349
+Okay.
+
+00:52:56.348 --> 00:52:57.941
+We'll definitely look into that.
+
+00:52:58.661 --> 00:53:02.661
+Okay, so you could even say, try something out, you know,
+
+00:53:03.915 --> 00:53:05.915
+Real quick, but one of the things I would definitely…
+
+00:53:07.086 --> 00:53:10.086
+put it in our chat, was having an output.
+
+00:53:12.393 --> 00:53:14.393
+Of some sort.
+
+00:53:19.655 --> 00:53:21.655
+Yeah.
+
+00:53:24.438 --> 00:53:30.438
+validation messages to the text file would be helpful, so that way you know, and Nils know,
+
+00:53:31.477 --> 00:53:35.477
+that the validation is actually passing, and failing when it needs to.
+
+00:53:37.402 --> 00:53:39.402
+Yeah.
+
+00:53:39.402 --> 00:53:40.104
+Yeah.
+
+00:53:40.296 --> 00:53:44.296
+So, and then, thus, we talked about, you know, try inserting some invalid data.
+
+00:53:45.466 --> 00:53:47.466
+You know, like an invalid date.
+
+00:53:48.419 --> 00:53:50.419
+No…
+
+00:53:50.861 --> 00:53:53.861
+140, 2,075.
+
+00:53:54.030 --> 00:53:56.030
+That's not a valid date.
+
+00:53:57.515 --> 00:53:59.515
+Um, 13…
+
+00:53:59.797 --> 00:54:04.797
+55, you know, year 3000, that's not a valid date.
+
+00:54:04.797 --> 00:54:06.643
+Who knows, maybe, you know…
+
+00:54:06.658 --> 00:54:08.658
+So…
+
+00:54:06.711 --> 00:54:08.711
+Yeah.
+
+00:54:09.270 --> 00:54:11.270
+Uh, alrighty, I have…
+
+00:54:11.643 --> 00:54:13.643
+an issue open…
+
+00:54:13.433 --> 00:54:15.433
+And, um…
+
+00:54:15.639 --> 00:54:17.639
+When I get in contact with
+
+00:54:17.627 --> 00:54:19.627
+Nils all suggests.
+
+00:54:21.926 --> 00:54:24.926
+Nils ad stuff there of what to work on for Alpha 2.
+
+00:54:28.596 --> 00:54:30.596
+Sounds good.
+
+00:54:54.693 --> 00:54:56.693
+It's good.
+
+00:54:59.961 --> 00:55:01.961
+And you think we just got, like, a couple… oh…
+
+00:55:01.964 --> 00:55:03.964
+It says we have 7 minutes.
+
+00:55:04.617 --> 00:55:08.617
+I'd like to give you back some… not give you back, but make sure you have some time to yours.
+
+00:55:08.754 --> 00:55:10.754
+prepare for your exam.
+
+00:55:11.715 --> 00:55:13.715
+Yeah, there's, uh…
+
+00:55:14.586 --> 00:55:20.586
+study guide, and there's, uh… we get to bring a double-sided piece of paper.
+
+00:55:20.948 --> 00:55:25.948
+So… part of it is, you know, figuring out what information you need,
+
+00:55:25.948 --> 00:55:28.115
+to be able to do everything, so…
+
+00:55:30.980 --> 00:55:34.980
+I like my master's degree classes. They say it's open book.
+
+00:55:37.933 --> 00:55:40.933
+But it just gets to a point where a lot of the stuff is…
+
+00:55:41.059 --> 00:55:45.059
+Even if you have an open book, it's more how you understand the algorithms, and that you can't.
+
+00:55:46.349 --> 00:55:48.349
+put everything in your notebook that way, so…
+
+00:55:48.287 --> 00:55:50.287
+Yeah, you… yeah.
+
+00:55:51.118 --> 00:55:53.118
+low memory, I don't agree.
+
+00:55:54.303 --> 00:55:56.303
+anymore. Memorize stuff. I'm like…
+
+00:55:56.955 --> 00:55:58.955
+Yeah, yeah.
+
+00:56:00.431 --> 00:56:02.431
+I get it if you're like a… so…
+
+00:56:02.573 --> 00:56:04.573
+you know, on the side, I do… I'm a…
+
+00:56:08.454 --> 00:56:10.454
+Mm-hmm.
+
+00:56:10.454 --> 00:56:11.464
+you know, run a martial art… I would karate… I would teach karate, so we have tournaments, and you need officials.
+
+00:56:12.848 --> 00:56:15.848
+In those situations, yeah, we have to have things memorized.
+
+00:56:15.847 --> 00:56:20.870
+You know, for software engineering, I'm like, what? What the heck, man?
+
+00:56:21.826 --> 00:56:23.826
+I use AI.
+
+00:56:23.827 --> 00:56:25.204
+Yeah, definitely. Yeah, definitely with…
+
+00:56:25.205 --> 00:56:25.849
+help with that.
+
+00:56:25.848 --> 00:56:28.930
+software engineering, it's very easy to just
+
+00:56:28.930 --> 00:56:33.926
+go and find the piece. The number one skill is definitely finding the information you need.
+
+00:56:35.721 --> 00:56:39.721
+And then the number 2 skill is understanding the information. Once you find it.
+
+00:56:39.722 --> 00:56:41.812
+Yeah.
+
+00:56:42.143 --> 00:56:44.143
+But, you know, yeah.
+
+00:56:45.052 --> 00:56:48.052
+knowing how to apply and how to leverage is a whole different…
+
+00:56:48.315 --> 00:56:50.315
+story.
+
+00:56:50.871 --> 00:56:52.871
+Yeah. Okay.
+
+00:56:53.442 --> 00:56:55.442
+Kyle?
+
+00:56:56.031 --> 00:56:58.031
+You got enough?
+
+00:56:58.031 --> 00:56:59.132
+Yep.
+
+00:56:59.132 --> 00:57:01.309
+All right? Good luck with your…
+
+00:57:01.369 --> 00:57:03.369
+Final?
+
+00:57:03.369 --> 00:57:04.889
+Thank you. Alright, uh…
+
+00:57:04.890 --> 00:57:07.544
+Uh, thanks for meeting…
+
