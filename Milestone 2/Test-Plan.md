@@ -14,7 +14,7 @@
 ### User Acceptance Test
 > need more details, perhaps client can remotely connect to a deployed database
 
-### Buiid Verification
+### Build Verification
 > Connect to Database<br>
 > Fetch from Database<br>
 > Export a file<br>
