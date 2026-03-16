@@ -4,15 +4,23 @@
 
 dbo.ASSESSMENT
 > assessment_id | primary key, identifies the specific form
+
 > run_id | foreign key for rest of the program
+
 > deployer_id | foreign key for dbo.DEPLOYER table, used to get DoD ID
+
 > form_type_observed | unknown
+
 > form_version_observed | unkonwn
+
 > event_date | unkown
 
 change it to have a foreign key
+
 dbo.DEPLOYER
+
 > deployer_id | primary key identifies specific deployer
+
 > dod_id | DoD ID for deployer
 
 change it to provider, set up like deployer
