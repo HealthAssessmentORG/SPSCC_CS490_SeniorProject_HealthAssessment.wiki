@@ -1,20 +1,46 @@
-The deliverable can be a Entity-Relation-Diagram (ERD), Database Schema documentation, a Data Dictionary, or something similar.
-What I need to extract from the deliverable are:
-> * Entity Relationships (entities/tables, primary keys, foreign keys)<br>
-> * Constraints<br>
-> * Basic information stored in tables (i.e., attributes)
+# Database Table Design
 
-[Link to the Form][form]
+[form]: https://drive.google.com/file/d/1w3rzJKfNq4tTDIySMZywXVVW8d5RJV3k/view?usp=sharing
+
+dbo.ASSESSMENT
+> assessment_id | primary key, identifies the specific form
+> run_id | foreign key for rest of the program
+> deployer_id | foreign key for dbo.DEPLOYER table, used to get DoD ID
+> form_type_observed | unknown
+> form_version_observed | unkonwn
+> event_date | unkown
+
+change it to have a foreign key
+dbo.DEPLOYER
+> deployer_id | primary key identifies specific deployer
+> dod_id | DoD ID for deployer
+
+change it to provider, set up like deployer
+dbo.PROVIDER_REVIEW
+> assessment_id | foreign key identifies specific form
+> provider_name | 
+> certify_date | 
+> provider_title | 
+> provider_signature | 
+
+change to have foreign key
+change to DEPLOYER_RESPONSE
+dbo.RESPONSE
+> response_id | primary key
+> assessment_id | foreign key identifies specific form
+change to question id, foreign key to another table
+> question_code | unknown
+> field_name | unknown
+> value_raw | unknown
+> value_norm | unknown
+
+to be created
+dbo.PROVIDER_RESPONSE
+> response_id | primary key
+> assessment_id | foreign key identifies specific form
+> question_id | foreign key
 
 ---
-
-[[https://github.com/HealthAssessmentORG/SPSCC_CS490_SeniorProject_HealthAssessment/wiki/Milestone 2/database design v2.png]]
-
----
-
-# Data Types & Form Fields
-
-### SECTION I. DEMOGRAPHICS
 
 Last Name, First Name
 > The U.S. Web Design System and Department of Labor encourage supporting up to 128 characters per field for inclusivity, so we should do this as well
@@ -39,5 +65,3 @@ Gender
 
 Service Branch
 > There are 8 checkbox options and and Other (List):
-
-[form]: https://drive.google.com/file/d/1w3rzJKfNq4tTDIySMZywXVVW8d5RJV3k/view?usp=sharing
