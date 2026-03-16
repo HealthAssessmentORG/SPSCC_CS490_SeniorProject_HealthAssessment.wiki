@@ -11,7 +11,6 @@ dbo.ASSESSMENT
 > event_date | unkown <br>
 
 change it to have a foreign key
-
 dbo.DEPLOYER
 > deployer_id | primary key identifies specific deployer <br>
 > dod_id | DoD ID for deployer <br>
