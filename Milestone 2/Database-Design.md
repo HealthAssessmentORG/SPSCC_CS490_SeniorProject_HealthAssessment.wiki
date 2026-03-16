@@ -3,50 +3,43 @@
 [form]: https://drive.google.com/file/d/1w3rzJKfNq4tTDIySMZywXVVW8d5RJV3k/view?usp=sharing
 
 dbo.ASSESSMENT
-> assessment_id | primary key, identifies the specific form
-
-> run_id | foreign key for rest of the program
-
-> deployer_id | foreign key for dbo.DEPLOYER table, used to get DoD ID
-
-> form_type_observed | unknown
-
-> form_version_observed | unkonwn
-
-> event_date | unkown
+> assessment_id | primary key, identifies the specific form <br>
+> run_id | foreign key for rest of the program <br>
+> deployer_id | foreign key for dbo.DEPLOYER table, used to get DoD ID <br>
+> form_type_observed | unknown <br>
+> form_version_observed | unkonwn <br>
+> event_date | unkown <br>
 
 change it to have a foreign key
 
 dbo.DEPLOYER
-
-> deployer_id | primary key identifies specific deployer
-
-> dod_id | DoD ID for deployer
+> deployer_id | primary key identifies specific deployer <br>
+> dod_id | DoD ID for deployer <br>
 
 change it to provider, set up like deployer
 dbo.PROVIDER_REVIEW
-> assessment_id | foreign key identifies specific form
-> provider_name | 
-> certify_date | 
-> provider_title | 
-> provider_signature | 
+> assessment_id | foreign key identifies specific form <br>
+> provider_name |  <br>
+> certify_date |  <br>
+> provider_title |  <br>
+> provider_signature |  <br>
 
 change to have foreign key
 change to DEPLOYER_RESPONSE
 dbo.RESPONSE
-> response_id | primary key
-> assessment_id | foreign key identifies specific form
-change to question id, foreign key to another table
-> question_code | unknown
-> field_name | unknown
-> value_raw | unknown
-> value_norm | unknown
+> response_id | primary key <br>
+> assessment_id | foreign key identifies specific form <br>
+change to question id, foreign key to another table <br>
+> question_code | unknown <br>
+> field_name | unknown <br>
+> value_raw | unknown <br>
+> value_norm | unknown <br>
 
 to be created
 dbo.PROVIDER_RESPONSE
-> response_id | primary key
-> assessment_id | foreign key identifies specific form
-> question_id | foreign key
+> response_id | primary key <br>
+> assessment_id | foreign key identifies specific form <br>
+> question_id | foreign key <br>
 
 ---
 
